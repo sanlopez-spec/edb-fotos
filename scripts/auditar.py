@@ -101,7 +101,7 @@ def leer(url):
 
 
 def guardar_primera(f):
-    """Guarda la primera foto (máx. 512 px) en auditoria/primeras/<id>.png y anota su tamaño original."""
+    """Guarda la primera foto (máx. 512 px) en auditoria/primeras/<id>.jpg y anota su tamaño original."""
     u = f.get("primera") or ""
     if not u or not f.get("id") or "no-photo" in u: return
     try:
@@ -112,7 +112,7 @@ def guardar_primera(f):
         im = im.convert("RGB")
         f["tam"] = f"{im.size[0]}x{im.size[1]}"
         im.thumbnail((512, 512), Image.LANCZOS)
-        im.save(f"auditoria/primeras/{f['id']}.png")
+        im.save(f"auditoria/primeras/{f["id"]}.jpg", quality=93)
     except Exception as e:
         f["tam"] = f"error {e}"[:60]
 
