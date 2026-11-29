@@ -68,10 +68,17 @@ def cortada(url):
 
 
 def leer(url):
-    try:
-        t = S.get(url, timeout=60).text
-    except Exception as e:
-        return {"url": url, "error": str(e)[:100]}
+    import time
+    t = ""
+    for intento in range(6):
+        try:
+            r = S.get(url, timeout=60); t = r.text
+            if "LS.product" in t: break
+        except Exception as e:
+            t = ""
+        time.sleep(3 * (intento + 1))
+    if "LS.product" not in t:
+        return {"url": url, "error": "pagina sin datos (bloqueo o error)"}
     dec = lambda x: json.loads('"' + x + '"') if x else ""
     pid = re.search(r"LS\.product\s*=\s*\{\s*id\s*:\s*(\d+)", t)
     nombre = re.search(r"LS\.product\s*=\s*\{\s*id\s*:\s*\d+,\s*name\s*:\s*'((?:[^'\\]|\\.)*)'", t)
@@ -122,7 +129,7 @@ def main():
     os.makedirs("auditoria/primeras", exist_ok=True)
     us = urls_productos()
     print(len(us), "productos en el sitemap")
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(2) as ex:
         filas = list(ex.map(leer, us))
         list(ex.map(guardar_primera, filas))
     os.makedirs("auditoria", exist_ok=True)
