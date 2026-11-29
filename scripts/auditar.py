@@ -100,14 +100,33 @@ def leer(url):
             "fotos_nuevas": len(nuevas), "cortada": c, "detalle": lados, "error": ""}
 
 
+def guardar_primera(f):
+    """Guarda la primera foto (máx. 512 px) en auditoria/primeras/<id>.png y anota su tamaño original."""
+    u = f.get("primera") or ""
+    if not u or not f.get("id") or "no-photo" in u: return
+    try:
+        u = re.sub(r"-\d+-\d+\.(jpg|jpeg|png|webp)$", r"-1024-1024.\1", u)
+        im = Image.open(io.BytesIO(S.get(u, timeout=60).content))
+        if im.mode in ("RGBA", "LA", "P"):
+            im = im.convert("RGBA"); bg = Image.new("RGBA", im.size, (255, 255, 255, 255)); bg.alpha_composite(im); im = bg
+        im = im.convert("RGB")
+        f["tam"] = f"{im.size[0]}x{im.size[1]}"
+        im.thumbnail((512, 512), Image.LANCZOS)
+        im.save(f"auditoria/primeras/{f['id']}.png")
+    except Exception as e:
+        f["tam"] = f"error {e}"[:60]
+
+
 def main():
     os.makedirs("auditoria", exist_ok=True)
+    os.makedirs("auditoria/primeras", exist_ok=True)
     us = urls_productos()
     print(len(us), "productos en el sitemap")
     with ThreadPoolExecutor(8) as ex:
         filas = list(ex.map(leer, us))
+        list(ex.map(guardar_primera, filas))
     os.makedirs("auditoria", exist_ok=True)
-    campos = ["id", "codigo", "nombre", "fotos", "primera_nueva", "fotos_nuevas", "cortada", "detalle", "primera", "url", "error"]
+    campos = ["id", "codigo", "nombre", "fotos", "primera_nueva", "fotos_nuevas", "cortada", "detalle", "primera", "tam", "url", "error"]
     with open("auditoria/catalogo.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=campos, extrasaction="ignore"); w.writeheader()
         for f in filas: w.writerow({k: f.get(k, "") for k in campos})
