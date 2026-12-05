@@ -14,6 +14,7 @@ from PIL import Image, ImageDraw
 BASE = "https://www.estaciondebebidas.com"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
 S = requests.Session(); S.headers.update(UA)
+FONDO = {}
 
 
 def locs(url):
@@ -53,8 +54,9 @@ def cortada(url):
         a = np.asarray(im)
         h, w = a.shape
         borde = np.concatenate([a[:3].ravel(), a[-3:].ravel(), a[:, :3].ravel(), a[:, -3:].ravel()])
-        fondo_blanco = (borde > 235).mean() > 0.6
-        if not fondo_blanco:
+        frac = float((borde > 240).mean())
+        FONDO[url] = round(frac, 3)
+        if frac < 0.85:
             return "", "fondo no blanco"
         m = a < 232
         lados = []
@@ -101,7 +103,8 @@ def leer(url):
     primera = imgs[0] if imgs else ("", "")
     es_nueva = bool(codl) and primera[0].startswith(codl + "-")
     c, lados = cortada(primera[1]) if primera[1] else ("", "")
-    return {"url": url, "id": pid.group(1) if pid else "", "codigo": cod,
+    fb = FONDO.get(primera[1], "")
+    return {"fondo_blanco": fb, "url": url, "id": pid.group(1) if pid else "", "codigo": cod,
             "nombre": dec(nombre.group(1)) if nombre else "", "fotos": int(cant.group(1)) if cant else len(imgs),
             "primera": primera[1], "primera_nueva": "si" if es_nueva else "no",
             "fotos_nuevas": len(nuevas), "cortada": c, "detalle": lados, "error": ""}
@@ -133,7 +136,7 @@ def main():
         filas = list(ex.map(leer, us))
         list(ex.map(guardar_primera, filas))
     os.makedirs("auditoria", exist_ok=True)
-    campos = ["id", "codigo", "nombre", "fotos", "primera_nueva", "fotos_nuevas", "cortada", "detalle", "primera", "tam", "url", "error"]
+    campos = ["id", "codigo", "nombre", "fotos", "primera_nueva", "fotos_nuevas", "cortada", "detalle", "fondo_blanco", "primera", "tam", "url", "error"]
     with open("auditoria/catalogo.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=campos, extrasaction="ignore"); w.writeheader()
         for f in filas: w.writerow({k: f.get(k, "") for k in campos})
