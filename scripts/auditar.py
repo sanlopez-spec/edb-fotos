@@ -5,6 +5,7 @@ id, código (SKU), nombre, cantidad de fotos, primera imagen, si la primera es
 una foto nueva (archivo con nombre = código), si la botella está cortada
 (el objeto toca un borde de la imagen) y si la foto nueva está repetida.
 Resultado: auditoria/catalogo.csv y auditoria/_cortadas_N.jpg (hojas de revisión).
+# 08/12: corrida para revisar bases cortadas en vinos y espumantes (ver corte.py en el chat).
 """
 import csv, io, json, os, re, html
 from concurrent.futures import ThreadPoolExecutor
