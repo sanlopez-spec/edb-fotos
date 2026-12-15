@@ -1,0 +1,19 @@
+{
+ "caja": "work/base_logo_limpia.png",
+ "caja_ancho_cm": 22,
+ "caja_top_px": 170,
+ "L0": -6.2,
+ "R0": 28.6,
+ "items": [
+  {
+   "id": "37148149",
+   "alto": 29.5,
+   "lado": "izq"
+  },
+  {
+   "id": "37148368",
+   "alto": 30.5,
+   "lado": "der"
+  }
+ ]
+}

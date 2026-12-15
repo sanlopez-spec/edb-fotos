@@ -1,0 +1,10 @@
+{"caja":"work/base_frente_limpia.png","caja_ancho_cm":50,"items":[
+ {"id":"197540671","alto":20.0,"x_cm":2.2,"vidrio":true,"vidrio_min":0.16},
+ {"id":"361305785","alto":17.5,"x_cm":10.6},
+ {"id":"361305785","alto":17.5,"x_cm":15.7},
+ {"id":"361305785","alto":17.5,"x_cm":20.8},
+ {"id":"113602534","alto":19.5,"x_cm":28.4,"dy_cm":1.8,"k":1.03},
+ {"id":"113602519","alto":17.5,"x_cm":36.4},
+ {"id":"113602519","alto":17.5,"x_cm":41.5},
+ {"id":"197540671","alto":20.0,"x_cm":49.4,"vidrio":true,"vidrio_min":0.16}
+]}
