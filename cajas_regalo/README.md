@@ -13,44 +13,70 @@ Fotos de las cajas armadas como productos para la categoría Regalos. Fondo blan
   - caja de 3 divisiones: hasta 3 botellas + chocolates;
   - caja con manijas: hasta 2 botellas, o botella + copa o vasos. El copón Bulldog no entra en la caja con manijas.
 
-## fotos/ (lineup del 15/12, 17 h, con criterio de sommelier)
-Cada box tiene una idea y los acompañamientos van junto al vino con el que maridan.
+## fotos/ (lineup de la ronda 8, 15/12)
+Reglas que pidió Santiago:
+- En cada box, vinos de la misma gama de precio. Nunca dos gamas de una misma bodega: no va DV Catena con Angélica Zapata.
+- Casi todas las boxes mezclan bodegas alrededor de una idea: una cepa, un paraje, un estilo o una comida. Una sola bodega va solo cuando la idea es la línea.
+- Cada chocolate o snack va con el vino que acompaña: sal con burbujas, dulce con dulce, cacao y pimienta con tintos.
+- El gin va solo en el maletín. Las otras cajas de gin las pasa Santiago aparte.
+
+Los precios son los de la tienda al 15/12.
 
 Maletín:
-- box-rutini.jpg: **Brindis y asado.** Rutini Extra Brut para recibir; Cabernet-Malbec y Malbec para la mesa. Picada (Pretzel, Chips Sea Salt) y chocolate Cab. Sauv. Es una de las dos boxes de marcas de bajo margen.
-- box-mesa-catena-zapata.jpg: **Una cena de la familia Catena.**
-  - Angélica Zapata Chardonnay de entrada.
-  - D.V. Catena Cab-Malbec para el principal.
-  - Angélica Zapata Malbec para el final.
-  - Aceite DV Catena y aceto Millán para la ensalada; chocolate Cab. Sauv. de postre.
-- box-valle-de-uco-de-altura.jpg: **Tres íconos del Valle de Uco.**
-  - Cruzat Finca La Dama (Vista Flores), Luca Malbec (Laura Catena) y Salentein Primus Cab. Sauv. (Tunuyán).
-  - Destapador Schön para los corchos de guarda y aceite de la familia Zuccardi.
-  - Chocolate Cab. Sauv. para el Primus.
-- box-burbujas-cruzat.jpg: **Del aperitivo al postre, en método tradicional.** Cruzat Premier Extra Brut con papas con sal; Premier Rosé para la comida; Ice dulce con pochoclo caramel y chocolate Dulce de Leche.
-- box-malbec-tres-terrunos.jpg: **La misma uva en tres suelos.**
-  - D.V. Catena Malbec-Malbec (Luján de Cuyo), Salentein Numina (Valle de Uco) y D.V. Catena L'Esploratore (Cafayate).
-  - Picada con papas Jalapeño, que acompañan el picante del Malbec salteño, y chocolate Cab. Sauv.
-- box-gin-tonic.jpg: **Gin tonic completo.** Bulldog, 2 copones Bulldog, 2 Britvic Tónica y 2 Britvic Ginger Ale. Falta la latita de botánicos (no hay foto).
+- box-tres-casas-de-burbujas.jpg ($26.000–30.000):
+  - Alyda van Salentein Brut Nature (70% Pinot Noir, San Pablo).
+  - Cruzat Cuvée Nature (60% Pinot Noir, Tupungato).
+  - Alma Negra Blanc de Blancs (100% Chardonnay).
+  - Arriba: Chips Sea Salt y Pretzel.
+- box-grandes-blancos-de-uco.jpg ($42.500–45.000): tres maneras de hacer un gran blanco.
+  - Primus Chardonnay, con barrica.
+  - Alma Negra Orange, con hollejos.
+  - Cruzat Finca La Dama, con burbuja (100% Chardonnay).
+  - Arriba: Chips Sea Salt y Chips Jalapeño, que van con el naranjo.
+- box-una-cena-tres-bodegas.jpg ($24.000–27.500):
+  - Aperitivo: Alyda van Salentein, con Chips Sea Salt.
+  - Principal: DV Catena Malbec-Malbec.
+  - Postre: Cruzat Ice, con chocolate Dulce de Leche y Pochoclo Caramel.
+- box-alta-gama-mas-alla-del-malbec.jpg ($75.000–85.000):
+  - Cruzat Millésime.
+  - Salentein Primus Merlot.
+  - Nicola Catena Parcela Bonarda, de un viñedo de más de 80 años.
+  - Arriba: destapador Schön y chocolate Cab. Sauv.
+  - La foto del Millésime trae el estuche pegado. Se separó la botella espejando su borde izquierdo (`work/prod/102802726b.png`).
+- box-iconos-de-catena-zapata.jpg ($97.500–110.000):
+  - Malbec Argentino, Nicolás Catena Zapata y Birth of Cabernet.
+  - Arriba: destapador Schön y chocolate Cab. Sauv.
+- box-negroni.jpg: Gordon's, Campari y Punt e Mes. Arriba, 2 Vasos Whisky Mareado.
+- box-gin-tonic.jpg: Bulldog, 2 copones Bulldog, 2 Britvic Tónica y 2 Britvic Ginger Ale. Sin cambios.
 
-Caja de 3 divisiones:
-- box-malbec-tres-terrunos-caja-3-divisiones.jpg: la misma cata de terruños, con chocolates Cab. Sauv. y Dulce de Leche.
-- box-trio-numina-caja-3-divisiones.jpg: **Las partes y el todo.** Numina Malbec y Cabernet Franc por separado, y el Gran Corte que los une. Tableta N°2 de pimienta roja junto al Cabernet Franc; chocolate Cab. Sauv. junto al Gran Corte.
-- box-mesa-catena-zapata-caja-3-divisiones.jpg: **Blanco, corte y Malbec de los Catena.** Angélica Zapata Chardonnay con chocolate Dulce de Leche; D.V. Catena Cab-Malbec con chocolate Cab. Sauv.; Angélica Zapata Malbec.
-- box-salentein-de-seco-a-dulce-caja-3-divisiones.jpg: **De seco a dulce.** Salentein Brut Nature, Extra Brut y Doux, con Dulce de Leche y Tableta N°2 para el postre con el Doux.
-- box-alma-negra-tres-colores-caja-3-divisiones.jpg: **Ernesto Catena en tres colores.** Alma Negra Blanc de Blancs, Orange y Tinto; chocolate Cab. Sauv. para el Tinto y Dulce de Leche de postre.
-- box-trio-luca-caja-3-divisiones.jpg: **Laura Catena, de lo liviano a lo intenso.** Luca Chardonnay, Pinot Noir y Malbec; Dulce de Leche para la cremosidad del Chardonnay y Tableta N°2 para el Malbec.
-- box-negroni-caja-3-divisiones.jpg: **El Negroni clásico en partes iguales.** Gordon's, Campari y Punt e Mes.
-- box-gin-bulldog-caja-3-divisiones.jpg: **Gin tonic en dos versiones.** Bulldog, copón Bulldog, Britvic Tónica y Britvic Ginger Ale.
+Caja de 3 divisiones (con 2 chocolates):
+- box-del-varietal-al-gran-corte-caja-3-divisiones.jpg ($19.900–22.000):
+  - Numina Cabernet Franc (una uva), con la Tableta N°2 al lado.
+  - DV Catena Cabernet-Malbec (dos uvas).
+  - Numina Gran Corte (cinco uvas), con el chocolate Cab. Sauv. al lado.
+- box-los-tres-catena-caja-3-divisiones.jpg ($33.000–40.000):
+  - Angélica Zapata Malbec, la línea dedicada a la madre de Nicolás.
+  - Luca Malbec, de su hija Laura.
+  - Alma Negra Tinto, de su hijo Ernesto.
+- box-de-seco-a-dulce-caja-3-divisiones.jpg ($16.000–16.500):
+  - Salentein Brut Nature.
+  - Animal Extra Brut, orgánico, de Ernesto Catena.
+  - Salentein Doux, con 2 chocolates Dulce de Leche al lado.
+- box-malbec-en-tres-provincias-caja-3-divisiones.jpg ($27.500–28.000): de una sola bodega, a propósito.
+  - L'Esploratore Cafayate (Salta) y L'Esploratore La Rioja.
+  - DV Catena Malbec-Malbec (Mendoza).
+- box-burdeos-en-los-andes-caja-3-divisiones.jpg ($36.500–37.000): una sola línea.
+  - Angélica Zapata Cabernet Franc, Merlot y Cabernet Sauvignon.
 
 Caja con manijas:
-- box-whisky.jpg: Johnnie Walker Black Label y 2 Vasos Whisky Mareado.
-- box-spritz.jpg: **El Spritz listo para armar.** Aperol y Chandon Extra Brut. Es una de las dos boxes de marcas de bajo margen.
-- box-malbec-en-familia-catena-caja-manijas.jpg: **De la abuela a la nieta.** Angélica Zapata Malbec (la línea dedicada a la madre de Nicolás Catena) y Luca Malbec (de su hija Laura).
-- box-duo-cruzat-caja-manijas.jpg: **Blanco y rosado de método tradicional.** Cruzat Premier Extra Brut y Premier Rosé.
+- box-chardonnay-de-gualtallary-caja-manijas.jpg ($35.000–36.500): Angélica Zapata (viñedo Adrianna, enólogo Alejandro Vigil) y Luca (G Lot, enólogo Luis Reginato).
+- box-malbec-de-altura-caja-manijas.jpg ($40.000): DV Catena Adrianna, de un solo viñedo, y Luca Malbec, que mezcla Altamira, La Consulta y Gualtallary.
+- box-blanco-y-rosado-de-alta-gama-caja-manijas.jpg ($40.000–42.500): DV Catena Espumante Nature y Cruzat Finca Las Peñas, el primer espumante de Malbec de Cruzat.
+- box-rutini-caja-manijas.jpg: Rutini Extra Brut y Malbec. Es una de las dos boxes de marcas de bajo margen.
+- box-spritz.jpg: Aperol y Chandon Extra Brut. Es la otra box de bajo margen. Sin cambios.
+- box-whisky.jpg: Johnnie Walker Black y 2 Vasos Whisky Mareado. Sin cambios.
 
-Pendiente:
-- Fernet: falta una foto de los vasos reales.
+Pendiente: Fernet, porque falta una foto de los vasos reales.
 
 ## herramientas/
 - bases/: las tres cajas limpias.

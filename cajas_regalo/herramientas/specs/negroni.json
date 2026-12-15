@@ -1,0 +1,43 @@
+{
+ "caja": "work/base_frente_limpia.png",
+ "caja_ancho_cm": 50,
+ "diseno": [
+  13.29,
+  36.95,
+  5.24,
+  24.04
+ ],
+ "items": [
+  {
+   "id": "37148188",
+   "alto": 27.0,
+   "x_cm": 0.66
+  },
+  {
+   "id": "37148150",
+   "alto": 29.5,
+   "x_cm": 8.97
+  },
+  {
+   "id": "37148170",
+   "alto": 30.0,
+   "x_cm": 41.19
+  },
+  {
+   "id": "197073699",
+   "alto": 9.0,
+   "x_cm": 37.9,
+   "sobre_caja": true,
+   "vidrio": true,
+   "vidrio_min": 0.22
+  },
+  {
+   "id": "197073699",
+   "alto": 9.0,
+   "x_cm": 46.0,
+   "sobre_caja": true,
+   "vidrio": true,
+   "vidrio_min": 0.22
+  }
+ ]
+}
