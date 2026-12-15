@@ -78,6 +78,44 @@ Caja con manijas:
 
 Pendiente: Fernet, porque falta una foto de los vasos reales.
 
+### Ronda 9 (15/12, noche): cervezas, sin alcohol, aperitivos y whisky
+Santiago pidió:
+- un maletín de cervezas importadas (entran 6 u 8);
+- una box sin alcohol;
+- más aperitivos y whiskys;
+- un maletín con whisky, aperitivo, vino, espumante y 2 a 4 chocolates.
+
+Las cervezas Schöfferhofer, DAB y Clausthaler de botella no se usaron: sus fotos de la tienda tienen la heladera de fondo.
+
+- box-ocho-estilos-de-cerveza.jpg (maletín, 8 cervezas):
+  - Abajo a la izquierda, lagers: Asahi Super Dry (Japón) y Peroni Nastro Azzurro (Italia).
+  - Arriba a la izquierda, latas: Trooper, la lager británica de Iron Maiden, y Reeper B. Weissbier (Hamburgo).
+  - Arriba a la derecha, IPAs: Kaiserdom IPA (Bamberg) y Delirium Argentum, Amber IPA belga.
+  - Abajo a la derecha: Delirium Tremens (Belgian Strong Blond) y Aecht Schlenkerla Märzen, la ahumada de Bamberg.
+- box-brindis-sin-alcohol.jpg (maletín):
+  - Codorníu Zero, espumante 0,0%.
+  - Sidra sin alcohol.
+  - Peroni 0,0 y Clausthaler lata (la sin alcohol pionera alemana, de 1979).
+  - Arriba: Britvic Tónica y Britvic Ginger Ale para armar tragos, y chocolates Dulce de Leche y N°2.
+  - En esta box no van las barras La Goulue de vino (Cab. Sauv., Malbec), porque llevan reducción de vino.
+- box-de-la-previa-a-la-sobremesa.jpg (maletín):
+  - Previa: Vermouth La Fuerza (a base de Malbec, Mendoza).
+  - Brindis: Cruzat Cuvée Nature.
+  - Mesa: Alma Negra Tinto.
+  - Sobremesa: Jameson.
+  - Arriba, 4 chocolates: Cab. Sauv., N°2 y 2 de Dulce de Leche.
+- box-whisky-escoces-en-tres-estilos.jpg (maletín, $80.000–94.000):
+  - Las tres categorías del whisky escocés: JW Double Black (blended Scotch), Monkey Shoulder (blended malt) y Glenlivet Founder's Reserve (single malt de Speyside).
+  - Arriba: 2 Vasos Whisky Mareado y chocolates N°2 y Cab. Sauv.
+  - La foto del Glenlivet trae el estuche pegado. La botella se separó espejando su borde derecho.
+- box-la-hora-del-vermut.jpg (maletín, $16.500–17.500):
+  - Tres vermuts argentinos de autor: Lunfa (Buenos Aires), Primmo (La Cumbre, Córdoba) y Desconfiado (Mendoza).
+  - Arriba, papas, como en el bodegón: Chips Sea Salt y Chips Salt & Vinegar.
+- box-aperitivo-italiano-caja-3-divisiones.jpg ($12.000–14.200):
+  - Aperol para el Spritz, Campari para el Negroni y Cynar con pomelo.
+  - Chocolates N°2 y Cab. Sauv.
+- box-bourbon-o-scotch-caja-manijas.jpg ($65.000): Buffalo Trace (Kentucky straight bourbon) contra Old Parr 12 años (blended Scotch).
+
 ## herramientas/
 - bases/: las tres cajas limpias.
 - disenos.json: dónde está el diseño de cada cara, en cm.
