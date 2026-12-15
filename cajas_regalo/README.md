@@ -13,30 +13,41 @@ Fotos de las cajas armadas como productos para la categoría Regalos. Fondo blan
   - caja de 3 divisiones: hasta 3 botellas + chocolates;
   - caja con manijas: hasta 2 botellas, o botella + copa o vasos. El copón Bulldog no entra en la caja con manijas.
 
-## fotos/ (lineup del 15/12, 17 h)
+## fotos/ (lineup del 15/12, 17 h, con criterio de sommelier)
+Cada box tiene una idea y los acompañamientos van junto al vino con el que maridan.
+
 Maletín:
-- box-rutini.jpg: Rutini Cab-Malbec, Rutini Malbec, Rutini Extra Brut + Pretzel, Boutique Chips Sea Salt, chocolate La Goulue Cab. Sauv.
-- box-catena-zapata.jpg: D.V. Catena Cab-Malbec, Angélica Zapata Malbec y Chardonnay + aceite DVC, aceto Millán, chocolate Cab. Sauv.
-- box-alta-gama.jpg: Salentein Primus Cab. Sauv., Luca Malbec, Cruzat Finca La Dama + aceite Zuccardi Genovesa, destapador Schön para vinos de guarda, chocolate Cab. Sauv.
-- box-burbujas-cruzat.jpg: Cruzat Premier Extra Brut, Cruzat Premier Rosé, Cruzat Cuvée Nature + Pochoclo Caramel, Boutique Chips Sea Salt, chocolate Dulce de Leche
-- box-malbec-tres-terrunos.jpg: D.V. Catena Malbec-Malbec (Luján de Cuyo), Salentein Numina (Valle de Uco), D.V. Catena L'Esploratore (Cafayate) + Pretzel, Boutique Chips Jalapeño, chocolate Cab. Sauv.
-- box-gin-tonic.jpg: Bulldog 750 + 2 copones Bulldog + 2 Britvic Tónica + 2 Britvic Ginger Ale (falta la latita de botánicos: no hay foto)
+- box-rutini.jpg: **Brindis y asado.** Rutini Extra Brut para recibir; Cabernet-Malbec y Malbec para la mesa. Picada (Pretzel, Chips Sea Salt) y chocolate Cab. Sauv. Es una de las dos boxes de marcas de bajo margen.
+- box-mesa-catena-zapata.jpg: **Una cena de la familia Catena.**
+  - Angélica Zapata Chardonnay de entrada.
+  - D.V. Catena Cab-Malbec para el principal.
+  - Angélica Zapata Malbec para el final.
+  - Aceite DV Catena y aceto Millán para la ensalada; chocolate Cab. Sauv. de postre.
+- box-valle-de-uco-de-altura.jpg: **Tres íconos del Valle de Uco.**
+  - Cruzat Finca La Dama (Vista Flores), Luca Malbec (Laura Catena) y Salentein Primus Cab. Sauv. (Tunuyán).
+  - Destapador Schön para los corchos de guarda y aceite de la familia Zuccardi.
+  - Chocolate Cab. Sauv. para el Primus.
+- box-burbujas-cruzat.jpg: **Del aperitivo al postre, en método tradicional.** Cruzat Premier Extra Brut con papas con sal; Premier Rosé para la comida; Ice dulce con pochoclo caramel y chocolate Dulce de Leche.
+- box-malbec-tres-terrunos.jpg: **La misma uva en tres suelos.**
+  - D.V. Catena Malbec-Malbec (Luján de Cuyo), Salentein Numina (Valle de Uco) y D.V. Catena L'Esploratore (Cafayate).
+  - Picada con papas Jalapeño, que acompañan el picante del Malbec salteño, y chocolate Cab. Sauv.
+- box-gin-tonic.jpg: **Gin tonic completo.** Bulldog, 2 copones Bulldog, 2 Britvic Tónica y 2 Britvic Ginger Ale. Falta la latita de botánicos (no hay foto).
 
 Caja de 3 divisiones:
-- box-malbec-tres-terrunos-caja-3-divisiones.jpg: los mismos 3 Malbec + chocolates Cab. Sauv. y Dulce de Leche
-- box-trio-numina-caja-3-divisiones.jpg: Numina Malbec, Numina Cabernet Franc, Numina Gran Corte + 2 chocolates
-- box-trio-catena-zapata-caja-3-divisiones.jpg: D.V. Catena Cab-Malbec, Angélica Zapata Malbec y Chardonnay + 2 chocolates
-- box-trio-burbujas-salentein-caja-3-divisiones.jpg: Salentein Extra Brut, Brut Rosé, Brut Nature + Tableta N°2 y barra Dulce de Leche
-- box-trio-alma-negra-caja-3-divisiones.jpg: Alma Negra Tinto, Orange y Blanc de Blancs + 2 chocolates
-- box-trio-luca-caja-3-divisiones.jpg: Luca Malbec, Pinot Noir y Chardonnay + Tableta N°2 y barra Dulce de Leche
-- box-negroni-caja-3-divisiones.jpg: Gordon's, Campari, Punt e Mes
-- box-gin-bulldog-caja-3-divisiones.jpg: Bulldog + copón Bulldog + Britvic Tónica + Britvic Ginger Ale
+- box-malbec-tres-terrunos-caja-3-divisiones.jpg: la misma cata de terruños, con chocolates Cab. Sauv. y Dulce de Leche.
+- box-trio-numina-caja-3-divisiones.jpg: **Las partes y el todo.** Numina Malbec y Cabernet Franc por separado, y el Gran Corte que los une. Tableta N°2 de pimienta roja junto al Cabernet Franc; chocolate Cab. Sauv. junto al Gran Corte.
+- box-mesa-catena-zapata-caja-3-divisiones.jpg: **Blanco, corte y Malbec de los Catena.** Angélica Zapata Chardonnay con chocolate Dulce de Leche; D.V. Catena Cab-Malbec con chocolate Cab. Sauv.; Angélica Zapata Malbec.
+- box-salentein-de-seco-a-dulce-caja-3-divisiones.jpg: **De seco a dulce.** Salentein Brut Nature, Extra Brut y Doux, con Dulce de Leche y Tableta N°2 para el postre con el Doux.
+- box-alma-negra-tres-colores-caja-3-divisiones.jpg: **Ernesto Catena en tres colores.** Alma Negra Blanc de Blancs, Orange y Tinto; chocolate Cab. Sauv. para el Tinto y Dulce de Leche de postre.
+- box-trio-luca-caja-3-divisiones.jpg: **Laura Catena, de lo liviano a lo intenso.** Luca Chardonnay, Pinot Noir y Malbec; Dulce de Leche para la cremosidad del Chardonnay y Tableta N°2 para el Malbec.
+- box-negroni-caja-3-divisiones.jpg: **El Negroni clásico en partes iguales.** Gordon's, Campari y Punt e Mes.
+- box-gin-bulldog-caja-3-divisiones.jpg: **Gin tonic en dos versiones.** Bulldog, copón Bulldog, Britvic Tónica y Britvic Ginger Ale.
 
 Caja con manijas:
-- box-whisky.jpg: Johnnie Walker Black + 2 Vasos Whisky Mareado
-- box-spritz.jpg: Aperol + Chandon Extra Brut
-- box-duo-malbec-catena-caja-manijas.jpg: Angélica Zapata Malbec + Luca Malbec
-- box-duo-cruzat-caja-manijas.jpg: Cruzat Premier Extra Brut + Cruzat Premier Rosé
+- box-whisky.jpg: Johnnie Walker Black Label y 2 Vasos Whisky Mareado.
+- box-spritz.jpg: **El Spritz listo para armar.** Aperol y Chandon Extra Brut. Es una de las dos boxes de marcas de bajo margen.
+- box-malbec-en-familia-catena-caja-manijas.jpg: **De la abuela a la nieta.** Angélica Zapata Malbec (la línea dedicada a la madre de Nicolás Catena) y Luca Malbec (de su hija Laura).
+- box-duo-cruzat-caja-manijas.jpg: **Blanco y rosado de método tradicional.** Cruzat Premier Extra Brut y Premier Rosé.
 
 Pendiente:
 - Fernet: falta una foto de los vasos reales.
