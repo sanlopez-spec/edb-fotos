@@ -6,6 +6,8 @@ Fotos de las cajas armadas como productos para la categoría Regalos. Fondo blan
 - Los productos NO tapan el diseño de la caja (dibujo, logo ni textos). Van a los costados y, los chicos, arriba de la caja en las puntas. `fuera4.py` lo controla solo: `px_sobre_diseno` tiene que dar 0.
 - En la caja con manijas y en la de 3 divisiones el diseño ocupa toda la cara: los productos van al lado de la caja, sin tocarla.
 - Stock: cada producto con al menos 5 unidades. Lo que va de a 2 (copas, tónicas, vasos), al menos 8.
+- Nada suelto arriba de la caja: un producto chico solo (por ejemplo, un chocolate) va abajo, al lado del vino. Arriba de la caja agranda la foto al pedo.
+- Capacidad: caja de 3 divisiones, hasta 3 botellas + chocolates. Caja con manijas, hasta 2 botellas, o botella + copa/vasos.
 
 ## fotos/ (versión del 15/12, 16 h)
 - box-rutini.jpg: Rutini Cabernet-Malbec, Rutini Malbec y Rutini Extra Brut, más Pretzel Malteado 150 g, Boutique Chips Sea Salt y chocolate La Goulue Cab. Sauv. (Maletín)
@@ -16,7 +18,20 @@ Fotos de las cajas armadas como productos para la categoría Regalos. Fondo blan
 - box-gin-tonic.jpg: Bulldog Gin 750 ml, 2 copones Bulldog, 2 Britvic Tónica y 2 Britvic Ginger Ale (Maletín). Falta sumar la latita de botánicos: no hay foto.
 - box-whisky.jpg: Johnnie Walker Black Label y 2 vasos de whisky Mareado (caja con manijas)
 - box-spritz.jpg: Aperol y Chandon Extra Brut (caja con manijas)
-- box-malbec-tres-terrunos-caja-3-divisiones.jpg: los 3 Malbec y chocolate Cab. Sauv. (caja de 3 divisiones)
+
+## Cajas chicas (15/12, 16:30)
+Caja de 3 divisiones:
+- box-malbec-tres-terrunos-caja-3-divisiones.jpg: Luigi Bosca, Salentein Numina y Piattelli Salta, más chocolates La Goulue Cab. Sauv. y Dulce de Leche
+- box-trio-rutini-caja-3-divisiones.jpg: Rutini Cabernet-Malbec, Rutini Malbec y Rutini Extra Brut, más los dos chocolates
+- box-trio-catena-zapata-caja-3-divisiones.jpg: D.V. Catena Cab-Malbec, Angélica Zapata Malbec y Angélica Zapata Chardonnay, más los dos chocolates
+- box-trio-burbujas-caja-3-divisiones.jpg: Chandon Extra Brut, Chandon Rosé y Baron B Extra Brut, más Lindt Lindor Strawberries & Cream 200 g
+- box-negroni-caja-3-divisiones.jpg: Gordon's Gin, Campari 750 y Punt e Mes
+
+Caja con manijas:
+- box-duo-malbec-caja-manijas.jpg: Rutini Malbec y Angélica Zapata Malbec
+- box-duo-chandon-caja-manijas.jpg: Chandon Extra Brut y Chandon Rosé
+- box-fernet-caja-manijas.jpg: Fernet Branca 750 ml y 2 Vasos Fernet Branca
+- box-gin-bulldog-caja-manijas.jpg: Bulldog Gin 750 ml y Copón de Gin Bulldog
 
 ## herramientas/
 - bases/: las tres cajas recortadas, con el color corregido y limpias. Se borraron las rayas, las marcas de la onda del cartón y los puntitos; la impresión quedó intacta.
