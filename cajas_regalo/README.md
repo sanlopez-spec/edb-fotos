@@ -20,11 +20,12 @@ Fotos de las cajas armadas como productos para la categoría Regalos. Fondo blan
 - box-spritz.jpg: Aperol y Chandon Extra Brut (caja con manijas)
 
 ## Cajas chicas (15/12, 16:30)
+Aprobadas por Santiago el 15/12, 16:40: las 16 fotos de esta carpeta. El Fernet sigue pendiente.
 Caja de 3 divisiones:
 - box-malbec-tres-terrunos-caja-3-divisiones.jpg: Luigi Bosca, Salentein Numina y Piattelli Salta, más chocolates La Goulue Cab. Sauv. y Dulce de Leche
 - box-trio-rutini-caja-3-divisiones.jpg: Rutini Cabernet-Malbec, Rutini Malbec y Rutini Extra Brut, más los dos chocolates
 - box-trio-catena-zapata-caja-3-divisiones.jpg: D.V. Catena Cab-Malbec, Angélica Zapata Malbec y Angélica Zapata Chardonnay, más los dos chocolates
-- box-trio-burbujas-caja-3-divisiones.jpg: Chandon Extra Brut, Chandon Rosé y Baron B Extra Brut, más La Goulue Tableta N°2 Pimienta Roja (el Lindt no tiene stock real)
+- box-trio-burbujas-caja-3-divisiones.jpg: Chandon Extra Brut, Chandon Rosé y Baron B Extra Brut, más La Goulue Tableta N°2 Pimienta Roja y barra Dulce de Leche (el Lindt no tiene stock real)
 - box-negroni-caja-3-divisiones.jpg: Gordon's Gin, Campari 750 y Punt e Mes
 - box-gin-bulldog-caja-3-divisiones.jpg: Bulldog Gin 750 ml, Copón de Gin Bulldog, Britvic Tónica y Britvic Ginger Ale. El copón no entra en la caja con manijas.
 
