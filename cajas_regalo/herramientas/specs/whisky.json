@@ -2,27 +2,33 @@
  "caja": "work/base_logo_limpia.png",
  "caja_ancho_cm": 22,
  "caja_top_px": 170,
- "L0": -6.4,
- "R0": 30.0,
+ "diseno": [
+  0.3,
+  21.7,
+  0.0,
+  32.0
+ ],
  "items": [
   {
    "id": "34993557",
    "alto": 27.0,
-   "lado": "izq"
+   "x_cm": -4.04
   },
   {
-   "id": "197032208",
-   "alto": 9.5,
-   "lado": "der",
+   "id": "197073699",
+   "alto": 9.0,
+   "x_cm": 26.65,
    "vidrio": true,
-   "dy": -4
+   "vidrio_min": 0.22
   },
   {
-   "id": "197032208",
-   "alto": 9.5,
-   "lado": "der",
+   "id": "197073699",
+   "alto": 9.0,
+   "x_cm": 32.14,
    "vidrio": true,
-   "dy": 10
+   "vidrio_min": 0.22,
+   "dy_cm": 1.6,
+   "k": 1.02
   }
  ]
 }

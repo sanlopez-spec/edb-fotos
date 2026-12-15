@@ -1,29 +1,33 @@
 {
  "caja": "work/base_ilustrada_limpia.png",
  "caja_ancho_cm": 30,
- "L0": -8.6,
- "R0": 35.4,
+ "diseno": [
+  0.3,
+  29.7,
+  0.0,
+  34.0
+ ],
  "items": [
   {
    "id": "36786246",
    "alto": 30.5,
-   "lado": "izq"
+   "x_cm": -13.41
   },
   {
    "id": "36786303",
    "alto": 30.5,
-   "lado": "izq"
+   "x_cm": -4.79
+  },
+  {
+   "id": "361306099",
+   "alto": 30.5,
+   "x_cm": 34.12
   },
   {
    "id": "83685859",
    "alto": 15.5,
-   "lado": "der",
-   "dy": 10
-  },
-  {
-   "id": "36786213",
-   "alto": 30.5,
-   "lado": "der"
+   "x_cm": 25.8,
+   "sobre_caja": true
   }
  ]
 }

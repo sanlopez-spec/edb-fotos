@@ -1,0 +1,23 @@
+{
+ "frente": {
+  "x0_cm": 13.29,
+  "x1_cm": 36.95,
+  "y0_cm_desde_arriba": 5.24,
+  "y1_cm_desde_arriba": 24.04,
+  "alto_cara_cm": 29.42
+ },
+ "ilustrada": {
+  "x0_cm": 1.05,
+  "x1_cm": 28.95,
+  "y0_cm_desde_arriba": 3.7,
+  "y1_cm_desde_arriba": 30.21,
+  "alto_cara_cm": 34.01
+ },
+ "logo": {
+  "x0_cm": 1.25,
+  "x1_cm": 17.01,
+  "y0_cm_desde_arriba": 13.86,
+  "y1_cm_desde_arriba": 30.29,
+  "alto_cara_cm": 32.01
+ }
+}
