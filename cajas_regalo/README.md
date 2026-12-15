@@ -24,14 +24,14 @@ Caja de 3 divisiones:
 - box-malbec-tres-terrunos-caja-3-divisiones.jpg: Luigi Bosca, Salentein Numina y Piattelli Salta, más chocolates La Goulue Cab. Sauv. y Dulce de Leche
 - box-trio-rutini-caja-3-divisiones.jpg: Rutini Cabernet-Malbec, Rutini Malbec y Rutini Extra Brut, más los dos chocolates
 - box-trio-catena-zapata-caja-3-divisiones.jpg: D.V. Catena Cab-Malbec, Angélica Zapata Malbec y Angélica Zapata Chardonnay, más los dos chocolates
-- box-trio-burbujas-caja-3-divisiones.jpg: Chandon Extra Brut, Chandon Rosé y Baron B Extra Brut, más Lindt Lindor Strawberries & Cream 200 g
+- box-trio-burbujas-caja-3-divisiones.jpg: Chandon Extra Brut, Chandon Rosé y Baron B Extra Brut, más La Goulue Tableta N°2 Pimienta Roja (el Lindt no tiene stock real)
 - box-negroni-caja-3-divisiones.jpg: Gordon's Gin, Campari 750 y Punt e Mes
+- box-gin-bulldog-caja-3-divisiones.jpg: Bulldog Gin 750 ml, Copón de Gin Bulldog, Britvic Tónica y Britvic Ginger Ale. El copón no entra en la caja con manijas.
 
 Caja con manijas:
 - box-duo-malbec-caja-manijas.jpg: Rutini Malbec y Angélica Zapata Malbec
 - box-duo-chandon-caja-manijas.jpg: Chandon Extra Brut y Chandon Rosé
-- box-fernet-caja-manijas.jpg: Fernet Branca 750 ml y 2 Vasos Fernet Branca
-- box-gin-bulldog-caja-manijas.jpg: Bulldog Gin 750 ml y Copón de Gin Bulldog
+- Fernet (Branca 750 + 2 vasos): PENDIENTE. La foto del Vaso Fernet no coincide con los vasos reales; falta la foto real.
 
 ## herramientas/
 - bases/: las tres cajas recortadas, con el color corregido y limpias. Se borraron las rayas, las marcas de la onda del cartón y los puntitos; la impresión quedó intacta.
