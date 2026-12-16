@@ -22,7 +22,9 @@ def spec(base,items,tapar=False,**kw):
 # ids
 ZUL,FLOR,ANITA,LBM='198877735','361306118','361306287','36786246'
 BGOLD,BIPA,BRED,GLL='201162614','205258412','201162615','361305804'
-DARWIN,JAAA,JIPA,TEMPLE='198877742','361305812','213569699','361306140'
+DARWIN,JAAA,JIPA,TEMPLE,GAAA,MINGA='198877742','361305812','213569699','361306140','361305806','388491173'
+SOPH,PLEDGE='388491760','388491964'
+VEDETT,SAISON,CHOUFFE,DUVEL,CHIMAY,MONKS,PIRAAT='388491281','388491275','388491153','388491014','388490991','388491175','388491188'
 KSMOK,WARST,REEPER,PRETZ='361305755','361305634','361305910','198877758'
 PINTA,CALAV='361305692','209260515'
 DISA,FRANG,AMARO='37148127','37148128','361305708'
@@ -33,8 +35,12 @@ G={'vidrio':True}
 S={}
 S['lc_todos_los_dias']=spec(MAN,manijas([ZUL],[FLOR]))
 S['lc_dos_clasicos']=spec(MAN,manijas([ANITA],[LBM]))
-S['artesanales']=spec(MAL,lados([BRED,BGOLD],[BIPA,(PRETZ,{'gap':-1.8,'z':-1})],9.4,40.6)+fila([DARWIN,JAAA,TEMPLE,JIPA],25.0,1.7,k=1.02),tapar=True)
-S['roja_compartir']=spec(MAN,manijas([BRED],[])+fila([(PINTA,{'vidrio':True,'vmin':0.28}),(PINTA,{'vidrio':True,'vmin':0.28})],15.2,1.7,gap=0.6,k=1.02),tapar=True)
+S['lc_malbec_cabernet']=spec(MAN,manijas([LBM],[SOPH]))
+S['belgas']=spec(MAL,fila([VEDETT,SAISON,CHOUFFE,DUVEL,CHIMAY,MONKS,PIRAAT],25.0,1.5,gap=0.3,k=1.02),tapar=True)
+#S['artesanales']=spec(MAL,lados([BRED,BGOLD],[BIPA,(PRETZ,{'gap':-1.8,'z':-1})],9.4,40.6)+fila([DARWIN,JAAA,TEMPLE,JIPA],25.0,1.7,k=1.02),tapar=True)
+S['ambar_ipa_pinta']=spec(MAN,manijas([JAAA],[JIPA])+fila([(PINTA,{'vidrio':True,'vmin':0.28}),(PINTA,{'vidrio':True,'vmin':0.28})],11.0,1.7,gap=0.6,k=1.02),tapar=True)
+S['tres_artesanales']=spec(C3,[dict(_it(PRETZ,3.6,{'dy':0.9}),k=1.0)]+fila([MINGA,DARWIN,TEMPLE],18.6,1.8,k=1.02),tapar=True)
+#S['roja_compartir']=spec(MAN,manijas([BRED],[])+fila([(PINTA,{'vidrio':True,'vmin':0.28}),(PINTA,{'vidrio':True,'vmin':0.28})],15.2,1.7,gap=0.6,k=1.02),tapar=True)
 S['alemania']=spec(C3,[dict(_it(PRETZ,28.6,{'dy':0.9}),k=1.0)]+fila([WARST,REEPER,KSMOK],12.4,1.8,k=1.02),tapar=True)
 S['sobremesa_italiana']=spec(C3,caja3([FRANG],[AMARO])+fila([DISA],7.5,1.6,k=1.02),tapar=True)
 S['cremas']=spec(C3,caja3([BAIL,AMAR],[TAMBO]))

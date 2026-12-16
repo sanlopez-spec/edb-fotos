@@ -170,6 +170,25 @@ Arreglos:
 - Las latas nuevas se recortan con `scripts/fix_lata.py`, que rellena las mordidas del borde de arriba y saca el reflejo claro de abajo.
 - A La Flor se le borró la añada de la etiqueta.
 
+## Ronda 11b (16/12)
+Pedidos de Santiago:
+- 16/12, 01:04: "las botellas de Beagle de 1 L no son buena opción para las box, 3 son demasiado pesadas", y las boxes de licores le parecieron "muy flojas, poco pensadas".
+- 16/12, 11:25: cambiar la Wolf IPA y la Guten Bier por cervezas de Minga o Manush.
+
+Salen de fotos/:
+- box-siete-artesanales-argentinas.jpg y box-una-roja-para-compartir-caja-manijas.jpg (tenían Beagle de 1 L);
+- box-sobremesa-italiana-caja-3-divisiones.jpg y box-cremas-de-tres-paises-caja-3-divisiones.jpg (se rehacen, mirando las boxes que EDB publica en Instagram).
+
+Entran:
+- box-tres-artesanales-argentinas-caja-3-divisiones.jpg ($20.600, tapada): Minga Brewmaster Festbier, Darwin Galapa Hops APA y Temple Wolf IPA, con Pretzel. La Wolf queda hasta tener una foto con fondo blanco de Manush IPA: las de la tienda tienen la heladera atrás.
+- box-ambar-e-ipa-en-pinta-caja-manijas.jpg ($18.200, tapada): Jabalina AAA "Piernas de Ases" y Jabalina American IPA, con 2 Vasos Pinta Liso adelante.
+- box-malbec-y-cabernet-caja-manijas.jpg ($38.000, low cost): Luigi Bosca Malbec y Finca Sophenia Estate Reserva Cabernet Sauvignon (Gualtallary).
+- box-belgica-en-siete-estilos.jpg (maletín, $68.300, tapada): de izquierda a derecha, Vedett Extra White (blanca de trigo), Saison Dupont Dry Hop (lata), La Chouffe, Duvel, Chimay Tripel (trapense), Monk's Café Flemish Sour Ale y Piraat 10,5%.
+
+Fotos nuevas que se usaron: `zip7/` (lote nuevo con fotos de productos de Dux), incluidas Minga Festbier, Sophenia Estate Cab. Sauv., The Pledge y las belgas. A La Chouffe y a la Piraat se les sacó el reflejo claro de la base.
+
+Sigue pendiente "Burbujas y Malbec" (Luigi Bosca Brut Nature + The Pledge): falta la foto del Brut Nature.
+
 ## herramientas/
 - bases/: las tres cajas limpias.
 - disenos.json: dónde está el diseño de cada cara, en cm.
