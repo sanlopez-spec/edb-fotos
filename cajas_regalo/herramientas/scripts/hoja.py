@@ -7,19 +7,18 @@ from PIL import Image, ImageDraw, ImageFont
 import json, os, sys
 os.chdir('/home/claude/cajas')
 MAL, C3, MAN = 'Maletín', 'caja 3 divisiones', 'caja manijas'
-orden = [(n, MAL) for n in ['Burbujas y chocolate', 'Grandes burbujas', 'Grandes blancos de Uco', 'Una cena tres bodegas',
-                            'Alta gama más allá del Malbec', 'Íconos de Catena Zapata', 'Para todos los gustos',
+orden = [(n, MAL) for n in ['Grandes burbujas', 'Grandes blancos de Uco', 'Una cena tres bodegas', 'Para todos los gustos',
                             'Whisky escocés en tres estilos', 'La hora del vermut', 'Aperitivo italiano', 'Negroni', 'Gin Tonic',
                             'Ocho estilos de cerveza', 'Bélgica en siete estilos', 'Brindis sin alcohol']] + \
         [(n, C3) for n in ['Del varietal al gran corte', 'Los tres Catena', 'Malbec en tres regiones', 'Burdeos en los Andes',
+                           'Íconos de Catena Zapata', 'Alta gama más allá del Malbec', 'Burbujas y chocolate',
                            'Burbujas del aperitivo al postre', 'Tres espumantes para el brindis', 'Tres artesanales argentinas',
                            'Jabalina en tres estilos', 'Maltosas argentinas', 'IPA en tres escuelas', 'Tres trapenses', 'Belgas fuertes',
                            'Holanda en tres estilos', 'Alemania en tres estilos', 'Para el calor', 'Stella Artois en tres versiones',
                            'Cervezas sin alcohol']] + \
         [(n, MAN) for n in ['Chardonnay de Gualtallary', 'Malbec de altura', 'Malbec de todos los días', 'Dos clásicos de Luján de Cuyo',
                             'Malbec y Cabernet', 'Rutini', 'Blanco y rosado de alta gama', 'Frescos para el verano',
-                            'Brindis para dos', 'Bourbon o Scotch', 'Whisky', 'Sobremesa irlandesa', 'Espresso Martini', 'Margarita',
-                            'Spritz', 'Ámbar e IPA en pinta']]
+                            'Brindis para dos', 'Bourbon o Scotch', 'Whisky', 'Spritz', 'Ámbar e IPA en pinta']]
 assert len(orden) == len(os.listdir('lineup')) == len(set(orden)), (len(orden), len(os.listdir('lineup')))
 nuevas = {v[0] for v in json.load(open('work/r12/nuevas.json')).values()}
 cambiadas = set(sys.argv[1:])

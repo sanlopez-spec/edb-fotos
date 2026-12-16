@@ -38,22 +38,22 @@ SEASALT, JALAP, PRETZ = '35689752', '58651445', '198877758'
 EST00, CORONA0, DARWINNY = '361305667', '388490995', '361305697'
 S = {}
 # --- cambios en boxes existentes ---
-S['burbujas_chocolate'] = spec(MAL, maletin([CUVEE, ALYDA, CHAMP], [ALMABDB, DDL]))
+# 12b: 3 botellas + chocolates van en la caja de 3 divisiones, no en el maletín (Santiago, 16/12 18:09)
+S['burbujas_chocolate'] = spec(C3, caja3([CUVEE, ALYDA, CHAMP], [ALMABDB, DDL]))
 S['cena'] = spec(MAL, maletin([DVMM, ALYDA], [ICE, (COPAS, G)]))
 S['para_todos'] = spec(MAL, maletin([CUVEE, VINC, CABS], [ALMANEGRA, JWB, N2]))
 S['whisky_escoces'] = spec(MAL, maletin([MONKEY, CHIVX, N2], [GLEN12, (VASO, G), (VASO, G), DDL]))
-S['negroni'] = spec(MAL, maletin([CAMPARI, BULLDOG], [LACOPA, (VASO, G), (VASO, G)]))
-S['iconos'] = spec(MAL, maletin([NICOLAS, MARG], [BIRTH, CABS]))
-S['alta_gama'] = spec(MAL, maletin([PMERLOT, MILLE], [NICOLA, CABS]))
+# 12b: La Copa es un vermut para tomar solo; para Negroni, un rosso: Vincenzo (Catena Zapata, receta italiana)
+S['negroni'] = spec(MAL, maletin([CAMPARI, BULLDOG], [VINC, (VASO, G), (VASO, G)]))
+S['iconos'] = spec(C3, caja3([NICOLAS, MARG, N2], [BIRTH, CABS]))
+S['alta_gama'] = spec(C3, caja3([PMERLOT, MILLE, CHAMP], [NICOLA, CABS]))
 S['blancos_uco'] = spec(MAL, maletin([DVNAT, PCHARD, (SEASALT, BAG)], [ORANGE, (JALAP, BAG)]))
 S['lc_dos_clasicos'] = spec(MAN, manijas([NICANOR], [LBM]))
 # --- boxes nuevas ---
 S['grandes_burbujas'] = spec(MAL, maletin([HERIT, MILLE, DDL], [VEUVE, (FLAUTA, G), (FLAUTA, G), CHAMP]))
 S['tres_brindis'] = spec(C3, caja3([PREMIER, SROSE], [ANNA]))
 S['cervezas_0'] = spec(C3, [dict(_it(PRETZ, 2.8, {'dy': 0.9}), k=1.0)] + fila([EST00, CORONA0, DARWINNY], 18.4, 1.8, gap=0.4, k=1.02), tapar=True)
-S['espresso_martini'] = spec(MAN, manijas([ABS], [BORG]))
-S['margarita'] = spec(MAN, manijas([CUERVO], [COINT]))
-S['irlandesa'] = spec(MAN, manijas([JAMESON], [BAIL]))
+# 12b: salen los kits de cóctel de dos botellas (Espresso Martini, Margarita, Sobremesa irlandesa)
 S['frescos_verano'] = spec(MAN, manijas([ANIMALCH], [SALROSADO]))
 S['brindis_dos'] = spec(MAN, manijas([SEXB], [(FLAUTA, G), (FLAUTA, dict(G, gap=0.4))]))
 for n, sp in S.items():

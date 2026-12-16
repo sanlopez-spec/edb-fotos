@@ -1,7 +1,7 @@
 # Cajas de regalo EDB (proyecto "Cajas de regalos")
 
 Fotos de las cajas armadas como productos para la categoría Regalos. Fondo blanco, 1280x1280.
-`fotos/` tiene las 48 boxes del lineup actual (ronda 12, 16/12). El detalle de cada ronda está más abajo.
+`fotos/` tiene las 45 boxes del lineup actual (ronda 12b, 16/12). El detalle de cada ronda está más abajo.
 
 ## Reglas de armado (Santiago, 15/12/2026)
 - **Margen:** Baron B, Chandon, Rutini, Trumpeter y Portillo le dejan poco margen. Van en una o dos boxes nada más (hoy: Box Rutini, Spritz y Grandes burbujas, que lleva el Baron B Heritage porque lo pidió Santiago). Las demás se arman con Cruzat, Salentein (Numina, Primus, espumantes), Catena Zapata, Laura Catena (Luca) y Ernesto Catena (Alma Negra), siempre que el stock alcance.
@@ -13,6 +13,9 @@ Fotos de las cajas armadas como productos para la categoría Regalos. Fondo blan
 - Capacidad:
   - caja de 3 divisiones: hasta 3 botellas + chocolates;
   - caja con manijas: hasta 2 botellas, o botella + copa o vasos. El copón Bulldog no entra en la caja con manijas.
+- **Maletín solo cuando hace falta** (16/12, 18:09): 3 botellas con chocolates van en la caja de 3 divisiones. El maletín es para 4 botellas, o para 3 con copas, vasos o bolsas de snacks.
+- **Cócteles:** cada ingrediente tiene que ser el que corresponde al cóctel. En el Negroni va un vermut rosso para coctelería, no uno para tomar solo como el La Copa.
+- **Licores:** nada de kits de cóctel de dos botellas sueltas (salieron Espresso Martini, Margarita y Sobremesa irlandesa). Las boxes de licores se arman con el criterio de las que ya vende EDB.
 
 > **Ronda 10 (15/12, 21 h): todo abajo.** Santiago pidió:
 > - que ningún producto quede arriba de la caja ("los chocolates colgados arriba de las cajas no quedan muy bien");
@@ -255,6 +258,15 @@ Recortes (en `herramientas/recortes_r12/`):
 - `limpiar.py base_clip` saca la sombra del piso (Salentein Reserva Rosé).
 - Las Copas Flauta, el par de Rona Solo y la Anna de Codorníu (botella blanca) se recortaron con rembg.
 - El Heritage se recortó sin su estuche.
+
+## Ronda 12b (16/12, 18:08)
+Correcciones de Santiago:
+- **box-negroni.jpg** ($101.500): sale el La Copa ("ese vermú se bebe solo") y entra el Vermouth Vincenzo Rosso, de Catena Zapata, hecho con la receta italiana de Vincenzo Catena. Su ficha lo sugiere para Negroni.
+- Pasan del maletín a la caja de 3 divisiones, con dos chocolates cada una ("si solo vas a agregar 3 vinos y un chocolate usá la caja de tres"):
+  - **box-iconos-de-catena-zapata-caja-3-divisiones.jpg** ($330.100): la N°2 va al lado del Malbec Argentino y el Cab. Sauv. al lado del Birth of Cabernet;
+  - **box-alta-gama-mas-alla-del-malbec-caja-3-divisiones.jpg** ($254.600): el chocolate Champagne va al lado del Cruzat Millésime y el Cab. Sauv. al lado del Nicola Catena;
+  - **box-burbujas-y-chocolate-caja-3-divisiones.jpg** ($98.100).
+- Salen Espresso Martini, Margarita y Sobremesa irlandesa. Santiago no les vio sentido. Las boxes de licores se rehacen con su criterio.
 
 ## herramientas/
 - bases/: las tres cajas limpias.
