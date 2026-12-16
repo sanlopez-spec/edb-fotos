@@ -202,6 +202,10 @@ Cambios:
 - **box-belgica-en-siete-estilos.jpg** ($77.300): Pretzel a la izquierda y Chips Honey Mustard a la derecha, un poco detrás de las botellas de las puntas. También es un maletín de importadas.
 - Regla: los vasos, copas y chupitos van al costado de la caja, nunca delante.
 
+## Ronda 11d (16/12, 11:43)
+- **box-belgica-en-siete-estilos.jpg:** Santiago dijo "esta me gusta mucho", pero pidió que la lata, la única chica, quede en el medio. Orden nuevo: Vedett, La Chouffe, Duvel, Saison Dupont (lata, al centro), Chimay Tripel, Monk's Café y Piraat.
+- **box-tres-trapenses-caja-3-divisiones.jpg** ($31.000): pidió una box del estilo de Tres artesanales (bolsa al costado y tres cervezas delante de la caja), con importadas que no se hayan usado. Lleva La Trappe Blond, Dubbel y Quadrupel (la abadía trapense de Koningshoeven, Holanda), con Chips Honey Mustard. Se probó la bolsa Teriyaki BBQ, pero la foto es borrosa.
+
 ## herramientas/
 - bases/: las tres cajas limpias.
 - disenos.json: dónde está el diseño de cada cara, en cm.
