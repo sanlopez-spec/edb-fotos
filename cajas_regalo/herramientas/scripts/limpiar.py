@@ -33,3 +33,11 @@ def light_base(pid, frac=0.07, thr=175):
 if __name__ == '__main__':
     fn = {'rowfill': rowfill, 'light_base': light_base}[sys.argv[1]]
     for pid in sys.argv[2:]: fn(pid)
+
+def base_clip(pid, frac=0.08, ref=0.85, pad=2):
+    """Saca lo que sobresale del ancho del cuerpo en la franja de abajo (sombra o reflejo del piso al costado)."""
+    p, im = _load(pid); a = im[..., 3]; h = a.shape[0]
+    xs = np.where(a[int(h * ref)] > 128)[0]; l, r = xs.min() - pad, xs.max() + pad
+    y0 = int(h * (1 - frac)); a[y0:, :max(0, l)] = 0; a[y0:, r + 1:] = 0
+    im[..., 3] = a; ys, xs2 = np.where(a > 20); im = im[ys.min():ys.max() + 1, xs2.min():xs2.max() + 1]
+    cv2.imwrite(p, im)

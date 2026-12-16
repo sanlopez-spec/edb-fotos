@@ -1,9 +1,10 @@
 # Cajas de regalo EDB (proyecto "Cajas de regalos")
 
 Fotos de las cajas armadas como productos para la categoría Regalos. Fondo blanco, 1280x1280.
+`fotos/` tiene las 48 boxes del lineup actual (ronda 12, 16/12). El detalle de cada ronda está más abajo.
 
 ## Reglas de armado (Santiago, 15/12/2026)
-- **Margen:** Baron B, Chandon, Rutini, Trumpeter y Portillo le dejan poco margen. Van en una o dos boxes nada más (hoy: Box Rutini y Spritz). Las demás se arman con Cruzat, Salentein (Numina, Primus, espumantes), Catena Zapata, Laura Catena (Luca) y Ernesto Catena (Alma Negra), siempre que el stock alcance.
+- **Margen:** Baron B, Chandon, Rutini, Trumpeter y Portillo le dejan poco margen. Van en una o dos boxes nada más (hoy: Box Rutini, Spritz y Grandes burbujas, que lleva el Baron B Heritage porque lo pidió Santiago). Las demás se arman con Cruzat, Salentein (Numina, Primus, espumantes), Catena Zapata, Laura Catena (Luca) y Ernesto Catena (Alma Negra), siempre que el stock alcance.
 - Los productos NO tapan el diseño de la caja (dibujo, logo ni textos). `fuera4.py` lo controla solo: `px_sobre_diseno` tiene que dar 0.
   - Maletín: las botellas van a los costados, sobre las franjas lisas, y los productos chicos en grupo arriba de la caja, en las puntas.
   - Caja con manijas y caja de 3 divisiones: el diseño ocupa toda la cara, así que los productos van al lado de la caja.
@@ -224,11 +225,44 @@ Santiago: "me gusta, pero por qué con artesanales solo hiciste 1, te pedí tres
 - **box-stella-artois-en-tres-versiones-caja-3-divisiones.jpg** ($13.900): Stella Artois Pure Gold, Stella Artois y Stella Artois Noire, en lata de 473. Lleva Chips Natural Sea Salt. Las fotos de Corona (con lima en el pico) y de Heineken lata (el nombre queda cortado) no sirven.
 - **Ojo:** las 6 latas artesanales salen de la foto de la tienda, que es de celular delante de la heladera. Se recortaron con rembg (`isnet-general-use`) y se ven más cálidas y un poco más blandas que el resto. Los recortes están en `herramientas/recortes_heladera/`. Si Santiago manda fotos con fondo blanco, se reemplazan y se vuelven a armar las dos boxes.
 
+## Ronda 12 (16/12, 14:18)
+Cambios que pidió Santiago y 8 boxes nuevas. Precio = suma de los productos en la tienda el 16/12, sin la caja.
+
+Cambios:
+- **box-burbujas-y-chocolate.jpg** ($98.100, antes Tres casas de burbujas): Alyda, Cruzat Cuvée Nature y Alma Negra Blanc de Blancs. Salen los snacks y entran, a las puntas, los chocolates rellenos La Goulue Champagne y Dulce de Leche.
+- **box-una-cena-tres-bodegas.jpg** ($98.500): salen los snacks y el chocolate, y entra el par de Copas de Vino Rona Solo 450 ml, al costado.
+- **box-para-todos-los-gustos.jpg** ($184.600, antes De la previa a la sobremesa): Vincenzo Rosso en lugar de La Fuerza (el Yzaguirre tiene 1 a 3) y Johnnie Walker Black Label en lugar de Jameson. La sidra no se sumó porque el maletín ya lleva 4 botellas.
+- **box-whisky-escoces-en-tres-estilos.jpg** ($288.600): Chivas Regal Extra 13 (blend), Monkey Shoulder (blended malt) y Glenlivet 12 (single malt), los tres de Speyside. La N°2 y el Dulce de Leche van a las puntas.
+- **box-negroni.jpg** ($102.000): Bulldog en lugar de Gordon's y Vermouth La Copa Rojo (González Byass) en lugar de Punt e Mes. El Carpano Antica tiene 4.
+- **box-iconos-de-catena-zapata.jpg** ($323.800) y **box-alta-gama-mas-alla-del-malbec.jpg** ($248.300): sale el destapador Schön. Santiago pidió uno clásico, pero ninguno llega a 5 unidades (Schön Double Lever 0, Wing 2, Sin Fin 1, Automático 2).
+- **box-grandes-blancos-de-uco.jpg** ($135.000): DV Catena Espumante Nature (Tupungato, stock 21) en lugar de Cruzat Finca La Dama (4).
+- **box-dos-clasicos-de-lujan-de-cuyo-caja-manijas.jpg** ($42.000): Don Nicanor Malbec (Nieto Senetiner) en lugar de Finca La Anita.
+- Nombres nuevos: Malbec en tres provincias pasa a **Malbec en tres regiones**, y De seco a dulce, a **Burbujas del aperitivo al postre**.
+- Salen Sidras para el brindis, Tequila y calaveras y Ron de Cuba y Venezuela.
+
+Nuevas:
+- **box-grandes-burbujas.jpg** ($469.600): Cruzat Millésime, Baron B Heritage y Veuve Clicquot, con chocolates Dulce de Leche y Champagne y 2 Copas Flauta Rona Gala. La Copa Swan que pidió Santiago tiene 2.
+- **box-tres-espumantes-para-el-brindis-caja-3-divisiones.jpg** ($65.500): Salentein Brut Rosé, Cruzat Premier Extra Brut y Anna de Codorníu Blanc de Blancs (cava).
+- **box-cervezas-sin-alcohol-caja-3-divisiones.jpg** ($16.100, tapada): Estrella Galicia 0,0 Tostada (lata), Corona Cero (porrón, al medio) y Darwin Irreal Nueva York Pilsen (lata), con Pretzel.
+- **box-espresso-martini-caja-manijas.jpg** ($56.000): Absolut Blue y Borghetti.
+- **box-margarita-caja-manijas.jpg** ($135.500): José Cuervo Especial Silver y Cointreau.
+- **box-sobremesa-irlandesa-caja-manijas.jpg** ($78.000): Jameson y Baileys.
+- **box-frescos-para-el-verano-caja-manijas.jpg** ($29.500): Animal Chardonnay y Salentein Reserva Rosé. No se llama "blanco y rosado" para no confundirla con la de espumantes.
+- **box-brindis-para-dos-caja-manijas.jpg** ($38.500): Salentein Extra Brut y 2 Copas Flauta Rona Gala.
+
+Recortes (en `herramientas/recortes_r12/`):
+- `scripts/espejo.py` separa una botella de su estuche: copia el borde limpio de la silueta del otro lado del eje. Se usó en Don Nicanor, Glenlivet 12 y Chivas Extra.
+- `limpiar.py base_clip` saca la sombra del piso (Salentein Reserva Rosé).
+- Las Copas Flauta, el par de Rona Solo y la Anna de Codorníu (botella blanca) se recortaron con rembg.
+- El Heritage se recortó sin su estuche.
+
 ## herramientas/
 - bases/: las tres cajas limpias.
 - disenos.json: dónde está el diseño de cada cara, en cm.
 - medidas.json: alto y ancho de cada producto, en cm.
 - scripts/fuera4.py y specs/*.json: arman cada foto. Cada producto lleva su id de Tiendanube, su alto en cm y su posición `x_cm`. Con `sobre_caja: true` va arriba de la caja. Con `dy_cm` va más adelante, y un spec con `"tapar": true` no controla el diseño.
 - scripts/r11.py: arma los specs de la ronda 11. `fila()` pone productos parados delante de la caja.
+- scripts/r12.py: arma los specs de la ronda 12. Con `unidades: 2` el par de copas Rona Solo cuenta como dos para el precio y el stock.
+- scripts/hoja.py: arma la hoja del lineup (las 48) y la de la ronda, con las etiquetas NUEVA y CAMBIADA.
 - scripts/limpiar_caja2.py: limpia la caja.
 - scripts/products.py y scripts/limpiar_base.py: recortan los productos y les sacan el reflejo de la base.
