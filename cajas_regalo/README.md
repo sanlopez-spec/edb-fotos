@@ -206,6 +206,17 @@ Cambios:
 - **box-belgica-en-siete-estilos.jpg:** Santiago dijo "esta me gusta mucho", pero pidió que la lata, la única chica, quede en el medio. Orden nuevo: Vedett, La Chouffe, Duvel, Saison Dupont (lata, al centro), Chimay Tripel, Monk's Café y Piraat.
 - **box-tres-trapenses-caja-3-divisiones.jpg** ($31.000): pidió una box del estilo de Tres artesanales (bolsa al costado y tres cervezas delante de la caja), con importadas que no se hayan usado. Lleva La Trappe Blond, Dubbel y Quadrupel (la abadía trapense de Koningshoeven, Holanda), con Chips Honey Mustard. Se probó la bolsa Teriyaki BBQ, pero la foto es borrosa.
 
+## Ronda 11e (16/12, 11:48)
+Santiago: "lindas lindas, hace mas convinaciones, 3 box mas importadas y 3 artesanales". Todas van en la caja de 3 divisiones, como Tres artesanales y Tres trapenses. Las bolsas van de un lado o del otro para que no se repitan las fotos.
+- **box-belgas-fuertes-caja-3-divisiones.jpg** ($39.500): Gulden Draak Blonde y Gulden Draak Red (Van Steenberge, 8%), con Delirium Tremens (Huyghe, 8,5%) al medio. Lleva Chips Natural Sea Salt.
+- **box-holanda-en-tres-estilos-caja-3-divisiones.jpg** ($29.100): Brouwerij 't IJ IJwit (witbier), La Trappe Blond (trapense) y Brouwerij 't IJ IPA. Lleva Chips Salt & Vinegar.
+- **box-para-el-calor-caja-3-divisiones.jpg** ($19.400): Bavaria Premium, DAB Radler Lemon y Berliner Pilsner, las tres en lata de 500. Lleva Chips Jalapeño Lime.
+- **box-jabalina-en-tres-estilos-caja-3-divisiones.jpg** ($21.100): Jabalina AAA Piernas de Ases, American IPA y West Coast Pilsner. Lleva Chips Honey Mustard.
+- **Artesanales:** las que tienen stock (Darwin, Manush, Minga Amber y Máquina, Prinston) solo tienen en la tienda fotos de celular delante de la heladera. Las que tienen buena foto están sin stock o ya se usaron. Por eso hay una sola artesanal nueva. Faltan fotos con fondo blanco para armar las otras dos:
+  - Maltosas: Minga Amber Lager, Darwin No Record Irish Red y Prinston Scottish William Wallace.
+  - IPA en tres escuelas: Darwin Atlas English IPA, Manush IPA y Darwin Cuasi NEIPA.
+- Recortes: `scripts/limpiar.py` agrega `rowfill`, que tapa huecos de alfa fila por fila (en la Gulden Draak Blonde había una raya vertical transparente), y `light_base`, que saca el reflejo del piso en las 't IJ. `scripts/hoja.py` arma la hoja del lineup.
+
 ## herramientas/
 - bases/: las tres cajas limpias.
 - disenos.json: dónde está el diseño de cada cara, en cm.

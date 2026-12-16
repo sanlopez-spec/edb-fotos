@@ -26,6 +26,9 @@ DARWIN,JAAA,JIPA,TEMPLE,GAAA,MINGA='198877742','361305812','213569699','36130614
 SOPH,PLEDGE='388491760','388491964'
 JWCP,HMUST,SV,TERI='388491099','35689638','58651581','361305585'
 TRB,TRD,TRQ='388491156','388491163','388491165'
+GDB,GDR,IJW,IJIPA,DELT='388491061','388491074','388490988','388490985','361305934'
+BERL,RADLER,BAV='388490983','361305774','58651402'
+SEASALT,JALAP='35689752','58651445'
 VEDETT,SAISON,CHOUFFE,DUVEL,CHIMAY,MONKS,PIRAAT='388491281','388491275','388491153','388491014','388490991','388491175','388491188'
 KSMOK,WARST,REEPER,PRETZ='361305755','361305634','361305910','198877758'
 PINTA,CALAV='361305692','209260515'
@@ -49,6 +52,10 @@ S['ambar_ipa_pinta']=spec(MAN,manijas([(PINTA,G),JAAA],[(PINTA,G),JIPA]))
 S['tres_artesanales']=spec(C3,[dict(_it(PRETZ,3.6,{'dy':0.9}),k=1.0)]+fila([MINGA,JWCP,DARWIN],18.6,1.8,k=1.02),tapar=True)
 #S['roja_compartir']=spec(MAN,manijas([BRED],[])+fila([(PINTA,{'vidrio':True,'vmin':0.28}),(PINTA,{'vidrio':True,'vmin':0.28})],15.2,1.7,gap=0.6,k=1.02),tapar=True)
 S['trapenses']=spec(C3,[dict(_it(HMUST,0.6,{'dy':0.9}),k=1.0)]+fila([TRB,TRD,TRQ],18.8,1.8,gap=0.6,k=1.02),tapar=True)
+S['belgas_fuertes']=spec(C3,[dict(_it(SEASALT,-0.6,{'dy':0.9}),k=1.0)]+fila([GDB,DELT,GDR],18.8,1.8,gap=0.6,k=1.02),tapar=True)
+S['holanda']=spec(C3,[dict(_it(SV,28.5,{'dy':0.9}),k=1.0)]+fila([IJW,TRB,IJIPA],11.2,1.8,gap=0.6,k=1.02),tapar=True)
+S['para_el_calor']=spec(C3,[dict(_it(JALAP,1.2,{'dy':0.9}),k=1.0)]+fila([BAV,RADLER,BERL],18.6,1.8,k=1.02),tapar=True)
+S['jabalina']=spec(C3,[dict(_it(HMUST,28.4,{'dy':0.9}),k=1.0)]+fila([JAAA,JIPA,JWCP],11.4,1.8,k=1.02),tapar=True)
 S['alemania']=spec(C3,[dict(_it(PRETZ,28.6,{'dy':0.9}),k=1.0)]+fila([WARST,REEPER,KSMOK],12.4,1.8,k=1.02),tapar=True)
 S['sobremesa_italiana']=spec(C3,caja3([FRANG],[AMARO])+fila([DISA],7.5,1.6,k=1.02),tapar=True)
 S['cremas']=spec(C3,caja3([BAIL,AMAR],[TAMBO]))
