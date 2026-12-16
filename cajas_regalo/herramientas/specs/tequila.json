@@ -2,6 +2,12 @@
  "caja": "work/base_logo_limpia.png",
  "caja_ancho_cm": 22,
  "caja_top_px": 170,
+ "diseno": [
+  0.3,
+  21.7,
+  0,
+  32
+ ],
  "items": [
   {
    "id": "361306179",
@@ -11,21 +17,16 @@
   {
    "id": "209260515",
    "alto": 7.5,
-   "x_cm": 11.34,
-   "dy_cm": 1.9,
-   "k": 1.02,
+   "x_cm": 25.79,
    "vidrio": true,
-   "vidrio_min": 0.34
+   "vidrio_min": 0.3
   },
   {
    "id": "209260515",
    "alto": 7.5,
-   "x_cm": 18.66,
-   "dy_cm": 1.9,
-   "k": 1.02,
+   "x_cm": 32.98,
    "vidrio": true,
-   "vidrio_min": 0.34
+   "vidrio_min": 0.3
   }
- ],
- "tapar": true
+ ]
 }

@@ -189,6 +189,19 @@ Fotos nuevas que se usaron: `zip7/` (lote nuevo con fotos de productos de Dux), 
 
 Sigue pendiente "Burbujas y Malbec" (Luigi Bosca Brut Nature + The Pledge): falta la foto del Brut Nature.
 
+## Ronda 11c (16/12, 11:36)
+Pedidos de Santiago:
+- "la Wolf te dije que no, no tenemos mucho stock de esa";
+- los vasos van al costado de la caja, porque adelante no se notan;
+- al maletín de cervezas importadas, sumarle pretzel y papas.
+
+Cambios:
+- **box-tres-artesanales-argentinas-caja-3-divisiones.jpg** ($23.100): sale la Wolf y entra la Jabalina West Coast Pilsener. Quedan Minga Brewmaster Festbier, Jabalina West Coast Pilsener y Darwin Galapa Hops APA, con Pretzel. Si llega una foto con fondo blanco de Manush, se puede sumar.
+- **box-ambar-e-ipa-en-pinta-caja-manijas.jpg** y **box-tequila-y-calaveras-caja-manijas.jpg**: los vasos pinta y los chupitos pasan al costado de la caja.
+- **box-ocho-estilos-de-cerveza.jpg** ($74.300): Pretzel y Chips Salt & Vinegar delante de la caja, entre las cervezas.
+- **box-belgica-en-siete-estilos.jpg** ($77.300): Pretzel a la izquierda y Chips Honey Mustard a la derecha, un poco detrás de las botellas de las puntas. También es un maletín de importadas.
+- Regla: los vasos, copas y chupitos van al costado de la caja, nunca delante.
+
 ## herramientas/
 - bases/: las tres cajas limpias.
 - disenos.json: dónde está el diseño de cada cara, en cm.
