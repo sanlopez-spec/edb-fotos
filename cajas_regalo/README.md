@@ -13,6 +13,24 @@ Fotos de las cajas armadas como productos para la categoría Regalos. Fondo blan
   - caja de 3 divisiones: hasta 3 botellas + chocolates;
   - caja con manijas: hasta 2 botellas, o botella + copa o vasos. El copón Bulldog no entra en la caja con manijas.
 
+> **Ronda 10 (15/12, 21 h): todo abajo.** Santiago pidió:
+> - que ningún producto quede arriba de la caja ("los chocolates colgados arriba de las cajas no quedan muy bien");
+> - pensar las combinaciones como un sommelier de vinos, de cervezas y de espirituosas.
+>
+> Todos los productos van ahora parados en el piso, a los costados de la caja. Se arman con `herramientas/scripts/lados.py`, que acomoda los productos de adentro hacia afuera:
+> - las bolsas van un poco detrás de la botella de afuera (`z: -1`) sin taparles el texto;
+> - cada chocolate va al lado del vino o del destilado con el que marida.
+>
+> Cambios de contenido:
+> - **Aperitivo italiano** pasó de la caja de 3 divisiones al maletín. Lleva papas con sal para el Aperol y el Campari, y la tableta N°2 para el Cynar, que es amaro: el aperitivo se acompaña con salado.
+> - **De la previa a la sobremesa:** 2 chocolates. El Cab. Sauv. va con el Alma Negra y la N°2 con el Jameson. Se sacaron los 2 de Dulce de Leche, que no van con un Nature seco.
+> - **Whisky escocés en tres estilos:** la N°2 (pimienta) va con el JW Double Black, que es ahumado y especiado, y el Dulce de Leche con el Monkey Shoulder, de vainilla y malta.
+> - **Brindis sin alcohol:**
+>   - el Dulce de Leche va con el Codorníu Zero, que la bodega sugiere con postres;
+>   - el pretzel va con las cervezas 0,0, como sugiere la ficha de Clausthaler;
+>   - salieron la tónica, el ginger ale y la N°2.
+> - **Ocho estilos de cerveza:** las 8 en fila, en orden de cata: de la lager más liviana a la ahumada.
+
 ## fotos/ (lineup de la ronda 8, 15/12)
 Reglas que pidió Santiago:
 - En cada box, vinos de la misma gama de precio. Nunca dos gamas de una misma bodega: no va DV Catena con Angélica Zapata.
@@ -111,7 +129,7 @@ Las cervezas Schöfferhofer, DAB y Clausthaler de botella no se usaron: sus foto
 - box-la-hora-del-vermut.jpg (maletín, $16.500–17.500):
   - Tres vermuts argentinos de autor: Lunfa (Buenos Aires), Primmo (La Cumbre, Córdoba) y Desconfiado (Mendoza).
   - Arriba, papas, como en el bodegón: Chips Sea Salt y Chips Salt & Vinegar.
-- box-aperitivo-italiano-caja-3-divisiones.jpg ($12.000–14.200):
+- box-aperitivo-italiano.jpg (ahora en maletín) ($12.000–14.200):
   - Aperol para el Spritz, Campari para el Negroni y Cynar con pomelo.
   - Chocolates N°2 y Cab. Sauv.
 - box-bourbon-o-scotch-caja-manijas.jpg ($65.000): Buffalo Trace (Kentucky straight bourbon) contra Old Parr 12 años (blended Scotch).
