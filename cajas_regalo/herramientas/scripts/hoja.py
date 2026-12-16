@@ -7,11 +7,11 @@ from PIL import Image, ImageDraw, ImageFont
 import json, os, sys
 os.chdir('/home/claude/cajas')
 MAL, C3, MAN = 'Maletín', 'caja 3 divisiones', 'caja manijas'
-orden = [(n, MAL) for n in ['Grandes burbujas', 'Grandes blancos de Uco', 'Una cena tres bodegas', 'Para todos los gustos',
+orden = [(n, MAL) for n in ['Burbujas y chocolate', 'Grandes burbujas', 'Grandes blancos de Uco', 'Una cena tres bodegas', 'Para todos los gustos',
                             'Whisky escocés en tres estilos', 'La hora del vermut', 'Aperitivo italiano', 'Negroni', 'Gin Tonic',
                             'Ocho estilos de cerveza', 'Bélgica en siete estilos', 'Brindis sin alcohol']] + \
         [(n, C3) for n in ['Del varietal al gran corte', 'Los tres Catena', 'Malbec en tres regiones', 'Burdeos en los Andes',
-                           'Íconos de Catena Zapata', 'Alta gama más allá del Malbec', 'Burbujas y chocolate',
+                           'Íconos de Catena Zapata', 'Alta gama más allá del Malbec',
                            'Burbujas del aperitivo al postre', 'Tres espumantes para el brindis', 'Tres artesanales argentinas',
                            'Jabalina en tres estilos', 'Maltosas argentinas', 'IPA en tres escuelas', 'Tres trapenses', 'Belgas fuertes',
                            'Holanda en tres estilos', 'Alemania en tres estilos', 'Para el calor', 'Stella Artois en tres versiones',

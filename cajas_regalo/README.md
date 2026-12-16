@@ -1,7 +1,7 @@
 # Cajas de regalo EDB (proyecto "Cajas de regalos")
 
 Fotos de las cajas armadas como productos para la categoría Regalos. Fondo blanco, 1280x1280.
-`fotos/` tiene las 45 boxes del lineup actual (ronda 12b, 16/12). El detalle de cada ronda está más abajo.
+`fotos/` tiene las 45 boxes del lineup actual (ronda 12c, 16/12). El detalle de cada ronda está más abajo.
 
 ## Reglas de armado (Santiago, 15/12/2026)
 - **Margen:** Baron B, Chandon, Rutini, Trumpeter y Portillo le dejan poco margen. Van en una o dos boxes nada más (hoy: Box Rutini, Spritz y Grandes burbujas, que lleva el Baron B Heritage porque lo pidió Santiago). Las demás se arman con Cruzat, Salentein (Numina, Primus, espumantes), Catena Zapata, Laura Catena (Luca) y Ernesto Catena (Alma Negra), siempre que el stock alcance.
@@ -267,6 +267,12 @@ Correcciones de Santiago:
   - **box-alta-gama-mas-alla-del-malbec-caja-3-divisiones.jpg** ($254.600): el chocolate Champagne va al lado del Cruzat Millésime y el Cab. Sauv. al lado del Nicola Catena;
   - **box-burbujas-y-chocolate-caja-3-divisiones.jpg** ($98.100).
 - Salen Espresso Martini, Margarita y Sobremesa irlandesa. Santiago no les vio sentido. Las boxes de licores se rehacen con su criterio.
+
+## Ronda 12c (16/12, 18:20)
+- **box-burbujas-y-chocolate.jpg** ($110.700) vuelve al maletín, porque los espumantes son botellas gordas y no entran en la caja de 3. Lleva 4 chocolates, 2 tabletas y 2 rellenos, sin el Champagne, como pidió Santiago. A la izquierda, N°4 Almendras y Malbec Rosé; a la derecha, Torrontés y N°3 Sal Marina. Va a entrar más stock de chocolate.
+- **box-negroni.jpg** ($101.000) y **box-para-todos-los-gustos.jpg** ($184.100): la botella del Vincenzo se veía rara. Va el Vermouth Juana Rosso (stock 13), que su ficha sugiere para Negroni y Americano.
+- El chocolate Champagne sale también de **Alta gama** (va el Torrontés) y de **Grandes burbujas** (va la N°3 Sal Marina).
+- Recortes: las fotos de las tabletas N°3 y N°4 traen la caja y la barra en papel dorado; queda solo la caja, como en la N°2. Los rellenos Torrontés y Malbec Rosé salen de `sueltas/`.
 
 ## herramientas/
 - bases/: las tres cajas limpias.

@@ -33,24 +33,28 @@ MONKEY, CHIVX, GLEN12 = '97647794', '37148062', '83685993'
 ABS, BORG, CUERVO, COINT, JAMESON, BAIL = '37148234', '37148105', '37148222', '37148125', '37148068', '37148099'
 # chocolates, vasos, copas y snacks
 CABS, DDL, N2, CHAMP = '83685859', '197073798', '97647763', '388491533'
+# 12c: tabletas N°3 Sal Marina y N°4 Almendras, rellenos Torrontés y Malbec Rosé; vermut Juana Rosso
+N3, N4, TORR, MROSE, JUANA = '97647765', '95233606', '83685863', '83685865', '361305900'
 VASO, FLAUTA, COPAS = '197073699', '361305688', '211470057'
 SEASALT, JALAP, PRETZ = '35689752', '58651445', '198877758'
 EST00, CORONA0, DARWINNY = '361305667', '388490995', '361305697'
 S = {}
 # --- cambios en boxes existentes ---
 # 12b: 3 botellas + chocolates van en la caja de 3 divisiones, no en el maletín (Santiago, 16/12 18:09)
-S['burbujas_chocolate'] = spec(C3, caja3([CUVEE, ALYDA, CHAMP], [ALMABDB, DDL]))
+# 12c: los espumantes son botellas gordas y no entran en la de 3: maletín con 2 tabletas y 2 rellenos (sin el Champagne)
+S['burbujas_chocolate'] = spec(MAL, maletin([CUVEE, ALYDA, MROSE, N4], [ALMABDB, TORR, N3]))
 S['cena'] = spec(MAL, maletin([DVMM, ALYDA], [ICE, (COPAS, G)]))
-S['para_todos'] = spec(MAL, maletin([CUVEE, VINC, CABS], [ALMANEGRA, JWB, N2]))
+S['para_todos'] = spec(MAL, maletin([CUVEE, JUANA, CABS], [ALMANEGRA, JWB, N2]))
 S['whisky_escoces'] = spec(MAL, maletin([MONKEY, CHIVX, N2], [GLEN12, (VASO, G), (VASO, G), DDL]))
 # 12b: La Copa es un vermut para tomar solo; para Negroni, un rosso: Vincenzo (Catena Zapata, receta italiana)
-S['negroni'] = spec(MAL, maletin([CAMPARI, BULLDOG], [VINC, (VASO, G), (VASO, G)]))
+# 12c: la botella del Vincenzo se ve rara: Juana Rosso
+S['negroni'] = spec(MAL, maletin([CAMPARI, BULLDOG], [JUANA, (VASO, G), (VASO, G)]))
 S['iconos'] = spec(C3, caja3([NICOLAS, MARG, N2], [BIRTH, CABS]))
-S['alta_gama'] = spec(C3, caja3([PMERLOT, MILLE, CHAMP], [NICOLA, CABS]))
+S['alta_gama'] = spec(C3, caja3([PMERLOT, MILLE, TORR], [NICOLA, CABS]))
 S['blancos_uco'] = spec(MAL, maletin([DVNAT, PCHARD, (SEASALT, BAG)], [ORANGE, (JALAP, BAG)]))
 S['lc_dos_clasicos'] = spec(MAN, manijas([NICANOR], [LBM]))
 # --- boxes nuevas ---
-S['grandes_burbujas'] = spec(MAL, maletin([HERIT, MILLE, DDL], [VEUVE, (FLAUTA, G), (FLAUTA, G), CHAMP]))
+S['grandes_burbujas'] = spec(MAL, maletin([HERIT, MILLE, DDL], [VEUVE, (FLAUTA, G), (FLAUTA, G), N3]))
 S['tres_brindis'] = spec(C3, caja3([PREMIER, SROSE], [ANNA]))
 S['cervezas_0'] = spec(C3, [dict(_it(PRETZ, 2.8, {'dy': 0.9}), k=1.0)] + fila([EST00, CORONA0, DARWINNY], 18.4, 1.8, gap=0.4, k=1.02), tapar=True)
 # 12b: salen los kits de cóctel de dos botellas (Espresso Martini, Margarita, Sobremesa irlandesa)
