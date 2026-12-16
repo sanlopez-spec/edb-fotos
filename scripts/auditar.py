@@ -6,6 +6,7 @@ una foto nueva (archivo con nombre = código), si la botella está cortada
 (el objeto toca un borde de la imagen) y si la foto nueva está repetida.
 Resultado: auditoria/catalogo.csv y auditoria/_cortadas_N.jpg (hojas de revisión).
 # 08/12: corrida para revisar bases cortadas en vinos y espumantes (ver corte.py en el chat).
+# 16/12: también cuenta como nueva la foto con nombre = ID de Tiendanube (lotes zip8, zipv, zipvi, zip7, sueltas, santi12).
 """
 import csv, io, json, os, re, html
 from concurrent.futures import ThreadPoolExecutor
@@ -46,6 +47,16 @@ def imagenes(t):
         if f not in vis:
             vis.add(f); res.append((f, m.group(0) if m.group(0).startswith("http") else "https:" + m.group(0)))
     return res
+
+
+# Fotos nuevas subidas desde este repo: nombre = código (0445-v), código con sufijo (0445-vb, 0445-v_v2),
+# ID de Tiendanube (388491630_v1, 58651407c_v1) o ID con "z" adelante (z102802734). Después Tiendanube agrega "-<hash>".
+NUEVA = re.compile(r"^(?:z?\d{8,10}[bc]?(?:_v\d+)?|\d{4}-[a-z][bc]?(?:_v\d+)?)-[0-9a-f]{16,}$")
+
+
+def es_foto_nueva(f, codl=""):
+    f = f.lower()
+    return bool((codl and f.startswith(codl + "-")) or NUEVA.match(f))
 
 
 def cortada(url):
@@ -100,9 +111,9 @@ def leer(url):
             imgs = [(f.group(1) if f else og.group(1), og.group(1))]
     cod = dec(sku.group(1)) if sku else ""
     codl = cod.lower()
-    nuevas = [f for f, _ in imgs if codl and f.startswith(codl + "-")]
+    nuevas = [f for f, _ in imgs if es_foto_nueva(f, codl)]
     primera = imgs[0] if imgs else ("", "")
-    es_nueva = bool(codl) and primera[0].startswith(codl + "-")
+    es_nueva = bool(primera[0]) and es_foto_nueva(primera[0], codl)
     c, lados = cortada(primera[1]) if primera[1] else ("", "")
     fb = FONDO.get(primera[1], "")
     return {"fondo_blanco": fb, "url": url, "id": pid.group(1) if pid else "", "codigo": cod,
