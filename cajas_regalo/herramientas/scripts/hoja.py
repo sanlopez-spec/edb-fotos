@@ -4,7 +4,7 @@ import json, os, sys
 os.chdir('/home/claude/cajas')
 MAL, C3, MAN = 'Maletín', 'caja 3 divisiones', 'caja manijas'
 orden = [(n, MAL) for n in ['Tres casas de burbujas','Grandes blancos de Uco','Una cena tres bodegas','Alta gama más allá del Malbec','Íconos de Catena Zapata','De la previa a la sobremesa','Whisky escocés en tres estilos','La hora del vermut','Aperitivo italiano','Ocho estilos de cerveza','Bélgica en siete estilos','Brindis sin alcohol','Negroni','Gin Tonic']] + \
-        [(n, C3) for n in ['Del varietal al gran corte','Los tres Catena','De seco a dulce','Malbec en tres provincias','Burdeos en los Andes','Tres artesanales argentinas','Jabalina en tres estilos','Tres trapenses','Belgas fuertes','Holanda en tres estilos','Alemania en tres estilos','Para el calor','Sidras para el brindis']] + \
+        [(n, C3) for n in ['Del varietal al gran corte','Los tres Catena','De seco a dulce','Malbec en tres provincias','Burdeos en los Andes','Tres artesanales argentinas','Jabalina en tres estilos','Maltosas argentinas','IPA en tres escuelas','Tres trapenses','Belgas fuertes','Holanda en tres estilos','Alemania en tres estilos','Para el calor','Stella Artois en tres versiones','Sidras para el brindis']] + \
         [(n, MAN) for n in ['Chardonnay de Gualtallary','Malbec de altura','Blanco y rosado de alta gama','Rutini','Bourbon o Scotch','Spritz','Whisky','Malbec de todos los días','Dos clásicos de Luján de Cuyo','Malbec y Cabernet','Ámbar e IPA en pinta','Ron de Cuba y Venezuela','Tequila y calaveras']]
 assert len(orden) == len(os.listdir('lineup')), (len(orden), len(os.listdir('lineup')))
 nuevas = {v[0] for v in json.load(open('work/r11/nuevas.json')).values()}

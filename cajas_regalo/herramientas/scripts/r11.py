@@ -29,6 +29,8 @@ TRB,TRD,TRQ='388491156','388491163','388491165'
 GDB,GDR,IJW,IJIPA,DELT='388491061','388491074','388490988','388490985','361305934'
 BERL,RADLER,BAV='388490983','361305774','58651402'
 SEASALT,JALAP='35689752','58651445'
+MINGAA,NOREC,WALLACE,ATLAS,MANIPA,CUASI='52852240','52861570','202160493','52861565','197539447','92292507'
+STELLA,NOIRE,PGOLD='206647165','361306141','361306144'
 VEDETT,SAISON,CHOUFFE,DUVEL,CHIMAY,MONKS,PIRAAT='388491281','388491275','388491153','388491014','388490991','388491175','388491188'
 KSMOK,WARST,REEPER,PRETZ='361305755','361305634','361305910','198877758'
 PINTA,CALAV='361305692','209260515'
@@ -56,6 +58,9 @@ S['belgas_fuertes']=spec(C3,[dict(_it(SEASALT,-0.6,{'dy':0.9}),k=1.0)]+fila([GDB
 S['holanda']=spec(C3,[dict(_it(SV,28.5,{'dy':0.9}),k=1.0)]+fila([IJW,TRB,IJIPA],11.2,1.8,gap=0.6,k=1.02),tapar=True)
 S['para_el_calor']=spec(C3,[dict(_it(JALAP,1.2,{'dy':0.9}),k=1.0)]+fila([BAV,RADLER,BERL],18.6,1.8,k=1.02),tapar=True)
 S['jabalina']=spec(C3,[dict(_it(HMUST,28.4,{'dy':0.9}),k=1.0)]+fila([JAAA,JIPA,JWCP],11.4,1.8,k=1.02),tapar=True)
+S['maltosas']=spec(C3,[dict(_it(PRETZ,2.6,{'dy':0.9}),k=1.0)]+fila([MINGAA,NOREC,WALLACE],18.6,1.8,k=1.02),tapar=True)
+S['ipa_escuelas']=spec(C3,[dict(_it(JALAP,28.6,{'dy':0.9}),k=1.0)]+fila([ATLAS,MANIPA,CUASI],11.4,1.8,k=1.02),tapar=True)
+S['stella']=spec(C3,[dict(_it(SEASALT,1.4,{'dy':0.9}),k=1.0)]+fila([PGOLD,STELLA,NOIRE],18.6,1.8,k=1.02),tapar=True)
 S['alemania']=spec(C3,[dict(_it(PRETZ,28.6,{'dy':0.9}),k=1.0)]+fila([WARST,REEPER,KSMOK],12.4,1.8,k=1.02),tapar=True)
 S['sobremesa_italiana']=spec(C3,caja3([FRANG],[AMARO])+fila([DISA],7.5,1.6,k=1.02),tapar=True)
 S['cremas']=spec(C3,caja3([BAIL,AMAR],[TAMBO]))

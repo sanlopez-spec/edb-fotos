@@ -217,6 +217,13 @@ Santiago: "lindas lindas, hace mas convinaciones, 3 box mas importadas y 3 artes
   - IPA en tres escuelas: Darwin Atlas English IPA, Manush IPA y Darwin Cuasi NEIPA.
 - Recortes: `scripts/limpiar.py` agrega `rowfill`, que tapa huecos de alfa fila por fila (en la Gulden Draak Blonde había una raya vertical transparente), y `light_base`, que saca el reflejo del piso en las 't IJ. `scripts/hoja.py` arma la hoja del lineup.
 
+## Ronda 11f (16/12, 12:03)
+Santiago: "me gusta, pero por qué con artesanales solo hiciste 1, te pedí tres, y hacé una con industriales".
+- **box-maltosas-argentinas-caja-3-divisiones.jpg** ($19.100): Minga Amber Lager, Darwin No Record (Irish Red) y Prinston William Wallace (Scottish), de la más liviana a la más maltosa. Lleva Pretzel.
+- **box-ipa-en-tres-escuelas-caja-3-divisiones.jpg** ($22.400): Darwin Atlas (English IPA), Manush IPA (con lúpulos Nugget y Cascade) y Darwin Cuasi (New England IPA). Lleva Chips Jalapeño Lime.
+- **box-stella-artois-en-tres-versiones-caja-3-divisiones.jpg** ($13.900): Stella Artois Pure Gold, Stella Artois y Stella Artois Noire, en lata de 473. Lleva Chips Natural Sea Salt. Las fotos de Corona (con lima en el pico) y de Heineken lata (el nombre queda cortado) no sirven.
+- **Ojo:** las 6 latas artesanales salen de la foto de la tienda, que es de celular delante de la heladera. Se recortaron con rembg (`isnet-general-use`) y se ven más cálidas y un poco más blandas que el resto. Los recortes están en `herramientas/recortes_heladera/`. Si Santiago manda fotos con fondo blanco, se reemplazan y se vuelven a armar las dos boxes.
+
 ## herramientas/
 - bases/: las tres cajas limpias.
 - disenos.json: dónde está el diseño de cada cara, en cm.
