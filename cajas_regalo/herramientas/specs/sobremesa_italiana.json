@@ -1,0 +1,24 @@
+{
+ "caja": "work/base_ilustrada_limpia.png",
+ "caja_ancho_cm": 30,
+ "items": [
+  {
+   "id": "37148128",
+   "alto": 27,
+   "x_cm": -5.9
+  },
+  {
+   "id": "361305708",
+   "alto": 24,
+   "x_cm": 34.99
+  },
+  {
+   "id": "37148127",
+   "alto": 25,
+   "x_cm": 7.5,
+   "dy_cm": 1.6,
+   "k": 1.02
+  }
+ ],
+ "tapar": true
+}

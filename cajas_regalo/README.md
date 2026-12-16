@@ -134,10 +134,47 @@ Las cervezas Schöfferhofer, DAB y Clausthaler de botella no se usaron: sus foto
   - Chocolates N°2 y Cab. Sauv.
 - box-bourbon-o-scotch-caja-manijas.jpg ($65.000): Buffalo Trace (Kentucky straight bourbon) contra Old Parr 12 años (blended Scotch).
 
+## Ronda 11 (15/12, 23:30): low cost, cervezas, otras bebidas y cajas tapadas
+Santiago pidió:
+- boxes low cost con La Flor, La Zulema, The Pledge, Sophenia Estate (el Cabernet), Luigi Bosca Brut Nature, Luigi Bosca Malbec y Finca La Anita;
+- más boxes de cervezas, artesanales y otras bebidas, pensando en todo lo que se vende;
+- tapar alguna caja cada tanto, porque la foto de la caja se repite en todas.
+
+En 6 de las 10 boxes nuevas hay productos parados delante de la caja (`"tapar": true` en el spec, sin control de diseño). El logo EDB queda siempre a la vista.
+
+Suma de los productos a precio de tienda del 15/12 (sin la caja):
+- box-malbec-de-todos-los-dias-caja-manijas.jpg ($22.500, low cost): La Zulema Malbec y La Flor Malbec, las dos de Pulenta Estate (Alto Agrelo). Las pidió juntas Santiago.
+- box-dos-clasicos-de-lujan-de-cuyo-caja-manijas.jpg ($39.000, low cost): Finca La Anita Malbec (Agrelo, 1992) y Luigi Bosca Malbec (familia Arizu, desde 1901).
+- box-siete-artesanales-argentinas.jpg (maletín, $47.200, tapada): de la más liviana a la más lupulada. Beagle Golden Ale y Red Ale (Ushuaia), adelante 4 latas: Darwin Galapa Hops APA, Jabalina AAA, Temple Wolf IPA y Jabalina American IPA, y a la derecha Beagle IPA y Pretzel.
+- box-una-roja-para-compartir-caja-manijas.jpg ($13.900, tapada): Beagle Red Ale 1 L y 2 Vasos Pinta Liso adelante.
+- box-alemania-en-tres-estilos-caja-3-divisiones.jpg ($21.500, tapada): Warsteiner (pilsener), Reeper B. (weissbier) y Kaiserdom Smoked (rauchbier de Bamberg), con Pretzel.
+- box-sobremesa-italiana-caja-3-divisiones.jpg ($164.500, tapada): Disaronno (amaretto), Frangelico (avellana) y Vecchio Amaro del Capo (amaro de Calabria).
+- box-cremas-de-tres-paises-caja-3-divisiones.jpg ($125.500): Baileys (Irlanda), Amarula (Sudáfrica) y Tambo, licor de dulce de leche (Argentina).
+- box-ron-de-cuba-y-venezuela-caja-manijas.jpg ($94.500): Havana Club 7 Años y Santa Teresa Gran Reserva.
+- box-tequila-y-calaveras-caja-manijas.jpg ($89.000, tapada): Tequila Herradura Reposado y 2 Chupitos Calavera adelante.
+- box-sidras-para-el-brindis-caja-3-divisiones.jpg ($21.600, low cost, tapada): Sidra 1888 y, adelante, sidras 500 de pera y rosada (Patagonia).
+
+Pendientes de foto (no hay foto en el repo ni en la tienda):
+- Malbec y Cabernet (caja manijas): Luigi Bosca Malbec y Finca Sophenia Estate Cab. Sauv. Falta la foto del Sophenia.
+- Burbujas y Malbec (caja manijas): Luigi Bosca Brut Nature y The Pledge Malbec. Faltan las dos fotos, y la publicación del Brut Nature no está vinculada a Dux (no tiene stock cargado).
+
+Fotos descartadas:
+- Guten Bier Light Lager 1 L: tiene marca de agua.
+- Sidra Las Perdices de pera: la foto está borrosa.
+- Limoncello Strega: la foto es la del Liquore Strega.
+- Tía María Cream: la foto es la de la Tía María común.
+- Juguetes Perdidos Red Session IPA: la foto parece un render.
+
+Arreglos:
+- Se rellenó el borde de la lata Reeper B y se rehízo box-ocho-estilos-de-cerveza.jpg.
+- Las latas nuevas se recortan con `scripts/fix_lata.py`, que rellena las mordidas del borde de arriba y saca el reflejo claro de abajo.
+- A La Flor se le borró la añada de la etiqueta.
+
 ## herramientas/
 - bases/: las tres cajas limpias.
 - disenos.json: dónde está el diseño de cada cara, en cm.
 - medidas.json: alto y ancho de cada producto, en cm.
-- scripts/fuera4.py y specs/*.json: arman cada foto. Cada producto lleva su id de Tiendanube, su alto en cm y su posición `x_cm`. Con `sobre_caja: true` va arriba de la caja.
+- scripts/fuera4.py y specs/*.json: arman cada foto. Cada producto lleva su id de Tiendanube, su alto en cm y su posición `x_cm`. Con `sobre_caja: true` va arriba de la caja. Con `dy_cm` va más adelante, y un spec con `"tapar": true` no controla el diseño.
+- scripts/r11.py: arma los specs de la ronda 11. `fila()` pone productos parados delante de la caja.
 - scripts/limpiar_caja2.py: limpia la caja.
 - scripts/products.py y scripts/limpiar_base.py: recortan los productos y les sacan el reflejo de la base.

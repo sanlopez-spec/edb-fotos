@@ -1,0 +1,31 @@
+{
+ "caja": "work/base_logo_limpia.png",
+ "caja_ancho_cm": 22,
+ "caja_top_px": 170,
+ "items": [
+  {
+   "id": "201162615",
+   "alto": 30,
+   "x_cm": -4.88
+  },
+  {
+   "id": "361305692",
+   "alto": 15,
+   "x_cm": 10.74,
+   "dy_cm": 1.7,
+   "k": 1.02,
+   "vidrio": true,
+   "vidrio_min": 0.28
+  },
+  {
+   "id": "361305692",
+   "alto": 15,
+   "x_cm": 19.66,
+   "dy_cm": 1.7,
+   "k": 1.02,
+   "vidrio": true,
+   "vidrio_min": 0.28
+  }
+ ],
+ "tapar": true
+}
