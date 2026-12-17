@@ -319,6 +319,15 @@ Santiago: "armame otra página de revisión con más box de regalo, siento que a
   - **box-single-malt-escoces-caja-manijas.jpg** ("con los vasos Glenlivet"): The Glenlivet 12 con 2 Vasos Whisky Glenlivet (361306057, $12.000, stock 6). Queda en $116.000. El recorte del vaso está en `herramientas/recortes_r14/`, con la silueta por envolvente convexa, y en `medidas.json` tiene 9,5 cm de alto.
 - No volvieron (chocan con reglas posteriores): Burbujas y Trío Burbujas (Chandon con Baron B, la misma bodega), Trío Catena Zapata (DV Catena con Angélica), Trío Rutini (el Cabernet-Malbec cuesta la mitad), Alta Gama (precios muy distintos; su versión nueva no fue), Gin Bulldog, Negroni y Gin Tonic (esperan la caja de gin), Fernet (falta la foto del vaso real) y los tríos de una sola bodega de la ronda 7.
 
+## carga/ (17/12): paquete para el chat que carga las boxes en la tienda
+- Santiago aprobó por chat ("perfecto") la Ocho estilos de la ronda 13c y los cambios de Angélica Zapata a la mesa y Single malt escocés.
+- `Cajas de regalo EDB - PNG para cargar.zip` (26,6 MB; no está en el repo, se rearma con `herramientas/scripts/carga.py`):
+  - 29 PNG de 1280 x 1280, re-renderizados desde los specs y comparados con las fotos aprobadas. La de Bélgica sale de la foto aprobada, porque el recorte del pretzel cambió después.
+  - `Contenido de las boxes.csv`: una fila por box (31). Tiene IDs de Tiendanube y SKUs de Dux con cantidad, la caja vacía, el precio con y sin caja (tienda al 17/12), cuántas se pueden armar hoy, estado, notas e idea para la descripción.
+  - `LEEME.txt`: cómo se cargan (kits nativos de Tiendanube con la caja vacía), los pendientes y el stock bajo.
+- Pendientes, que no se cargan todavía: Spritz (falta el Freixenet Italian en la tienda), Frescos para el verano (falta la foto del Carmela Benegas Rosé, que ya tiene stock 18) y Bélgica en nueve estilos (falta la foto de la Gulden Draak Classic).
+- Los datos de la tienda que usa el CSV están en `herramientas/carga/tienda_171217.json`, y la box → spec en `herramientas/carga/carga_boxes.json`.
+
 ## herramientas/
 - bases/: las tres cajas limpias.
 - disenos.json: dónde está el diseño de cada cara, en cm.

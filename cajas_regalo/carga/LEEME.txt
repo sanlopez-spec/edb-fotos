@@ -1,0 +1,31 @@
+CAJAS DE REGALO EDB: PAQUETE PARA CARGAR EN LA TIENDA (17/12/2026)
+
+QUÉ HAY EN EL ZIP
+- 29 fotos PNG de 1280 x 1280, una por box. El nombre del archivo es el nombre de la box y el tipo de caja. Santiago las aprobó el 17/12.
+- "Contenido de las boxes.csv" (separado por punto y coma, en UTF-8): una fila por box, 31 en total. Son las 29 de las fotos y 2 pendientes sin foto.
+  Columnas: box, categoría, archivo, caja, productos, IDs de Tiendanube con cantidad, SKUs de Dux con cantidad, productos distintos contando la caja, precio de los productos y con la caja (precios de la tienda al 17/12), cuántas se pueden armar hoy, estado, notas e idea para la descripción.
+
+CÓMO SE CARGAN (plan del 16/12, tarjeta de Trello "Cargar las EDB Box con stock automático")
+- Cada box es un kit nativo de Tiendanube: sus productos más la caja vacía, cada uno con su cantidad, con 0% de descuento. Así el precio es la suma de todo y el stock sale de los componentes.
+- Ninguna box pasa de 10 productos distintos contando la caja.
+- Cajas vacías:
+  - Maletín: Caja de Carton EDB Box Maletin (SKU 4498-O, id 361305653).
+  - Caja de 3 divisiones: Caja de carton EDB BOX Vinos (SKU 2200-O, id 361305650).
+  - Caja con manijas: Caja de Carton EDB BOX x2 Botellas (SKU 4324-O, id 361305649). Hoy tiene stock 0 y está oculta, así que las 13 boxes de manijas van a quedar sin stock hasta que se cargue en Dux.
+- Foto: el PNG va en la posición 1, con el nombre de la box como texto alternativo.
+- Descripción: la idea de la columna "Idea para la descripción", los productos incluidos con su tamaño y origen, y las medidas de la caja.
+- Categoría: Regalos (42451152). Las boxes viejas que están ocultas en Regalos no se usan.
+
+PENDIENTES (NO CARGAR TODAVÍA)
+- Spritz: lleva el Freixenet Italian, que todavía no está cargado en la tienda. La foto muestra el Freixenet Prosecco, que no es el producto del kit.
+- Frescos para el verano (no tiene foto en este ZIP): lleva el Carmela Benegas Rosé en lugar del Salentein Rosé y cambia de nombre. El Carmela tiene stock 18, pero no tiene foto.
+- Bélgica en siete estilos (no tiene foto en este ZIP): va sin snacks y suma la Delirium Argentum y la Gulden Draak Classic, y pasa a llamarse "Bélgica en nueve estilos". La Gulden Draak Classic no tiene foto.
+
+STOCK BAJO AL 17/12 (mínimo 5 unidades, y 8 para lo que va de a 2)
+- La Goulue Barra de Chocolate Cab. Sauv. (4): va en 4 boxes.
+- Los 4 chocolates de Burbujas y chocolate: Tableta N°3 (4), Tableta N°4 (3), Barra Torrontés (4) y Barra Malbec Rosé (2). Santiago avisó que entra más.
+- Pretzel Malteado Premium 300 g (4): va en Ocho estilos de cerveza.
+- Vaso Whisky Glenlivet (6): va de a 2 en Single malt escocés.
+
+PRETZEL
+En Cervezas sin alcohol y en Brindis sin alcohol el kit lleva el Pretzel de 150 g (3091-O). La foto muestra el paquete de 300 g de la misma marca, porque la foto del de 150 g en la tienda muestra palitos.

@@ -1,0 +1,333 @@
+{
+ "Malbec de todos los días": {
+  "jpg": "Box Malbec de todos los días - caja manijas.jpg",
+  "spec": "/home/claude/edb-fotos/cajas_regalo/herramientas/specs/lc_todos_los_dias.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "198877735": 1,
+   "361306118": 1
+  }
+ },
+ "Malbec y Cabernet": {
+  "jpg": "Box Malbec y Cabernet - caja manijas.jpg",
+  "spec": "/home/claude/edb-fotos/cajas_regalo/herramientas/specs/lc_malbec_cabernet.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "36786246": 1,
+   "388491760": 1
+  }
+ },
+ "Malbec de altura": {
+  "jpg": "Box Malbec de altura - caja manijas.jpg",
+  "spec": "/home/claude/edb-fotos/cajas_regalo/herramientas/specs/m_malbec_altura.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "83685802": 1,
+   "197031623": 1
+  }
+ },
+ "Malbec en tres regiones": {
+  "jpg": "Box Malbec en tres regiones - caja 3 divisiones.jpg",
+  "spec": "/home/claude/edb-fotos/cajas_regalo/herramientas/specs/d3_provincias.json",
+  "caja_png": "base_ilustrada_limpia.png",
+  "items": {
+   "197031873": 1,
+   "197031870": 1,
+   "97647763": 1,
+   "36786210": 1,
+   "83685859": 1
+  }
+ },
+ "Burbujas y chocolate": {
+  "jpg": "Box Burbujas y chocolate - Maletín.jpg",
+  "spec": "work/specs6/burbujas_chocolate.json",
+  "caja_png": "base_frente_limpia.png",
+  "items": {
+   "114440659": 1,
+   "83685898": 1,
+   "83685865": 1,
+   "95233606": 1,
+   "37148356": 1,
+   "83685863": 1,
+   "97647765": 1
+  }
+ },
+ "Rutini": {
+  "jpg": "Box Rutini - caja manijas.jpg",
+  "spec": "/home/claude/edb-fotos/cajas_regalo/herramientas/specs/m_rutini.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "37148403": 1,
+   "36786300": 1
+  }
+ },
+ "Para todos los gustos": {
+  "jpg": "Box Para todos los gustos - Maletín.jpg",
+  "spec": "work/specs6/para_todos.json",
+  "caja_png": "base_frente_limpia.png",
+  "items": {
+   "114440659": 1,
+   "361305900": 1,
+   "83685859": 1,
+   "36786160": 1,
+   "34993557": 1,
+   "97647763": 1
+  }
+ },
+ "Holanda en tres estilos": {
+  "jpg": "Box Holanda en tres estilos - caja 3 divisiones.jpg",
+  "spec": "/home/claude/edb-fotos/cajas_regalo/herramientas/specs/holanda.json",
+  "caja_png": "base_ilustrada_limpia.png",
+  "items": {
+   "58651581": 1,
+   "388490988": 1,
+   "388491156": 1,
+   "388490985": 1
+  }
+ },
+ "Tres trapenses": {
+  "jpg": "Box Tres trapenses - caja 3 divisiones.jpg",
+  "spec": "/home/claude/edb-fotos/cajas_regalo/herramientas/specs/trapenses.json",
+  "caja_png": "base_ilustrada_limpia.png",
+  "items": {
+   "35689638": 1,
+   "388491156": 1,
+   "388491163": 1,
+   "388491165": 1
+  }
+ },
+ "Belgas fuertes": {
+  "jpg": "Box Belgas fuertes - caja 3 divisiones.jpg",
+  "spec": "/home/claude/edb-fotos/cajas_regalo/herramientas/specs/belgas_fuertes.json",
+  "caja_png": "base_ilustrada_limpia.png",
+  "items": {
+   "35689752": 1,
+   "388491061": 1,
+   "361305934": 1,
+   "388491074": 1
+  }
+ },
+ "Whisky": {
+  "jpg": "Box Whisky - caja manijas.jpg",
+  "spec": "/home/claude/edb-fotos/cajas_regalo/herramientas/specs/whisky.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "34993557": 1,
+   "197073699": 2
+  }
+ },
+ "Bélgica en siete estilos": {
+  "jpg": "Box Bélgica en siete estilos - Maletín.jpg",
+  "spec": "/home/claude/edb-fotos/cajas_regalo/herramientas/specs/belgas.json",
+  "caja_png": "base_frente_limpia.png",
+  "items": {
+   "198877758": 1,
+   "35689638": 1,
+   "388491281": 1,
+   "388491153": 1,
+   "388491014": 1,
+   "388491275": 1,
+   "388490991": 1,
+   "388491175": 1,
+   "388491188": 1
+  }
+ },
+ "Frescos para el verano": {
+  "jpg": "Box Frescos para el verano - caja manijas.jpg",
+  "spec": "work/specs6/frescos_verano.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "197031181": 1,
+   "37148466": 1
+  }
+ },
+ "El Malbec y sus cortes": {
+  "jpg": "Box El Malbec y sus cortes - caja 3 divisiones.jpg",
+  "spec": "work/specs7/malbec_cortes.json",
+  "caja_png": "base_ilustrada_limpia.png",
+  "items": {
+   "36786209": 1,
+   "83685929": 1,
+   "361306166": 1
+  }
+ },
+ "Burdeos en los Andes": {
+  "jpg": "Box Burdeos en los Andes - Maletín.jpg",
+  "spec": "work/specs7/d3_burdeos.json",
+  "caja_png": "base_frente_limpia.png",
+  "items": {
+   "36786166": 1,
+   "37148473": 1,
+   "83685859": 1,
+   "361305618": 1,
+   "36786167": 1,
+   "97647763": 1
+  }
+ },
+ "Los tres Catena": {
+  "jpg": "Box Los tres Catena - caja 3 divisiones.jpg",
+  "spec": "work/specs7/d3_tres_catena.json",
+  "caja_png": "base_ilustrada_limpia.png",
+  "items": {
+   "197031623": 1,
+   "36786167": 1,
+   "36786160": 1
+  }
+ },
+ "Íconos de Catena Zapata": {
+  "jpg": "Box Íconos de Catena Zapata - caja 3 divisiones.jpg",
+  "spec": "work/specs7/iconos.json",
+  "caja_png": "base_ilustrada_limpia.png",
+  "items": {
+   "106338049": 1,
+   "52861485": 1,
+   "361305597": 1
+  }
+ },
+ "Brindis para dos": {
+  "jpg": "Box Brindis para dos - caja manijas.jpg",
+  "spec": "work/specs7/brindis_dos.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "37148405": 1,
+   "361305688": 2
+  }
+ },
+ "Blanco y rosado de alta gama": {
+  "jpg": "Box Blanco y rosado de alta gama - caja manijas.jpg",
+  "spec": "work/specs7/m_espumantes.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "361305605": 1,
+   "37148360": 1
+  }
+ },
+ "Ocho estilos de cerveza": {
+  "jpg": "Box Ocho estilos de cerveza - Maletín.jpg",
+  "spec": "work/specs7/cervezas.json",
+  "caja_png": "base_frente_limpia.png",
+  "items": {
+   "202160478": 1,
+   "361306134": 1,
+   "361306133": 1,
+   "361305683": 1,
+   "388490991": 1,
+   "361305765": 1,
+   "361305937": 1,
+   "361305934": 1,
+   "361305922": 1
+  }
+ },
+ "Spritz": {
+  "jpg": "Box Spritz - caja manijas.jpg",
+  "spec": "work/specs7/spritz.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "37148149": 1,
+   "99416327": 1
+  }
+ },
+ "Aperitivo italiano": {
+  "jpg": "Box Aperitivo italiano - caja 3 divisiones.jpg",
+  "spec": "work/specs7/aperitivo_italiano.json",
+  "caja_png": "base_ilustrada_limpia.png",
+  "items": {
+   "37148150": 1,
+   "37148149": 1,
+   "37148155": 1
+  }
+ },
+ "La hora del vermut": {
+  "jpg": "Box La hora del vermut - caja 3 divisiones.jpg",
+  "spec": "work/specs7/vermut.json",
+  "caja_png": "base_ilustrada_limpia.png",
+  "items": {
+   "361305900": 1,
+   "37148470": 1,
+   "197073793": 1
+  }
+ },
+ "Cervezas sin alcohol": {
+  "jpg": "Box Cervezas sin alcohol - caja 3 divisiones.jpg",
+  "spec": "work/specs7/cervezas_0.json",
+  "caja_png": "base_ilustrada_limpia.png",
+  "items": {
+   "198877758": 1,
+   "361305667": 1,
+   "388490995": 1,
+   "211470034": 1
+  }
+ },
+ "Brindis sin alcohol": {
+  "jpg": "Box Brindis sin alcohol - Maletín.jpg",
+  "spec": "work/specs7/sin_alcohol.json",
+  "caja_png": "base_frente_limpia.png",
+  "items": {
+   "361305654": 1,
+   "361306244": 1,
+   "197073798": 1,
+   "361306139": 1,
+   "211470034": 1,
+   "198877758": 1
+  }
+ },
+ "Dúo Cruzat": {
+  "jpg": "Box Dúo Cruzat - caja manijas.jpg",
+  "spec": "work/specs8/duo_cruzat.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "102802730": 1,
+   "102802734": 1
+  }
+ },
+ "Dúo Malbec": {
+  "jpg": "Box Dúo Malbec - caja manijas.jpg",
+  "spec": "work/specs8/duo_malbec.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "36786300": 1,
+   "36786167": 1
+  }
+ },
+ "Malbec tres terruños": {
+  "jpg": "Box Malbec tres terruños - caja 3 divisiones.jpg",
+  "spec": "work/specs8/malbec_tres_terrunos.json",
+  "caja_png": "base_ilustrada_limpia.png",
+  "items": {
+   "36786303": 1,
+   "36786246": 1,
+   "97647763": 1,
+   "361306099": 1,
+   "83685859": 1
+  }
+ },
+ "Angélica Zapata a la mesa": {
+  "jpg": "Box Angélica Zapata a la mesa - caja 3 divisiones.jpg",
+  "spec": "work/specs8/angelica_mesa.json",
+  "caja_png": "base_ilustrada_limpia.png",
+  "items": {
+   "37148325": 1,
+   "199428027": 1,
+   "36786167": 1,
+   "197073956": 1
+  }
+ },
+ "Whisky irlandés": {
+  "jpg": "Box Whisky irlandés - caja manijas.jpg",
+  "spec": "work/specs8/whisky_irlandes.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "37148068": 1,
+   "197073699": 2
+  }
+ },
+ "Single malt escocés": {
+  "jpg": "Box Single malt escocés - caja manijas.jpg",
+  "spec": "work/specs8/single_malt.json",
+  "caja_png": "base_logo_limpia.png",
+  "items": {
+   "83685993": 1,
+   "361306057": 2
+  }
+ }
+}
