@@ -9,13 +9,16 @@ os.chdir('/home/claude/cajas')
 MAL, C3, MAN = 'Maletín', 'caja 3 divisiones', 'caja manijas'
 orden = [(n, MAL) for n in ['Burbujas y chocolate', 'Para todos los gustos', 'Burdeos en los Andes', 'Ocho estilos de cerveza',
                             'Bélgica en siete estilos', 'Brindis sin alcohol']] + \
-        [(n, C3) for n in ['El Malbec y sus cortes', 'Los tres Catena', 'Malbec en tres regiones', 'Íconos de Catena Zapata',
+        [(n, C3) for n in ['El Malbec y sus cortes', 'Malbec tres terruños', 'Los tres Catena', 'Malbec en tres regiones',
+                           'Angélica Zapata a la mesa', 'Íconos de Catena Zapata',
                            'Holanda en tres estilos', 'Tres trapenses', 'Belgas fuertes', 'Aperitivo italiano', 'La hora del vermut',
                            'Cervezas sin alcohol']] + \
-        [(n, MAN) for n in ['Malbec de todos los días', 'Malbec y Cabernet', 'Malbec de altura', 'Rutini', 'Frescos para el verano',
-                            'Brindis para dos', 'Blanco y rosado de alta gama', 'Whisky', 'Spritz']]
+        [(n, MAN) for n in ['Malbec de todos los días', 'Malbec y Cabernet', 'Dúo Malbec', 'Malbec de altura', 'Rutini',
+                            'Frescos para el verano', 'Brindis para dos', 'Dúo Cruzat', 'Blanco y rosado de alta gama',
+                            'Whisky irlandés', 'Whisky', 'Single malt escocés', 'Spritz']]
 assert len(orden) == len(os.listdir('lineup')) == len(set(orden)), (len(orden), len(os.listdir('lineup')))
-nuevas = set()  # ronda 13: no hay boxes nuevas
+# tanda 2 (17/12): las 6 que aprobó Santiago en la segunda página
+nuevas = {'Malbec tres terruños', 'Angélica Zapata a la mesa', 'Dúo Malbec', 'Dúo Cruzat', 'Whisky irlandés', 'Single malt escocés'}
 cambiadas = set(sys.argv[1:])
 F = '/usr/share/fonts/truetype/dejavu/'
 
@@ -37,4 +40,4 @@ def hoja(items, out, T, cols):
 
 hoja(orden, 'Cajas de regalo EDB - lineup.jpg', 370, 7)
 ronda = [o for o in orden if o[0] in nuevas | cambiadas]
-hoja(ronda, 'Cajas de regalo EDB - ronda 13.jpg', 500, 5)
+hoja(ronda, 'Cajas de regalo EDB - nuevas y cambiadas.jpg', 500, 4)

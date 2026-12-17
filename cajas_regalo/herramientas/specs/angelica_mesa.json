@@ -1,32 +1,32 @@
 {
- "caja": "work/base_frente_limpia.png",
- "caja_ancho_cm": 50,
+ "caja": "work/base_ilustrada_limpia.png",
+ "caja_ancho_cm": 30,
  "diseno": [
-  13.29,
-  36.95,
-  5.24,
-  24.04
+  0.3,
+  29.7,
+  0,
+  34
  ],
  "items": [
   {
    "id": "37148325",
    "alto": 30.0,
-   "x_cm": 8.39
+   "x_cm": -4.91
   },
   {
    "id": "199428027",
    "alto": 19.0,
-   "x_cm": 0.39
+   "x_cm": -12.91
   },
   {
    "id": "36786167",
    "alto": 30.5,
-   "x_cm": 41.52
+   "x_cm": 34.57
   },
   {
    "id": "197073956",
    "alto": 28.5,
-   "x_cm": 49.14
+   "x_cm": 42.19
   }
  ]
 }

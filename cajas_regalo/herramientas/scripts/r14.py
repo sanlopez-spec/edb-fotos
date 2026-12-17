@@ -20,12 +20,14 @@ LB, NUMMAL, PIAT = '36786246', '36786303', '361306099'   # Luigi Bosca, Numina y
 ACEITE, ACETO = '197073956', '199428027'         # DV Catena Aceite de Oliva Blend de la Familia 500 ml, Millán Aceto Balsámico 250 ml
 N2, CABS = '97647763', '83685859'
 JAMESON, GLEN12, VASO = '37148068', '83685993', '197073699'
+VGLEN = '361306057'                               # Vaso Whisky Glenlivet (stock 6 al 17/12)
 
 
-def whisky(botella):
+def whisky(botella, vaso=VASO):
     """Mismo armado que la box Whisky aprobada: botella a la izquierda y los dos vasos a la derecha, el segundo un poco adelante."""
-    items = manijas([botella], [(VASO, G)])
-    items.append({'id': VASO, 'alto': 9.0, 'x_cm': 32.14, 'vidrio': True, 'vidrio_min': 0.22, 'dy_cm': 1.6, 'k': 1.02})
+    items = manijas([botella], [(vaso, G)])
+    x2 = items[-1]['x_cm'] + 0.654 * W(vaso)          # el mismo corrimiento que en la box Whisky (5,49 cm con el Mareado)
+    items.append({**items[-1], 'x_cm': round(x2, 2), 'dy_cm': 1.6, 'k': 1.02})
     return spec(MAN, items)
 
 
@@ -39,9 +41,13 @@ S['malbec_tres_terrunos'] = spec(C3, caja3([NUMMAL, LB, N2], [PIAT, CABS]))
 # ronda 1 "Catena Zapata": mezclaba DV Catena con Angélica Zapata, que Santiago no quiere. Queda toda Angélica Zapata,
 # blanco y tinto, con el aceite de la familia Catena y el aceto. Son 4 botellas: va en el maletín.
 S['angelica_mesa'] = spec(MAL, maletin([AZCHARD, ACETO], [AZMAL, ACEITE]))
+# tanda 2 (17/12, 16:32): Santiago la aprobó "en la caja de tres".
+S['angelica_mesa'] = spec(C3, caja3([AZCHARD, ACETO], [AZMAL, ACEITE]))
 # --- nuevas, con el formato de la box Whisky ---
 S['whisky_irlandes'] = whisky(JAMESON)
 S['single_malt'] = whisky(GLEN12)
+# tanda 2 (17/12, 16:32): "con los vasos Glenlivet".
+S['single_malt'] = whisky(GLEN12, VGLEN)
 
 if __name__ == '__main__':
     os.makedirs('work/specs8', exist_ok=True)

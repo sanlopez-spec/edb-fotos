@@ -305,7 +305,7 @@ Recortes en `herramientas/recortes_r13/`. El Trapiche se recortó con rembg, por
 - **box-ocho-estilos-de-cerveza.jpg** ($80.300): todas en una sola fila delante de la caja, a la misma altura de piso y escala, como Bélgica. De izquierda a derecha: Pretzel de 300 g (un poco detrás de la Asahi), Asahi, Peroni, Trooper, Chimay Tripel, Kaiserdom IPA, Delirium Argentum, Delirium Tremens y Schlenkerla. Las latas y la Chimay quedan debajo del logo.
 - La lata de Kaiserdom IPA es de 440 ml: en `medidas.json` pasó de 15,7 a 14,7 cm de alto. Antes se veía más gorda que la Trooper.
 
-## tanda2/ (17/12): segunda página de revisión
+## Tanda 2 (17/12): segunda página de revisión
 Santiago: "armame otra página de revisión con más box de regalo, siento que algunas que hicimos al principio no las pusiste". Vuelven boxes de las rondas 1 a 6 que no estaban en la primera página, adaptadas a las reglas de después, y dos whiskies nuevos con el armado de la box Whisky. Specs en `herramientas/scripts/r14.py`. Precio = suma de los productos en la tienda al 17/12.
 - **box-duo-chandon-caja-manijas.jpg** ($43.000): Chandon Extra Brut y Rosé (ronda 4, aprobada). Chandon es de bajo margen y no está en ninguna box.
 - **box-duo-cruzat-caja-manijas.jpg** ($44.000): Cruzat Premier Extra Brut y Rosé Extra Brut (ronda 6).
@@ -314,6 +314,9 @@ Santiago: "armame otra página de revisión con más box de regalo, siento que a
 - **box-angelica-zapata-a-la-mesa.jpg** ($112.000): Angélica Zapata Chardonnay y Malbec, con Aceite de Oliva DV Catena 500 ml y Aceto Balsámico Millán 250 ml. Era "Catena Zapata" (ronda 1), que mezclaba DV Catena con Angélica.
 - **box-whisky-irlandes-caja-manijas.jpg** ($54.500, nueva): Jameson y 2 Vasos Whisky Mareado.
 - **box-single-malt-escoces-caja-manijas.jpg** ($108.000, nueva): The Glenlivet 12 y 2 Vasos Whisky Mareado.
+- **Resultado (17/12, 16:32):** Santiago aprobó 6 y rechazó el Dúo Chandon (su foto quedó en `tanda2/` como registro). Las 6 aprobadas pasaron a `fotos/`, y el lineup queda en 31. Dos llevan cambios:
+  - **box-angelica-zapata-a-la-mesa-caja-3-divisiones.jpg** ("en la caja de tres"): mismo contenido, pasa de la caja maletín a la de 3 divisiones.
+  - **box-single-malt-escoces-caja-manijas.jpg** ("con los vasos Glenlivet"): The Glenlivet 12 con 2 Vasos Whisky Glenlivet (361306057, $12.000, stock 6). Queda en $116.000. El recorte del vaso está en `herramientas/recortes_r14/`, con la silueta por envolvente convexa, y en `medidas.json` tiene 9,5 cm de alto.
 - No volvieron (chocan con reglas posteriores): Burbujas y Trío Burbujas (Chandon con Baron B, la misma bodega), Trío Catena Zapata (DV Catena con Angélica), Trío Rutini (el Cabernet-Malbec cuesta la mitad), Alta Gama (precios muy distintos; su versión nueva no fue), Gin Bulldog, Negroni y Gin Tonic (esperan la caja de gin), Fernet (falta la foto del vaso real) y los tríos de una sola bodega de la ronda 7.
 
 ## herramientas/
