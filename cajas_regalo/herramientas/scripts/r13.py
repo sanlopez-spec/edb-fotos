@@ -42,9 +42,18 @@ S['m_espumantes'] = spec(MAN, manijas([DVNAT], [BBROSE]))
 # 13b (17/12, 11:55): sin hueco en el medio. Las latas y la Chimay van delante del centro de la caja,
 # y los Pretzel de 300 g a un costado, un poco detrás de la botella de afuera.
 PRETZ300 = '202160478'
-BAG = {'gap': -1.8, 'z': -1}
-S['cervezas'] = spec(MAL, maletin([PERONI, ASAHI, (PRETZ300, BAG)], [ARG, TREMENS, SCHL])
-                     + fila([TROOPER, CHIMAY, KAIS], 25.0, 1.8, gap=0.4, k=1.02), tapar=True)
+# 13c (17/12, 12:07: "puede estar más armoniosa, está rara en tamaños"): una sola fila delante de la caja, como Bélgica,
+# todas a la misma altura de piso y escala. La bolsa va a la izquierda, un poco detrás de la Asahi y un poco más atrás
+# (k 0.97), sin taparle el texto. La fila se centra para que todo el conjunto quede centrado en la caja; así las latas
+# y la Chimay caen debajo del logo. La lata de Kaiserdom es de 440 ml: 14,7 cm de alto (antes figuraba con 15,7).
+def _ocho(orden, ov=5.0, gap=0.15, dy=1.5, k=1.02, bag_dy=0.6, bag_k=0.97):
+    from lados import W
+    wb = W(PRETZ300) * bag_k
+    row = fila(orden, 25 + (wb - ov) / 2, dy, gap=gap, k=k)
+    left = row[0]['x_cm'] - W(orden[0]) * k / 2
+    bag = dict(_it(PRETZ300, left + ov - wb / 2, {'dy': bag_dy, 'z': -1})); bag['k'] = bag_k
+    return spec(MAL, [bag] + row, tapar=True)
+S['cervezas'] = _ocho([ASAHI, PERONI, TROOPER, CHIMAY, KAIS, ARG, TREMENS, SCHL])
 # Spritz: Freixenet en lugar del Chandon
 S['spritz'] = spec(MAN, manijas([APEROL], [FREIX]))
 # Aperitivo italiano y La hora del vermut: sin snacks, en la caja de 3. En el vermut, Juana en lugar del Primmo.

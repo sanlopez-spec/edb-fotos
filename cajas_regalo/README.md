@@ -301,6 +301,21 @@ Recortes en `herramientas/recortes_r13/`. El Trapiche se recortó con rembg, por
 - **box-ocho-estilos-de-cerveza.jpg** ($80.300): reordenada para que no quede un hueco en el medio. Trooper, Chimay Tripel y Kaiserdom IPA van al centro, delante de la caja. Los Pretzel de 300 g (202160478, stock 4) van a la izquierda, detrás de la Asahi. A los costados quedan Peroni y Asahi, y Delirium Argentum, Delirium Tremens y Schlenkerla.
 - **box-spritz.jpg**: el recorte del Freixenet tenía la base comida, porque el vidrio claro se tomaba como fondo. Se recortó con rembg y se rellenaron las filas de la silueta.
 
+**Ronda 13c (17/12, 12:07):** "puede estar más armoniosa la caja, está rara en tamaños".
+- **box-ocho-estilos-de-cerveza.jpg** ($80.300): todas en una sola fila delante de la caja, a la misma altura de piso y escala, como Bélgica. De izquierda a derecha: Pretzel de 300 g (un poco detrás de la Asahi), Asahi, Peroni, Trooper, Chimay Tripel, Kaiserdom IPA, Delirium Argentum, Delirium Tremens y Schlenkerla. Las latas y la Chimay quedan debajo del logo.
+- La lata de Kaiserdom IPA es de 440 ml: en `medidas.json` pasó de 15,7 a 14,7 cm de alto. Antes se veía más gorda que la Trooper.
+
+## tanda2/ (17/12): segunda página de revisión
+Santiago: "armame otra página de revisión con más box de regalo, siento que algunas que hicimos al principio no las pusiste". Vuelven boxes de las rondas 1 a 6 que no estaban en la primera página, adaptadas a las reglas de después, y dos whiskies nuevos con el armado de la box Whisky. Specs en `herramientas/scripts/r14.py`. Precio = suma de los productos en la tienda al 17/12.
+- **box-duo-chandon-caja-manijas.jpg** ($43.000): Chandon Extra Brut y Rosé (ronda 4, aprobada). Chandon es de bajo margen y no está en ninguna box.
+- **box-duo-cruzat-caja-manijas.jpg** ($44.000): Cruzat Premier Extra Brut y Rosé Extra Brut (ronda 6).
+- **box-duo-malbec-caja-manijas.jpg** ($77.000): Rutini Malbec y Angélica Zapata Malbec (ronda 4, aprobada).
+- **box-malbec-tres-terrunos-caja-3-divisiones.jpg** ($66.600): Luigi Bosca, Numina y Piattelli Reserva (Cafayate), con la tableta N°2 y la barra Cab. Sauv. (ronda 1, aprobada). El El Esteco tiene 1 en stock.
+- **box-angelica-zapata-a-la-mesa.jpg** ($112.000): Angélica Zapata Chardonnay y Malbec, con Aceite de Oliva DV Catena 500 ml y Aceto Balsámico Millán 250 ml. Era "Catena Zapata" (ronda 1), que mezclaba DV Catena con Angélica.
+- **box-whisky-irlandes-caja-manijas.jpg** ($54.500, nueva): Jameson y 2 Vasos Whisky Mareado.
+- **box-single-malt-escoces-caja-manijas.jpg** ($108.000, nueva): The Glenlivet 12 y 2 Vasos Whisky Mareado.
+- No volvieron (chocan con reglas posteriores): Burbujas y Trío Burbujas (Chandon con Baron B, la misma bodega), Trío Catena Zapata (DV Catena con Angélica), Trío Rutini (el Cabernet-Malbec cuesta la mitad), Alta Gama (precios muy distintos; su versión nueva no fue), Gin Bulldog, Negroni y Gin Tonic (esperan la caja de gin), Fernet (falta la foto del vaso real) y los tríos de una sola bodega de la ronda 7.
+
 ## herramientas/
 - bases/: las tres cajas limpias.
 - disenos.json: dónde está el diseño de cada cara, en cm.
@@ -308,6 +323,7 @@ Recortes en `herramientas/recortes_r13/`. El Trapiche se recortó con rembg, por
 - scripts/fuera4.py y specs/*.json: arman cada foto. Cada producto lleva su id de Tiendanube, su alto en cm y su posición `x_cm`. Con `sobre_caja: true` va arriba de la caja. Con `dy_cm` va más adelante, y un spec con `"tapar": true` no controla el diseño.
 - scripts/r11.py: arma los specs de la ronda 11. `fila()` pone productos parados delante de la caja.
 - scripts/r12.py: arma los specs de la ronda 12. Con `unidades: 2` el par de copas Rona Solo cuenta como dos para el precio y el stock.
+- scripts/r13.py y scripts/r14.py: arman los specs de la ronda 13 y de la tanda 2.
 - scripts/hoja.py: arma la hoja del lineup (las 48) y la de la ronda, con las etiquetas NUEVA y CAMBIADA.
 - scripts/limpiar_caja2.py: limpia la caja.
 - scripts/products.py y scripts/limpiar_base.py: recortan los productos y les sacan el reflejo de la base.
