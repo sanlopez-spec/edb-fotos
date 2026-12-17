@@ -1,26 +1,21 @@
 """Hojas de contacto del lineup.
 
 python3 scripts/hoja.py "Nombre cambiado" ...  -> 'Cajas de regalo EDB - lineup.jpg' (todas, 7 columnas, etiqueta NUEVA/CAMBIADA)
-                                                 y 'Cajas de regalo EDB - ronda 12.jpg' (solo las nuevas y cambiadas, más grandes)
+                                                 y 'Cajas de regalo EDB - ronda 13.jpg' (solo las nuevas y cambiadas, más grandes)
 """
 from PIL import Image, ImageDraw, ImageFont
 import json, os, sys
 os.chdir('/home/claude/cajas')
 MAL, C3, MAN = 'Maletín', 'caja 3 divisiones', 'caja manijas'
-orden = [(n, MAL) for n in ['Burbujas y chocolate', 'Grandes burbujas', 'Grandes blancos de Uco', 'Una cena tres bodegas', 'Para todos los gustos',
-                            'Whisky escocés en tres estilos', 'La hora del vermut', 'Aperitivo italiano', 'Negroni', 'Gin Tonic',
-                            'Ocho estilos de cerveza', 'Bélgica en siete estilos', 'Brindis sin alcohol']] + \
-        [(n, C3) for n in ['Del varietal al gran corte', 'Los tres Catena', 'Malbec en tres regiones', 'Burdeos en los Andes',
-                           'Íconos de Catena Zapata', 'Alta gama más allá del Malbec',
-                           'Burbujas del aperitivo al postre', 'Tres espumantes para el brindis', 'Tres artesanales argentinas',
-                           'Jabalina en tres estilos', 'Maltosas argentinas', 'IPA en tres escuelas', 'Tres trapenses', 'Belgas fuertes',
-                           'Holanda en tres estilos', 'Alemania en tres estilos', 'Para el calor', 'Stella Artois en tres versiones',
+orden = [(n, MAL) for n in ['Burbujas y chocolate', 'Para todos los gustos', 'Burdeos en los Andes', 'Ocho estilos de cerveza',
+                            'Bélgica en siete estilos', 'Brindis sin alcohol']] + \
+        [(n, C3) for n in ['El Malbec y sus cortes', 'Los tres Catena', 'Malbec en tres regiones', 'Íconos de Catena Zapata',
+                           'Holanda en tres estilos', 'Tres trapenses', 'Belgas fuertes', 'Aperitivo italiano', 'La hora del vermut',
                            'Cervezas sin alcohol']] + \
-        [(n, MAN) for n in ['Chardonnay de Gualtallary', 'Malbec de altura', 'Malbec de todos los días', 'Dos clásicos de Luján de Cuyo',
-                            'Malbec y Cabernet', 'Rutini', 'Blanco y rosado de alta gama', 'Frescos para el verano',
-                            'Brindis para dos', 'Bourbon o Scotch', 'Whisky', 'Spritz', 'Ámbar e IPA en pinta']]
+        [(n, MAN) for n in ['Malbec de todos los días', 'Malbec y Cabernet', 'Malbec de altura', 'Rutini', 'Frescos para el verano',
+                            'Brindis para dos', 'Blanco y rosado de alta gama', 'Whisky', 'Spritz']]
 assert len(orden) == len(os.listdir('lineup')) == len(set(orden)), (len(orden), len(os.listdir('lineup')))
-nuevas = {v[0] for v in json.load(open('work/r12/nuevas.json')).values()}
+nuevas = set()  # ronda 13: no hay boxes nuevas
 cambiadas = set(sys.argv[1:])
 F = '/usr/share/fonts/truetype/dejavu/'
 
@@ -42,4 +37,4 @@ def hoja(items, out, T, cols):
 
 hoja(orden, 'Cajas de regalo EDB - lineup.jpg', 370, 7)
 ronda = [o for o in orden if o[0] in nuevas | cambiadas]
-hoja(ronda, 'Cajas de regalo EDB - ronda 12.jpg', 500, 5)
+hoja(ronda, 'Cajas de regalo EDB - ronda 13.jpg', 500, 5)

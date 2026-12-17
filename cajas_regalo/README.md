@@ -1,7 +1,7 @@
 # Cajas de regalo EDB (proyecto "Cajas de regalos")
 
 Fotos de las cajas armadas como productos para la categoría Regalos. Fondo blanco, 1280x1280.
-`fotos/` tiene las 45 boxes del lineup actual (ronda 12c, 16/12). El detalle de cada ronda está más abajo.
+`fotos/` tiene las 25 boxes del lineup actual (ronda 13, 17/12). El detalle de cada ronda está más abajo.
 
 ## Reglas de armado (Santiago, 15/12/2026)
 - **Margen:** Baron B, Chandon, Rutini, Trumpeter y Portillo le dejan poco margen. Van en una o dos boxes nada más (hoy: Box Rutini, Spritz y Grandes burbujas, que lleva el Baron B Heritage porque lo pidió Santiago). Las demás se arman con Cruzat, Salentein (Numina, Primus, espumantes), Catena Zapata, Laura Catena (Luca) y Ernesto Catena (Alma Negra), siempre que el stock alcance.
@@ -273,6 +273,29 @@ Correcciones de Santiago:
 - **box-negroni.jpg** ($101.000) y **box-para-todos-los-gustos.jpg** ($184.100): la botella del Vincenzo se veía rara. Va el Vermouth Juana Rosso (stock 13), que su ficha sugiere para Negroni y Americano.
 - El chocolate Champagne sale también de **Alta gama** (va el Torrontés) y de **Grandes burbujas** (va la N°3 Sal Marina).
 - Recortes: las fotos de las tabletas N°3 y N°4 traen la caja y la barra en papel dorado; queda solo la caja, como en la N°2. Los rellenos Torrontés y Malbec Rosé salen de `sueltas/`.
+
+## Ronda 13 (17/12): revisión de Santiago en la página de revisión
+Santiago aprobó 25 boxes y rechazó 20. Las rechazadas salieron de `fotos/` y sus specs, de `herramientas/specs/`:
+- Dos clásicos de Luján de Cuyo, Chardonnay de Gualtallary, Grandes blancos de Uco, Burbujas del aperitivo al postre, Tres espumantes para el brindis, Grandes burbujas, Una cena tres bodegas y Alta gama más allá del Malbec.
+- Para el calor, Alemania en tres estilos, Ámbar e IPA en pinta, Maltosas argentinas, Jabalina en tres estilos, IPA en tres escuelas, Tres artesanales argentinas y Stella Artois en tres versiones.
+- Bourbon o Scotch, Whisky escocés en tres estilos, Gin Tonic y Negroni.
+
+Cambios que pidió en las aprobadas:
+- **box-el-malbec-y-sus-cortes-caja-3-divisiones.jpg** ($63.500, antes Del varietal al gran corte): Trapiche Medalla Malbec en lugar del Numina Cabernet Franc, sin chocolates. Queda un Malbec solo, el DV Catena Cabernet-Malbec y el Numina Gran Corte (base Malbec con 4 uvas más).
+- **box-burdeos-en-los-andes.jpg** ($162.100): pasa al maletín y suma el Angélica Zapata Malbec.
+- **box-los-tres-catena-caja-3-divisiones.jpg** ($112.500) y **box-iconos-de-catena-zapata-caja-3-divisiones.jpg** ($317.500): sin chocolates.
+- **box-brindis-para-dos-caja-manijas.jpg**: la foto del Salentein Extra Brut estaba cortada abajo. Va la de `zipv/`, con la botella entera.
+- **box-blanco-y-rosado-de-alta-gama-caja-manijas.jpg** ($95.000): Baron B Brut Rosé en lugar del Cruzat Finca Las Peñas. La foto del DV Catena Nature tiene más nitidez y luz.
+- **box-ocho-estilos-de-cerveza.jpg** ($76.800): sale la Reeper B, entra la Chimay Tripel y salen las papas. Quedan 8 cervezas y el Pretzel, que va detrás de la lata Kaiserdom.
+- **box-spritz.jpg**: Freixenet en lugar del Chandon, con la foto del Freixenet Prosecco. El Freixenet que va todavía no está cargado en la tienda.
+- **box-aperitivo-italiano-caja-3-divisiones.jpg** ($43.500) y **box-la-hora-del-vermut-caja-3-divisiones.jpg** ($72.000): pasan a la caja de 3, sin snacks. En el vermut, el Juana Rosso reemplaza al Primmo.
+- **box-cervezas-sin-alcohol-caja-3-divisiones.jpg** ($17.100): Clausthaler lata en lugar de la Darwin.
+- **Pretzel:** la foto del Pretzel Malteado de 150 g muestra palitos. En todas las boxes va la foto del paquete de 300 g de la misma marca, que muestra pretzels. Por eso se rehízo también **box-brindis-sin-alcohol.jpg**.
+- **Pendientes, sin foto del producto:**
+  - Bélgica en siete estilos: sacar los snacks y sumar la Delirium Argentum (la IPA de Delirium) y la Gulden Draak Classic;
+  - Frescos para el verano: el Carmela Rosé en lugar del Salentein, y otro nombre. El Carmela tiene stock 0.
+
+Recortes en `herramientas/recortes_r13/`. El Trapiche se recortó con rembg, porque la etiqueta blanca se mezclaba con el fondo.
 
 ## herramientas/
 - bases/: las tres cajas limpias.
