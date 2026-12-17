@@ -1,0 +1,439 @@
+[
+ {
+  "n": "1",
+  "nombre": "Box Malbec de todos los días",
+  "caja": "Caja EDB con manijas",
+  "componentes": {
+   "198877735": 1,
+   "361306118": 1,
+   "361305649": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-malbec-de-todos-los-dias.png",
+  "alt": "Box Malbec de todos los días, Caja EDB con manijas",
+  "descripcion": "<p>Dos Malbec de Pulenta Estate para el día a día: La Zulema, de su finca en Agrelo, y La Flor, la línea más joven y frutada de la bodega.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 La Zulema Malbec, 750 ml. Agrelo, Luján de Cuyo, Mendoza.<br>1 La Flor Malbec, 750 ml. Alto Agrelo y Valle de Uco, Mendoza.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "precio_csv": "$25.000"
+ },
+ {
+  "n": "2",
+  "nombre": "Box Malbec y Cabernet",
+  "caja": "Caja EDB con manijas",
+  "componentes": {
+   "36786246": 1,
+   "388491760": 1,
+   "361305649": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-malbec-y-cabernet.png",
+  "alt": "Box Malbec y Cabernet, Caja EDB con manijas",
+  "descripcion": "<p>Las dos cepas tintas clásicas: el Malbec de Luigi Bosca, de la familia Arizu, y el Cabernet Sauvignon de un solo viñedo de Finca Sophenia, en Gualtallary.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Luigi Bosca Malbec, 750 ml. Mendoza.<br>1 Finca Sophenia Estate Reserva Cabernet Sauvignon, 750 ml. Gualtallary, Valle de Uco, Mendoza.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "precio_csv": "$40.500"
+ },
+ {
+  "n": "3",
+  "nombre": "Box Dúo Malbec",
+  "caja": "Caja EDB con manijas",
+  "componentes": {
+   "36786300": 1,
+   "36786167": 1,
+   "361305649": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-duo-malbec.png",
+  "alt": "Box Dúo Malbec, Caja EDB con manijas",
+  "descripcion": "<p>Dos Malbec clásicos del Valle de Uco: Rutini, de Altamira, Gualtallary y La Consulta, y Angélica Zapata, del viñedo Angélica Sur de Catena Zapata.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Rutini Malbec, 750 ml. Valle de Uco, Mendoza.<br>1 Angélica Zapata Malbec, 750 ml. Valle de Uco, Mendoza.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "precio_csv": "$79.500"
+ },
+ {
+  "n": "4",
+  "nombre": "Box Malbec tres terruños",
+  "caja": "Caja EDB con 3 divisiones",
+  "componentes": {
+   "36786303": 1,
+   "36786246": 1,
+   "97647763": 1,
+   "361306099": 1,
+   "83685859": 1,
+   "361305650": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-malbec-tres-terrunos.png",
+  "alt": "Box Malbec tres terruños, Caja EDB con 3 divisiones",
+  "descripcion": "<p>El Malbec en tres terruños: Luján de Cuyo (Luigi Bosca), Valle de Uco (Numina) y Cafayate, en Salta (Piattelli), con dos chocolates La Goulue para tintos.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Luigi Bosca Malbec, 750 ml. Mendoza.<br>1 Salentein Numina Malbec, 750 ml. Valle de Uco, Mendoza.<br>1 Piattelli Reserva Malbec, 750 ml. Cafayate, Salta.<br>1 Chocolate La Goulue Tableta N°2, 55% cacao con pimienta roja. Argentina, con chocolate belga.<br>1 Chocolate La Goulue Barra rellena de Cabernet Sauvignon. Argentina, con chocolate belga.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "precio_csv": "$69.600"
+ },
+ {
+  "n": "5",
+  "nombre": "Box El Malbec y sus cortes",
+  "caja": "Caja EDB con 3 divisiones",
+  "componentes": {
+   "36786209": 1,
+   "83685929": 1,
+   "361306166": 1,
+   "361305650": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-el-malbec-y-sus-cortes.png",
+  "alt": "Box El Malbec y sus cortes, Caja EDB con 3 divisiones",
+  "descripcion": "<p>El Malbec de tres maneras: solo (Trapiche Medalla), mano a mano con el Cabernet Sauvignon (DV Catena Cabernet-Malbec) y como base de un gran corte de cinco uvas (Salentein Numina Gran Corte).</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Trapiche Medalla Malbec, 750 ml. Mendoza.<br>1 DV Catena Cabernet-Malbec, 750 ml. Agrelo y Lunlunta, Mendoza.<br>1 Salentein Numina Gran Corte, 750 ml. Valle de Uco, Mendoza.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "precio_csv": "$66.500"
+ },
+ {
+  "n": "6",
+  "nombre": "Box Malbec de altura",
+  "caja": "Caja EDB con manijas",
+  "componentes": {
+   "83685802": 1,
+   "197031623": 1,
+   "361305649": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-malbec-de-altura.png",
+  "alt": "Box Malbec de altura, Caja EDB con manijas",
+  "descripcion": "<p>Un viñedo o tres parajes: DV Catena Adrianna, de un solo viñedo en Gualtallary, y Luca Malbec, de Altamira, La Consulta y Gualtallary.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 DV Catena Malbec Adrianna, 750 ml. Gualtallary, Valle de Uco, Mendoza.<br>1 Luca Malbec, 750 ml. Valle de Uco, Mendoza.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "precio_csv": "$82.500"
+ },
+ {
+  "n": "7",
+  "nombre": "Box Malbec en tres regiones",
+  "caja": "Caja EDB con 3 divisiones",
+  "componentes": {
+   "197031873": 1,
+   "197031870": 1,
+   "97647763": 1,
+   "36786210": 1,
+   "83685859": 1,
+   "361305650": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-malbec-en-tres-regiones.png",
+  "alt": "Box Malbec en tres regiones, Caja EDB con 3 divisiones",
+  "descripcion": "<p>Una línea, tres regiones: DV Catena Malbec-Malbec, de Mendoza, y los L'Esploratore de Cafayate (Salta) y del Famatina (La Rioja), con dos chocolates La Goulue.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 DV Catena Malbec-Malbec, 750 ml. Lunlunta y Agrelo, Mendoza.<br>1 DV Catena L'Esploratore Malbec de Cafayate, 750 ml. Cafayate, Salta.<br>1 DV Catena L'Esploratore Malbec de La Rioja, 750 ml. Valles del Famatina, La Rioja.<br>1 Chocolate La Goulue Tableta N°2, 55% cacao con pimienta roja. Argentina, con chocolate belga.<br>1 Chocolate La Goulue Barra rellena de Cabernet Sauvignon. Argentina, con chocolate belga.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "precio_csv": "$99.100"
+ },
+ {
+  "n": "8",
+  "nombre": "Box Los tres Catena",
+  "caja": "Caja EDB con 3 divisiones",
+  "componentes": {
+   "197031623": 1,
+   "36786167": 1,
+   "36786160": 1,
+   "361305650": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-los-tres-catena.png",
+  "alt": "Box Los tres Catena, Caja EDB con 3 divisiones",
+  "descripcion": "<p>La familia Catena en tres vinos: Angélica Zapata, la línea dedicada a la madre de Nicolás Catena; Luca, el proyecto de su hija Laura, y Alma Negra, la bodega de su hijo Ernesto.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Angélica Zapata Malbec, 750 ml. Valle de Uco, Mendoza.<br>1 Luca Malbec, 750 ml. Valle de Uco, Mendoza.<br>1 Alma Negra Tinto, 750 ml. Rivadavia, Mendoza.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "precio_csv": "$115.500"
+ },
+ {
+  "n": "9",
+  "nombre": "Box Burdeos en los Andes",
+  "caja": "Caja EDB Maletín",
+  "componentes": {
+   "36786166": 1,
+   "37148473": 1,
+   "83685859": 1,
+   "361305618": 1,
+   "36786167": 1,
+   "97647763": 1,
+   "361305653": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-burdeos-en-los-andes.png",
+  "alt": "Box Burdeos en los Andes, Caja EDB Maletín",
+  "descripcion": "<p>Las cuatro uvas de Burdeos en la línea Angélica Zapata: Cabernet Sauvignon, Cabernet Franc, Merlot y Malbec, con dos chocolates La Goulue.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Angélica Zapata Cabernet Sauvignon, 750 ml. Valle de Uco, Mendoza.<br>1 Angélica Zapata Cabernet Franc, 750 ml. Mendoza.<br>1 Angélica Zapata Merlot, 750 ml. Agrelo y Gualtallary, Mendoza.<br>1 Angélica Zapata Malbec, 750 ml. Valle de Uco, Mendoza.<br>1 Chocolate La Goulue Barra rellena de Cabernet Sauvignon. Argentina, con chocolate belga.<br>1 Chocolate La Goulue Tableta N°2, 55% cacao con pimienta roja. Argentina, con chocolate belga.</p><p><strong>LA CAJA</strong><br>Caja EDB Maletín. Medidas: 11 x 30 x 50 cm.</p>",
+  "precio_csv": "$165.600"
+ },
+ {
+  "n": "10",
+  "nombre": "Box Íconos de Catena Zapata",
+  "caja": "Caja EDB con 3 divisiones",
+  "componentes": {
+   "106338049": 1,
+   "52861485": 1,
+   "361305597": 1,
+   "361305650": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-iconos-de-catena-zapata.png",
+  "alt": "Box Íconos de Catena Zapata, Caja EDB con 3 divisiones",
+  "descripcion": "<p>Tres íconos de Catena Zapata: Nicolás Catena Zapata, el vino ícono de la bodega; Malbec Argentino, homenaje a la historia del Malbec, y Birth of Cabernet.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Nicolás Catena Zapata, 750 ml. Valle de Uco, Mendoza.<br>1 Catena Zapata Malbec Argentino, 750 ml. Valle de Uco, Mendoza.<br>1 Catena Zapata Birth of Cabernet, 750 ml. Agrelo y Valle de Uco, Mendoza.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "precio_csv": "$320.500"
+ },
+ {
+  "n": "12",
+  "nombre": "Box Brindis para dos",
+  "caja": "Caja EDB con manijas",
+  "componentes": {
+   "37148405": 1,
+   "361305688": 2,
+   "361305649": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-brindis-para-dos.png",
+  "alt": "Box Brindis para dos, Caja EDB con manijas",
+  "descripcion": "<p>Para brindar de a dos: Salentein Extra Brut, del Valle de Uco, y dos copas flauta.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Salentein Extra Brut, 750 ml. Valle de Uco, Mendoza.<br>2 Copas flauta Rona Gala, 175 ml. Eslovaquia.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "precio_csv": "$41.000"
+ },
+ {
+  "n": "13",
+  "nombre": "Box Dúo Cruzat",
+  "caja": "Caja EDB con manijas",
+  "componentes": {
+   "102802730": 1,
+   "102802734": 1,
+   "361305649": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-duo-cruzat.png",
+  "alt": "Box Dúo Cruzat, Caja EDB con manijas",
+  "descripcion": "<p>Dos espumantes de Cruzat, la bodega de Luján de Cuyo dedicada solo al método tradicional: Premier Extra Brut y Premier Rosé.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Cruzat Premier Extra Brut, 750 ml. Perdriel, Luján de Cuyo, Mendoza.<br>1 Cruzat Premier Rosé, 750 ml. Luján de Cuyo, Mendoza.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "precio_csv": "$46.500"
+ },
+ {
+  "n": "14",
+  "nombre": "Box Blanco y rosado de alta gama",
+  "caja": "Caja EDB con manijas",
+  "componentes": {
+   "361305605": 1,
+   "37148360": 1,
+   "361305649": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-blanco-y-rosado-de-alta-gama.png",
+  "alt": "Box Blanco y rosado de alta gama, Caja EDB con manijas",
+  "descripcion": "<p>Dos espumantes de alta gama: DV Catena Nature, con 30 meses sobre lías, y Baron B Brut Rosé, de Pinot Noir, Chardonnay y Malbec.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 DV Catena Espumante Nature, 750 ml. Tupungato, Valle de Uco, Mendoza.<br>1 Baron B Brut Rosé, 750 ml. Valle de Uco, Mendoza.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "precio_csv": "$97.500"
+ },
+ {
+  "n": "15",
+  "nombre": "Box Burbujas y chocolate",
+  "caja": "Caja EDB Maletín",
+  "componentes": {
+   "114440659": 1,
+   "83685898": 1,
+   "83685865": 1,
+   "95233606": 1,
+   "37148356": 1,
+   "83685863": 1,
+   "97647765": 1,
+   "361305653": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-burbujas-y-chocolate.png",
+  "alt": "Box Burbujas y chocolate, Caja EDB Maletín",
+  "descripcion": "<p>Tres casas de burbujas: Alyda van Salentein Brut Nature, Cruzat Cuvée Nature y Alma Negra Blanc de Blancs, con cuatro chocolates La Goulue.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Alyda van Salentein Brut Nature, 750 ml. San Pablo, Valle de Uco, Mendoza.<br>1 Cruzat Cuvée Nature, 750 ml. Tupungato, Valle de Uco, Mendoza.<br>1 Alma Negra Espumante Blanc de Blancs, 750 ml. Agrelo y Tupungato, Mendoza.<br>1 Chocolate La Goulue Tableta N°3, 55% cacao con sal marina. Argentina, con chocolate belga.<br>1 Chocolate La Goulue Tableta N°4 con almendras. Argentina, con chocolate belga.<br>1 Chocolate La Goulue Barra rellena de Torrontés. Argentina, con chocolate belga.<br>1 Chocolate La Goulue Barra rellena de Malbec Rosé. Argentina, con chocolate belga.</p><p><strong>LA CAJA</strong><br>Caja EDB Maletín. Medidas: 11 x 30 x 50 cm.</p>",
+  "precio_csv": "$114.200"
+ },
+ {
+  "n": "16",
+  "nombre": "Box Rutini",
+  "caja": "Caja EDB con manijas",
+  "componentes": {
+   "37148403": 1,
+   "36786300": 1,
+   "361305649": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-rutini.png",
+  "alt": "Box Rutini, Caja EDB con manijas",
+  "descripcion": "<p>Rutini en dos estilos, los dos del Valle de Uco: el Extra Brut de Chardonnay y Pinot Noir, y el Malbec.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Rutini Extra Brut, 750 ml. Valle de Uco, Mendoza.<br>1 Rutini Malbec, 750 ml. Valle de Uco, Mendoza.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "precio_csv": "$74.000"
+ },
+ {
+  "n": "17",
+  "nombre": "Box Angélica Zapata a la mesa",
+  "caja": "Caja EDB con 3 divisiones",
+  "componentes": {
+   "37148325": 1,
+   "199428027": 1,
+   "36786167": 1,
+   "197073956": 1,
+   "361305650": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-angelica-zapata-a-la-mesa.png",
+  "alt": "Box Angélica Zapata a la mesa, Caja EDB con 3 divisiones",
+  "descripcion": "<p>Para la mesa: Angélica Zapata Chardonnay para la entrada y Malbec para el plato principal, con aceite de oliva DV Catena y aceto balsámico Millán.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Angélica Zapata Chardonnay, 750 ml. Gualtallary, Valle de Uco, Mendoza.<br>1 Angélica Zapata Malbec, 750 ml. Valle de Uco, Mendoza.<br>1 Aceite de oliva DV Catena Blend de la Familia, 500 ml. Rivadavia, Mendoza.<br>1 Aceto balsámico Millán, 250 ml.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "precio_csv": "$115.000"
+ },
+ {
+  "n": "18",
+  "nombre": "Box Para todos los gustos",
+  "caja": "Caja EDB Maletín",
+  "componentes": {
+   "114440659": 1,
+   "361305900": 1,
+   "83685859": 1,
+   "36786160": 1,
+   "34993557": 1,
+   "97647763": 1,
+   "361305653": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-para-todos-los-gustos.png",
+  "alt": "Box Para todos los gustos, Caja EDB Maletín",
+  "descripcion": "<p>De la previa a la sobremesa: Vermouth Juana Rosso, Cruzat Cuvée Nature, Alma Negra Tinto y Johnnie Walker Black Label, con dos chocolates La Goulue.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Vermouth Juana Rosso. Argentina.<br>1 Cruzat Cuvée Nature, 750 ml. Tupungato, Valle de Uco, Mendoza.<br>1 Alma Negra Tinto, 750 ml. Rivadavia, Mendoza.<br>1 Johnnie Walker Black Label 12 años, 750 ml. Escocia.<br>1 Chocolate La Goulue Barra rellena de Cabernet Sauvignon. Argentina, con chocolate belga.<br>1 Chocolate La Goulue Tableta N°2, 55% cacao con pimienta roja. Argentina, con chocolate belga.</p><p><strong>LA CAJA</strong><br>Caja EDB Maletín. Medidas: 11 x 30 x 50 cm.</p>",
+  "precio_csv": "$187.600"
+ },
+ {
+  "n": "19",
+  "nombre": "Box Holanda en tres estilos",
+  "caja": "Caja EDB con 3 divisiones",
+  "componentes": {
+   "58651581": 1,
+   "388490988": 1,
+   "388491156": 1,
+   "388490985": 1,
+   "361305650": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-holanda-en-tres-estilos.png",
+  "alt": "Box Holanda en tres estilos, Caja EDB con 3 divisiones",
+  "descripcion": "<p>Tres estilos de los Países Bajos: IJwit e IPA de Brouwerij 't IJ, de Ámsterdam, y La Trappe Blond, trapense de la abadía de Koningshoeven, con papas.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Brouwerij 't IJ IJwit, 300 ml. Ámsterdam, Países Bajos.<br>1 La Trappe Blond, 330 ml. Berkel-Enschot, Países Bajos.<br>1 Brouwerij 't IJ IPA, 300 ml. Ámsterdam, Países Bajos.<br>1 Papas Boutique Chips Salt &amp; Vinegar, 65 g.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "precio_csv": "$32.100"
+ },
+ {
+  "n": "20",
+  "nombre": "Box Tres trapenses",
+  "caja": "Caja EDB con 3 divisiones",
+  "componentes": {
+   "35689638": 1,
+   "388491156": 1,
+   "388491163": 1,
+   "388491165": 1,
+   "361305650": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-tres-trapenses.png",
+  "alt": "Box Tres trapenses, Caja EDB con 3 divisiones",
+  "descripcion": "<p>Las trapenses de la abadía de Koningshoeven, en los Países Bajos: La Trappe Blond, Dubbel y Quadrupel, con papas.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 La Trappe Blond, 330 ml. Berkel-Enschot, Países Bajos.<br>1 La Trappe Dubbel, 330 ml. Berkel-Enschot, Países Bajos.<br>1 La Trappe Quadrupel, 330 ml. Berkel-Enschot, Países Bajos.<br>1 Papas Boutique Chips Honey Mustard, 65 g.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "precio_csv": "$34.000"
+ },
+ {
+  "n": "21",
+  "nombre": "Box Belgas fuertes",
+  "caja": "Caja EDB con 3 divisiones",
+  "componentes": {
+   "35689752": 1,
+   "388491061": 1,
+   "361305934": 1,
+   "388491074": 1,
+   "361305650": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-belgas-fuertes.png",
+  "alt": "Box Belgas fuertes, Caja EDB con 3 divisiones",
+  "descripcion": "<p>Tres belgas fuertes: Gulden Draak Blonde y Red, de Van Steenberge, y Delirium Tremens al medio, con papas.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Gulden Draak Blonde, 330 ml. Ertvelde, Bélgica.<br>1 Delirium Tremens, 330 ml. Melle, Bélgica.<br>1 Gulden Draak Red, 330 ml. Ertvelde, Bélgica.<br>1 Papas Boutique Chips Natural Sea Salt, 65 g.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "precio_csv": "$42.500"
+ },
+ {
+  "n": "22",
+  "nombre": "Box Ocho estilos de cerveza",
+  "caja": "Caja EDB Maletín",
+  "componentes": {
+   "202160478": 1,
+   "361306134": 1,
+   "361306133": 1,
+   "361305683": 1,
+   "388490991": 1,
+   "361305765": 1,
+   "361305937": 1,
+   "361305934": 1,
+   "361305922": 1,
+   "361305653": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-ocho-estilos-de-cerveza.png",
+  "alt": "Box Ocho estilos de cerveza, Caja EDB Maletín",
+  "descripcion": "<p>Ocho estilos para catar, de la lager más liviana a la ahumada: Asahi, Peroni, Trooper, Chimay Tripel, Kaiserdom IPA, Delirium Argentum, Delirium Tremens y Schlenkerla Märzen, con pretzels.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Asahi Super Dry, 330 ml. Japón.<br>1 Peroni Nastro Azzurro, 330 ml. Italia.<br>1 Trooper Lager (Iron Maiden), lata, 500 ml. Stockport, Inglaterra.<br>1 Chimay Tripel, 330 ml. Chimay, Bélgica.<br>1 Kaiserdom IPA, lata, 440 ml. Bamberg, Alemania.<br>1 Delirium Argentum Amber IPA, 330 ml. Melle, Bélgica.<br>1 Delirium Tremens, 330 ml. Melle, Bélgica.<br>1 Aecht Schlenkerla Rauchbier Märzen, 500 ml. Bamberg, Alemania.<br>1 Pretzel Malteado Premium, 300 g.</p><p><strong>LA CAJA</strong><br>Caja EDB Maletín. Medidas: 11 x 30 x 50 cm.</p>",
+  "precio_csv": "$83.800"
+ },
+ {
+  "n": "24",
+  "nombre": "Box Whisky irlandés",
+  "caja": "Caja EDB con manijas",
+  "componentes": {
+   "37148068": 1,
+   "197073699": 2,
+   "361305649": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-whisky-irlandes.png",
+  "alt": "Box Whisky irlandés, Caja EDB con manijas",
+  "descripcion": "<p>Jameson, el whiskey irlandés de triple destilación, con dos vasos de whisky para servirlo.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Jameson, 750 ml. Irlanda.<br>2 Vasos de whisky Mareado.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "precio_csv": "$57.000"
+ },
+ {
+  "n": "25",
+  "nombre": "Box Whisky",
+  "caja": "Caja EDB con manijas",
+  "componentes": {
+   "34993557": 1,
+   "197073699": 2,
+   "361305649": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-whisky.png",
+  "alt": "Box Whisky, Caja EDB con manijas",
+  "descripcion": "<p>Johnnie Walker Black Label 12 años con dos vasos de whisky.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Johnnie Walker Black Label 12 años, 750 ml. Escocia.<br>2 Vasos de whisky Mareado.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "precio_csv": "$89.500"
+ },
+ {
+  "n": "26",
+  "nombre": "Box Single malt escocés",
+  "caja": "Caja EDB con manijas",
+  "componentes": {
+   "83685993": 1,
+   "361306057": 2,
+   "361305649": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-single-malt-escoces.png",
+  "alt": "Box Single malt escocés, Caja EDB con manijas",
+  "descripcion": "<p>The Glenlivet 12 años, single malt de Speyside, con dos vasos The Glenlivet.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 The Glenlivet 12 años. Speyside, Escocia.<br>2 Vasos de whisky The Glenlivet.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "precio_csv": "$118.500"
+ },
+ {
+  "n": "28",
+  "nombre": "Box Aperitivo italiano",
+  "caja": "Caja EDB con 3 divisiones",
+  "componentes": {
+   "37148150": 1,
+   "37148149": 1,
+   "37148155": 1,
+   "361305650": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-aperitivo-italiano.png",
+  "alt": "Box Aperitivo italiano, Caja EDB con 3 divisiones",
+  "descripcion": "<p>Tres aperitivos italianos para la previa: Aperol, Campari y Cynar.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Aperol, 750 ml. Padua, Italia.<br>1 Campari, 750 ml. Italia.<br>1 Cynar, 750 ml. Italia.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "precio_csv": "$46.500"
+ },
+ {
+  "n": "29",
+  "nombre": "Box La hora del vermut",
+  "caja": "Caja EDB con 3 divisiones",
+  "componentes": {
+   "361305900": 1,
+   "37148470": 1,
+   "197073793": 1,
+   "361305650": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-la-hora-del-vermut.png",
+  "alt": "Box La hora del vermut, Caja EDB con 3 divisiones",
+  "descripcion": "<p>Tres vermuts rosso argentinos para la hora del vermut: Lunfa, Juana Rosso y Desconfiado, de Bodega Séptima.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Vermut Lunfa. Argentina.<br>1 Vermouth Juana Rosso. Argentina.<br>1 Desconfiado Vermouth, 750 ml. Mendoza.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "precio_csv": "$75.000"
+ },
+ {
+  "n": "30",
+  "nombre": "Box Cervezas sin alcohol",
+  "caja": "Caja EDB con 3 divisiones",
+  "componentes": {
+   "198877758": 1,
+   "361305667": 1,
+   "388490995": 1,
+   "211470034": 1,
+   "361305650": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-cervezas-sin-alcohol.png",
+  "alt": "Box Cervezas sin alcohol, Caja EDB con 3 divisiones",
+  "descripcion": "<p>Tres cervezas sin alcohol: Estrella Galicia 0,0 Tostada, Corona Cero y Clausthaler, con pretzels.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Estrella Galicia 0,0 Tostada, lata, 330 ml. A Coruña, España.<br>1 Corona Cero, 330 ml. Zárate, Buenos Aires.<br>1 Clausthaler sin alcohol, lata, 500 ml. Alemania.<br>1 Pretzel Malteado Premium, 150 g.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "precio_csv": "$20.100"
+ },
+ {
+  "n": "31",
+  "nombre": "Box Brindis sin alcohol",
+  "caja": "Caja EDB Maletín",
+  "componentes": {
+   "361305654": 1,
+   "361306244": 1,
+   "197073798": 1,
+   "361306139": 1,
+   "211470034": 1,
+   "198877758": 1,
+   "361305653": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-brindis-sin-alcohol.png",
+  "alt": "Box Brindis sin alcohol, Caja EDB Maletín",
+  "descripcion": "<p>Para brindar sin alcohol: Codorníu Zero, sidra sin alcohol, Peroni 0,0 y Clausthaler, con un chocolate La Goulue de dulce de leche y pretzels.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Espumante Codorníu Zero, sin alcohol. Cataluña, España.<br>1 Sidra sin alcohol Cider, 500 ml.<br>1 Peroni Nastro Azzurro 0,0, 330 ml. Italia.<br>1 Clausthaler sin alcohol, lata, 500 ml. Alemania.<br>1 Chocolate La Goulue Barra rellena de dulce de leche. Argentina, con chocolate belga.<br>1 Pretzel Malteado Premium, 150 g.</p><p><strong>LA CAJA</strong><br>Caja EDB Maletín. Medidas: 11 x 30 x 50 cm.</p>",
+  "precio_csv": "$49.900"
+ }
+]
