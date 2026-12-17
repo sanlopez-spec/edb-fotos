@@ -38,9 +38,13 @@ S['iconos'] = spec(C3, caja3([NICOLAS, MARG], [BIRTH]))                   # sin 
 S['brindis_dos'] = spec(MAN, manijas([SEXB], [(FLAUTA, G), (FLAUTA, dict(G, gap=0.4))]))
 # Blanco y rosado de alta gama: DV Catena Nature con la foto mejorada y Baron B Brut Rosé en lugar del Cruzat Finca Las Peñas
 S['m_espumantes'] = spec(MAN, manijas([DVNAT], [BBROSE]))
-# Ocho estilos: sale la Reeper B, entra la Chimay Tripel, salen las papas. En orden de cata.
-izq = [_it(KAIS, 9.5, {}), _it(TROOPER, 2.6, {}), _it(PERONI, -4.2, {}), _it(ASAHI, -10.8, {})]
-S['cervezas'] = spec(MAL, izq + lados([], [ARG, CHIMAY, TREMENS, SCHL], 12.85, 37.4) + [_it(PRETZ, 18.9, {'z': -1})], tapar=True)   # la bolsa va detrás de la lata Kaiserdom
+# Ocho estilos: sale la Reeper B, entra la Chimay Tripel, salen las papas.
+# 13b (17/12, 11:55): sin hueco en el medio. Las latas y la Chimay van delante del centro de la caja,
+# y los Pretzel de 300 g a un costado, un poco detrás de la botella de afuera.
+PRETZ300 = '202160478'
+BAG = {'gap': -1.8, 'z': -1}
+S['cervezas'] = spec(MAL, maletin([PERONI, ASAHI, (PRETZ300, BAG)], [ARG, TREMENS, SCHL])
+                     + fila([TROOPER, CHIMAY, KAIS], 25.0, 1.8, gap=0.4, k=1.02), tapar=True)
 # Spritz: Freixenet en lugar del Chandon
 S['spritz'] = spec(MAN, manijas([APEROL], [FREIX]))
 # Aperitivo italiano y La hora del vermut: sin snacks, en la caja de 3. En el vermut, Juana en lugar del Primmo.

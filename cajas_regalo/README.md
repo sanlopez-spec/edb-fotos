@@ -297,6 +297,10 @@ Cambios que pidió en las aprobadas:
 
 Recortes en `herramientas/recortes_r13/`. El Trapiche se recortó con rembg, porque la etiqueta blanca se mezclaba con el fondo.
 
+**Ronda 13b (17/12, 11:55):** Santiago aprobó en el chat las otras 9 y pidió dos cambios:
+- **box-ocho-estilos-de-cerveza.jpg** ($80.300): reordenada para que no quede un hueco en el medio. Trooper, Chimay Tripel y Kaiserdom IPA van al centro, delante de la caja. Los Pretzel de 300 g (202160478, stock 4) van a la izquierda, detrás de la Asahi. A los costados quedan Peroni y Asahi, y Delirium Argentum, Delirium Tremens y Schlenkerla.
+- **box-spritz.jpg**: el recorte del Freixenet tenía la base comida, porque el vidrio claro se tomaba como fondo. Se recortó con rembg y se rellenaron las filas de la silueta.
+
 ## herramientas/
 - bases/: las tres cajas limpias.
 - disenos.json: dónde está el diseño de cada cara, en cm.
