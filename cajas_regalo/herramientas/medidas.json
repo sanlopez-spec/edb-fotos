@@ -161,8 +161,8 @@
  },
  "37148149": {
   "alto": 29.5,
-  "aspect": 0.2472,
-  "ancho_cm": 7.29
+  "aspect": 0.2562,
+  "ancho_cm": 7.56
  },
  "37148188": {
   "alto": 27.0,
@@ -401,8 +401,8 @@
  },
  "361305937": {
   "alto": 22.5,
-  "aspect": 0.2555,
-  "ancho_cm": 5.75
+  "aspect": 0.2544,
+  "ancho_cm": 5.72
  },
  "361305934": {
   "alto": 22.5,
@@ -666,38 +666,38 @@
  },
  "388491281": {
   "alto": 21,
-  "aspect": 0.3978,
-  "ancho_cm": 8.35
+  "aspect": 0.3966,
+  "ancho_cm": 8.33
  },
  "388491275": {
   "alto": 11.5,
-  "aspect": 0.511,
-  "ancho_cm": 5.88
+  "aspect": 0.5106,
+  "ancho_cm": 5.87
  },
  "388491153": {
   "alto": 20.5,
-  "aspect": 0.3939,
-  "ancho_cm": 8.07
+  "aspect": 0.3918,
+  "ancho_cm": 8.03
  },
  "388491014": {
   "alto": 21.5,
-  "aspect": 0.3928,
-  "ancho_cm": 8.45
+  "aspect": 0.3917,
+  "ancho_cm": 8.42
  },
  "388490991": {
   "alto": 21,
-  "aspect": 0.3873,
-  "ancho_cm": 8.13
+  "aspect": 0.3862,
+  "ancho_cm": 8.11
  },
  "388491175": {
   "alto": 23,
-  "aspect": 0.2613,
-  "ancho_cm": 6.01
+  "aspect": 0.2599,
+  "ancho_cm": 5.98
  },
  "388491188": {
   "alto": 21,
-  "aspect": 0.3928,
-  "ancho_cm": 8.25
+  "aspect": 0.3923,
+  "ancho_cm": 8.24
  },
  "388491099": {
   "alto": 15.7,
@@ -960,5 +960,15 @@
   "aspect": 0.8635,
   "ancho_cm": 8.2,
   "fuente": "zipvi2/361306057_v1.jpg (vaso: silueta por envolvente convexa)"
+ },
+ "388491070": {
+  "alto": 20.5,
+  "aspect": 0.3969,
+  "ancho_cm": 8.14
+ },
+ "389012212": {
+  "alto": 29.8,
+  "aspect": 0.272,
+  "ancho_cm": 8.1
  }
 }

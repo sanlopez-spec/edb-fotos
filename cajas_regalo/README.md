@@ -1,7 +1,7 @@
 # Cajas de regalo EDB (proyecto "Cajas de regalos")
 
 Fotos de las cajas armadas como productos para la categoría Regalos. Fondo blanco, 1280x1280.
-`fotos/` tiene las 25 boxes del lineup actual (ronda 13, 17/12). El detalle de cada ronda está más abajo.
+`fotos/` tiene las boxes del lineup actual (31, ronda 15, 18/12) y la de Bélgica en siete estilos como registro. El detalle de cada ronda está más abajo.
 
 ## Reglas de armado (Santiago, 15/12/2026)
 - **Margen:** Baron B, Chandon, Rutini, Trumpeter y Portillo le dejan poco margen. Van en una o dos boxes nada más (hoy: Box Rutini, Spritz y Grandes burbujas, que lleva el Baron B Heritage porque lo pidió Santiago). Las demás se arman con Cruzat, Salentein (Numina, Primus, espumantes), Catena Zapata, Laura Catena (Luca) y Ernesto Catena (Alma Negra), siempre que el stock alcance.
@@ -325,8 +325,15 @@ Santiago: "armame otra página de revisión con más box de regalo, siento que a
   - 29 PNG de 1280 x 1280, re-renderizados desde los specs y comparados con las fotos aprobadas. La de Bélgica sale de la foto aprobada, porque el recorte del pretzel cambió después.
   - `Contenido de las boxes.csv`: una fila por box (31). Tiene IDs de Tiendanube y SKUs de Dux con cantidad, la caja vacía, el precio con y sin caja (tienda al 17/12), cuántas se pueden armar hoy, estado, notas e idea para la descripción.
   - `LEEME.txt`: cómo se cargan (kits nativos de Tiendanube con la caja vacía), los pendientes y el stock bajo.
-- Pendientes, que no se cargan todavía: Spritz (falta el Freixenet Italian en la tienda), Frescos para el verano (falta la foto del Carmela Benegas Rosé, que ya tiene stock 18) y Bélgica en nueve estilos (falta la foto de la Gulden Draak Classic).
+- Pendientes al 17/12: Spritz (falta el Freixenet Italian en la tienda), Frescos para el verano (falta la foto del Carmela Benegas Rosé, que ya tiene stock 18) y Bélgica en nueve estilos (falta la foto de la Gulden Draak Classic). Spritz y Bélgica se resolvieron en la ronda 15; queda solo Frescos para el verano.
 - Los datos de la tienda que usa el CSV están en `herramientas/carga/tienda_171217.json`, y la box → spec en `herramientas/carga/carga_boxes.json`.
+
+## Ronda 15 (18/12): Spritz y Bélgica en nueve estilos
+Santiago aprobó las dos el 18/12 a las 20:29 ("ok para las nuevas boxs"). Con ellas hay 30 boxes listas para cargar.
+- **box-spritz** ($41.500): Aperol y Freixenet Italian Selection (389012212, 5033-V, $24.000, stock 17), en la caja con manijas. Reemplaza a la foto con el Prosecco.
+- **box-belgica-en-nueve-estilos** ($93.300): Vedett, Delirium Argentum, La Chouffe, Duvel, Saison Dupont, Chimay Tripel, Gulden Draak Classic (388491070), Monk's Café y Piraat, en una fila delante del maletín. Son 10 productos con la caja, el máximo de un kit. La Piraat tiene 6 en stock. La foto de siete estilos queda en `fotos/` solo como registro.
+- Recortes en `herramientas/recortes_r15/`, por filas (`scripts/r15.py`): toma los extremos de cada fila contra el blanco. Sirve para las botellas blancas, que los otros recortes se comían.
+- `scripts/r15_specs.py` arma los specs y `scripts/r15_carga.py`, los PNG y `tema_carrito_regalos/boxes_carga.json`.
 
 ## herramientas/
 - bases/: las tres cajas limpias.
