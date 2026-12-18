@@ -3,17 +3,20 @@
   /* EDB: armado de regalos en la página del carrito.
      El cliente arma uno o varios regalos con lo que tiene en el carrito y elige caja EDB (con costo, se suma como producto)
      o bolsa de regalo (sin costo). Lo que eligió viaja al pedido como campos personalizados "Regalo N". */
-  var CLAVE = 'edbRegalos';
+  /* Cajas que ofrece el carrito (Santiago, 18/12): individual (4003-O), x2 botellas (4324-O) y Vinos para 3 botellas (2200-O). */
+  var CLAVE = 'edbRegalos2';
   var CAJAS = {
-    manijas: { id: '361305649', url: '/productos/caja-de-carton-edb-box-x2-botellas/', nombre: 'Caja EDB con manijas', cap: 2, capChica: 2, precio: 2500 },
-    tres: { id: '361305650', url: '/productos/caja-de-carton-edb-box-vinos/', nombre: 'Caja EDB con 3 divisiones', cap: 3, capChica: 3, precio: 3000, sinEspumantes: true },
-    maletin: { id: '361305653', url: '/productos/caja-de-carton-edb-box-maletin/', nombre: 'Caja EDB Maletín', cap: 4, capChica: 8, precio: 3500 }
+    individual: { id: '361305647', url: '/productos/caja-de-carton-edb-box-individual/', nombre: 'Caja EDB para 1 botella', cap: 1, precio: 2000 },
+    x2: { id: '361305649', url: '/productos/caja-de-carton-edb-box-x2-botellas/', nombre: 'Caja EDB para 2 botellas', cap: 2, precio: 2500 },
+    vinos: { id: '361305650', url: '/productos/caja-de-carton-edb-box-vinos/', nombre: 'Caja EDB para 3 botellas', cap: 3, precio: 3000, sinEspumantes: true }
   };
-  var ORDEN = ['manijas', 'tres', 'maletin'];
+  var ORDEN = ['individual', 'x2', 'vinos'];
   var CAJA_DE_ID = {};
   ORDEN.forEach(function (k) { CAJA_DE_ID[CAJAS[k].id] = k; });
-  var OTRAS_CAJAS = { '361305647': 1, '361305652': 1 };
-  var EXTRA = /\b(vasos?|copas?|destapador(es)?|sacacorchos|chips|pretzel|goulue|chocolates?|tabletas?|barras?|aceites?|aceto|pochoclo|bombones|alfajor(es)?|salsas?|hieleras?|cigarros?|tabaco|filtros|papel|libros?)\b/i;
+  /* Otras cajas vacías que vende la tienda (Maletín, Gin/Cervezas): no se envuelven. */
+  var OTRAS_CAJAS = { '361305653': 1, '361305652': 1 };
+  var VASO = /\b(vasos?|copas?)\b/i;
+  var EXTRA = /\b(destapador(es)?|sacacorchos|chips|pretzel|goulue|chocolates?|tabletas?|barras?|aceites?|aceto|pochoclo|bombones|alfajor(es)?|salsas?|hieleras?|cigarros?|tabaco|filtros|papel|libros?)\b/i;
   var ESPUMANTE = /\b(brut|nature|espumantes?|champagne|champaña|prosecco|cava|extra dry|demi sec|sparkling|frizzante)\b/i;
   var BOLSA_SVG = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M9.5 13.5c1.5-2 3.5-2 5 0M12 12v4"/></svg>';
   var CAJA_SVG = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h18v4H3zM5 12h14v8H5z"/><path d="M12 8v12M12 8c-1.5-3-5-3-4.5-.5S12 8 12 8zm0 0c1.5-3 5-3 4.5-.5S12 8 12 8z"/></svg>';
@@ -68,10 +71,8 @@
   }
   function tipoDe(nombre) {
     if (/\b(vermouth|vermut|vermú)\b/i.test(nombre)) return 'botella';
+    if (VASO.test(nombre)) return 'vaso';
     if (EXTRA.test(nombre)) return 'extra';
-    if (/\blata\b/i.test(nombre)) return 'chica';
-    var m = nombre.match(/(\d{2,4})\s?(ml|cc)\b/i);
-    if (m && +m[1] < 600) return 'chica';
     return 'botella';
   }
 
@@ -128,40 +129,36 @@
   }
 
   function cuenta(g) {
-    var c = { bot: 0, chica: 0, extra: 0, esp: false, total: 0 };
+    var c = { bot: 0, vasos: 0, extra: 0, esp: false, total: 0, lugares: 0 };
     Object.keys(g.units).forEach(function (l) {
       var it = item(l), q = g.units[l] || 0;
       if (!it || !q) return;
       c.total += q;
-      if (it.tipo === 'botella') { c.bot += q; if (it.esp) c.esp = true; } else if (it.tipo === 'chica') c.chica += q; else c.extra += q;
+      if (it.tipo === 'botella') { c.bot += q; if (it.esp) c.esp = true; } else if (it.tipo === 'vaso') c.vasos += q; else c.extra += q;
     });
-    if (!c.bot && !c.chica && c.extra) c.bot = 1;
+    c.lugares = c.bot + (c.vasos ? 1 : 0);
+    if (!c.lugares && c.extra) c.lugares = 1;
     return c;
   }
   function hay(k) { return !!(disp && disp[k] && disp[k].ok && !S.sinStock[k]); }
-  function sugerir(g) {
-    var c = cuenta(g), out = [], n = c.bot, k, i;
-    if (!c.total) return [];
-    while (n > 0) {
-      k = null;
-      for (i = 0; i < ORDEN.length; i++) {
-        var x = ORDEN[i];
-        if (hay(x) && CAJAS[x].cap >= n && !(CAJAS[x].sinEspumantes && c.esp)) { k = x; break; }
-      }
-      if (k) { out.push(k); break; }
-      var grande = hay('maletin') ? 'maletin' : (hay('tres') && !c.esp ? 'tres' : (hay('manijas') ? 'manijas' : null));
-      if (!grande) return null;
-      out.push(grande); n -= CAJAS[grande].cap;
-    }
-    n = c.chica;
-    while (n > 0) {
-      k = hay('maletin') ? 'maletin' : (hay('tres') ? 'tres' : (hay('manijas') ? 'manijas' : null));
-      if (!k) return null;
-      out.push(k); n -= CAJAS[k].capChica;
-    }
-    return out;
-  }
   function precioCaja(k) { return (disp && disp[k] && disp[k].precio) || CAJAS[k].precio; }
+  function sugerir(g) {
+    var c = cuenta(g);
+    if (!c.total) return [];
+    var tipos = ORDEN.filter(function (k) { return hay(k) && !(CAJAS[k].sinEspumantes && c.esp); });
+    if (!tipos.length) return null;
+    var mejor = [{ n: 0, p: 0, cajas: [] }];
+    for (var i = 1; i <= c.lugares; i++) {
+      var b = null;
+      tipos.forEach(function (k) {
+        var antes = mejor[Math.max(0, i - CAJAS[k].cap)];
+        var cand = { n: antes.n + 1, p: antes.p + precioCaja(k), cajas: antes.cajas.concat([k]) };
+        if (!b || cand.n < b.n || (cand.n === b.n && cand.p < b.p)) b = cand;
+      });
+      mejor[i] = b;
+    }
+    return mejor[c.lugares].cajas.slice().sort(function (a, b) { return CAJAS[b].cap - CAJAS[a].cap; });
+  }
   function textoCajas(lista) {
     var c = {};
     lista.forEach(function (k) { c[k] = (c[k] || 0) + 1; });
@@ -173,7 +170,8 @@
     }).join(', ');
   }
   function necesarias() {
-    var c = { manijas: 0, tres: 0, maletin: 0 };
+    var c = {};
+    ORDEN.forEach(function (k) { c[k] = 0; });
     if (!S.on) return c;
     S.gifts.forEach(function (g) {
       if (g.wrap !== 'caja') return;
@@ -307,7 +305,8 @@
           var precio = doc.querySelector('#price_display, .js-price-display');
           var img = doc.querySelector('meta[property="og:image"]');
           var ok = !!boton && !boton.disabled && !boton.classList.contains('nostock') && !boton.classList.contains('contact');
-          d[k] = { ok: ok, precio: precio ? aNumero(precio.textContent) : null, img: img ? img.getAttribute('content') : '' };
+          var src = img ? img.getAttribute('content') || '' : '';
+          d[k] = { ok: ok, precio: precio ? aNumero(precio.textContent) : null, img: /\/products\//.test(src) ? src : '' };
         });
       }, function () { d[k] = { ok: false }; });
     })).then(function () {

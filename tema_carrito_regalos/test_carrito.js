@@ -44,7 +44,7 @@ const PAG_CAJA = (precio, ok) => `<html><head><meta property="og:image" content=
 <span class="js-price-display product-price-display" id="price_display" data-product-price="${precio}00">$${precio.toLocaleString('es-AR')}</span>
 <input type="submit" class="js-addtocart js-prod-submit-form btn btn-primary ${ok ? 'cart' : 'nostock'}" ${ok ? '' : 'disabled'} value="Agregar al carrito"></body></html>`;
 
-function abrir(lineas, guardado, url) {
+function abrir(lineas, guardado, url, x2) {
   const errores = [], recargas = [], posts = [];
   const vc = new VirtualConsole();
   vc.on('jsdomError', (e) => { if (/navigation/i.test(e.message)) recargas.push(1); else errores.push(e.message); });
@@ -53,11 +53,12 @@ function abrir(lineas, guardado, url) {
     url: url || 'https://www.estaciondebebidas.com/comprar/', runScripts: 'dangerously', pretendToBeVisual: true, virtualConsole: vc,
     beforeParse(w) {
       Object.keys(guardado || {}).forEach((k) => w.sessionStorage.setItem(k, guardado[k]));
+      w.__x2 = !!x2;
       w.fetch = (u, o) => {
         if (o && o.method === 'POST') { posts.push(o.body); return Promise.resolve({ ok: true, text: () => Promise.resolve('') }); }
-        if (/x2-botellas/.test(u)) return Promise.resolve({ ok: false, status: 404, text: () => Promise.resolve('') });
+        if (/x2-botellas/.test(u)) return Promise.resolve(w.__x2 ? { ok: true, text: () => Promise.resolve(PAG_CAJA(2500, true)) } : { ok: false, status: 404, text: () => Promise.resolve('') });
         if (/box-vinos/.test(u)) return Promise.resolve({ ok: true, text: () => Promise.resolve(PAG_CAJA(3000, true)) });
-        if (/maletin/.test(u)) return Promise.resolve({ ok: true, text: () => Promise.resolve(PAG_CAJA(3500, true)) });
+        if (/box-individual/.test(u)) return Promise.resolve({ ok: true, text: () => Promise.resolve(PAG_CAJA(2000, true)) });
         return Promise.resolve({ ok: false, status: 404, text: () => Promise.resolve('') });
       };
     }
@@ -113,11 +114,15 @@ const tildar = (p, g, l, on) => { const el = p.d.querySelector(`#edbr input[data
   click(p, '#edbr [data-a="add"]'); await sleep(200);
   tildar(p, 1, '903', true); await sleep(200);
   ver(p, '4. El JW pasa a un segundo regalo, en bolsa');
-  click(p, '#edbr [data-a="wrap"][data-g="1"][data-v="caja"]'); await sleep(1200);
-  ver(p, '5. El segundo regalo también en caja: se suma una caja de 3 divisiones');
+  click(p, '#edbr [data-a="wrap"][data-g="1"][data-v="caja"]'); await sleep(400);
+  console.log('  POST al carrito:', p.posts, '| recargó:', p.recargas.length);
+  const g2 = p.guardar();
+  p = abrir(L.concat([{ id: '904', pid: '361305650', nombre: 'Caja de carton EDB BOX Vinos', q: 1, precio: 3000 }, { id: '905', pid: '361305647', nombre: 'Caja de Carton EDB Box INDIVIDUAL', q: 1, precio: 2000 }]), g2);
+  await sleep(400);
+  ver(p, '5. Después de recargar: el segundo regalo va en la caja individual');
   click(p, '#edbr [data-a="wrap"][data-g="0"][data-v="bolsa"]'); await sleep(1200);
-  ver(p, '6. El primer regalo pasa a bolsa: se resta una caja');
-  click(p, '#shoppingCartPage .js-cart-item[data-item-id="904"] .js-cart-item-remove'); await sleep(900);
+  ver(p, '6. El primer regalo pasa a bolsa: se saca la caja para 3 botellas');
+  click(p, '#shoppingCartPage .js-cart-item[data-item-id="905"] .js-cart-item-remove'); await sleep(900);
   ver(p, '7. El cliente saca la caja del carrito a mano: ese regalo pasa a bolsa');
   click(p, '#edbr [data-a="sw"]'); await sleep(500);
   ver(p, '8. Desactiva el regalo');
@@ -135,5 +140,28 @@ const tildar = (p, g, l, on) => { const el = p.d.querySelector(`#edbr input[data
   console.log('  POST al carrito:', p.posts, '| recargó:', p.recargas.length);
   click(p, '#edbr [data-a="u"][data-g="0"][data-l="911"][data-d="-1"]'); await sleep(300);
   ver(p, '10. Saca un Extra Brut del regalo');
-  console.log('errores:', err1.length + err2.length + p.errores.length, err1.concat(err2, p.errores).slice(0, 4));
+  const errs = err1.concat(err2, p.errores);
+  const casos = [
+    ['1 vino', [{ nombre: 'Luca Malbec', q: 1 }], true],
+    ['2 vinos', [{ nombre: 'Luca Malbec', q: 2 }], true],
+    ['2 vinos, sin la caja x2 a la venta', [{ nombre: 'Luca Malbec', q: 2 }], false],
+    ['3 vinos', [{ nombre: 'Luca Malbec', q: 3 }], true],
+    ['4 vinos', [{ nombre: 'Luca Malbec', q: 4 }], true],
+    ['5 vinos', [{ nombre: 'Luca Malbec', q: 5 }], true],
+    ['3 espumantes', [{ nombre: 'Rutini Extra Brut 750ml', q: 2 }, { nombre: 'Alyda Van Salentein Brut Nature 750ml', q: 1 }], true],
+    ['whisky y 2 vasos', [{ nombre: 'Johnnie Walker Black Label 750ml', q: 1 }, { nombre: 'Vaso Whisky Mareado', q: 2 }], true],
+    ['vino y 2 chocolates', [{ nombre: 'Luca Malbec', q: 1 }, { nombre: 'La Goulue Barra de Chocolate Cab. Sauv.', q: 2 }], true],
+    ['6 latas', [{ nombre: 'Trooper Lager Iron Maiden Lata 500ml', q: 6 }], true],
+    ['Maletín vacío y 1 vino', [{ nombre: 'Caja de Carton EDB Box Maletin', q: 1, pid: '361305653' }, { nombre: 'Luca Malbec', q: 1 }], true],
+  ];
+  console.log('== Cajas sugeridas');
+  for (const [titulo, prods, x2] of casos) {
+    const q = abrir(prods.map((x, i) => ({ id: String(950 + i), pid: x.pid || String(5000 + i), nombre: x.nombre, q: x.q, precio: 1000 })), {}, 'https://www.estaciondebebidas.com/comprar/?regalo=1', x2);
+    await sleep(350);
+    const op = q.d.querySelector('#edbr .edbr-opt[data-v="caja"]');
+    const en = [...q.d.querySelectorAll('#edbr .edbr-pi .edbr-t')].map((e) => e.childNodes[0].textContent.trim().slice(0, 14));
+    console.log(`  ${titulo}: ${txt(op)}${op && op.disabled ? ' (off)' : ''} | en el regalo: ${en.join(', ')}`);
+    errs.push(...q.errores);
+  }
+  console.log('errores:', errs.length, errs.slice(0, 4));
 })();
