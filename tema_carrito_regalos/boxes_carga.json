@@ -274,7 +274,7 @@
   },
   "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-holanda-en-tres-estilos.png",
   "alt": "Box Holanda en tres estilos, Caja EDB con 3 divisiones",
-  "descripcion": "<p>Tres estilos de los Países Bajos: IJwit e IPA de Brouwerij 't IJ, de Ámsterdam, y La Trappe Blond, trapense de la abadía de Koningshoeven, con papas.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Brouwerij 't IJ IJwit, 300 ml. Ámsterdam, Países Bajos.<br>1 La Trappe Blond, 330 ml. Berkel-Enschot, Países Bajos.<br>1 Brouwerij 't IJ IPA, 300 ml. Ámsterdam, Países Bajos.<br>1 Papas Boutique Chips Salt &amp; Vinegar, 65 g.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
+  "descripcion": "<p>Tres estilos de los Países Bajos: IJwit e IPA de Brouwerij 't IJ, de Ámsterdam, y La Trappe Blond, trapense de la abadía de Koningshoeven, con papas.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Brouwerij 't IJ IJwit, 330 ml. Ámsterdam, Países Bajos.<br>1 La Trappe Blond, 330 ml. Berkel-Enschot, Países Bajos.<br>1 Brouwerij 't IJ IPA, 330 ml. Ámsterdam, Países Bajos.<br>1 Papas Boutique Chips Salt &amp; Vinegar, 65 g.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
   "precio_csv": "$32.100"
  },
  {
@@ -331,6 +331,27 @@
   "precio_csv": "$83.800"
  },
  {
+  "n": "23",
+  "nombre": "Box Bélgica en nueve estilos",
+  "caja": "Caja EDB Maletín",
+  "componentes": {
+   "388491281": 1,
+   "361305937": 1,
+   "388491153": 1,
+   "388491014": 1,
+   "388491275": 1,
+   "388490991": 1,
+   "388491070": 1,
+   "388491175": 1,
+   "388491188": 1,
+   "361305653": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/b41af2083439da030e0838b8a560b3ef74b6befb/cajas_regalo/carga/png/box-belgica-en-nueve-estilos.png",
+  "alt": "Box Bélgica en nueve estilos, Caja EDB Maletín",
+  "descripcion": "<p>Nueve cervezas para recorrer Bélgica: Vedett, blanca de trigo; Delirium Argentum, IPA ámbar; La Chouffe, rubia de las Ardenas; Duvel, rubia fuerte; Saison Dupont, bien lupulada; Chimay Tripel, trapense; Gulden Draak Classic, tripel oscura; Monk's Café, roja agria de Flandes; y Piraat, rubia de 10,5%.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Vedett Extra White, 330 ml. Breendonk, Bélgica.<br>1 Delirium Argentum Amber IPA, 330 ml. Melle, Bélgica.<br>1 La Chouffe, 330 ml. Achouffe, Bélgica.<br>1 Duvel, 330 ml. Breendonk, Bélgica.<br>1 Saison Dupont Dry Hop, lata, 330 ml. Tourpes, Bélgica.<br>1 Chimay Tripel, 330 ml. Chimay, Bélgica.<br>1 Gulden Draak Classic, 330 ml. Ertvelde, Bélgica.<br>1 Monk's Café Flemish Sour Ale, 330 ml. Ertvelde, Bélgica.<br>1 Piraat, 330 ml. Ertvelde, Bélgica.</p><p><strong>LA CAJA</strong><br>Caja EDB Maletín. Medidas: 11 x 30 x 50 cm.</p>",
+  "precio_csv": "$93.300"
+ },
+ {
   "n": "24",
   "nombre": "Box Whisky irlandés",
   "caja": "Caja EDB con manijas",
@@ -371,6 +392,20 @@
   "alt": "Box Single malt escocés, Caja EDB con manijas",
   "descripcion": "<p>The Glenlivet 12 años, single malt de Speyside, con dos vasos The Glenlivet.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 The Glenlivet 12 años. Speyside, Escocia.<br>2 Vasos de whisky The Glenlivet.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
   "precio_csv": "$118.500"
+ },
+ {
+  "n": "27",
+  "nombre": "Box Spritz",
+  "caja": "Caja EDB con manijas",
+  "componentes": {
+   "37148149": 1,
+   "389012212": 1,
+   "361305649": 1
+  },
+  "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/b41af2083439da030e0838b8a560b3ef74b6befb/cajas_regalo/carga/png/box-spritz.png",
+  "alt": "Box Spritz, Caja EDB con manijas",
+  "descripcion": "<p>Para el Aperol Spritz: Aperol y Freixenet Italian Selection, un espumante italiano extra dry. Van 3 partes de espumante, 2 de Aperol y 1 de soda, con mucho hielo y una rodaja de naranja.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Aperol, 750 ml. Padua, Italia.<br>1 Freixenet Italian Selection Sparkling, 750 ml. Italia.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "precio_csv": "$41.500"
  },
  {
   "n": "28",

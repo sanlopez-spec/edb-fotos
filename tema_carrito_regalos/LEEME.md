@@ -9,7 +9,7 @@
 - Las cajas (18/12, pedido de Santiago): Individual 4003-O (361305647, 1 botella), x2 Botellas 4324-O (361305649, 2) y Vinos 2200-O (361305650, 3; sin espumantes). Maletín y Gin/Cervezas no se ofrecen. El bloque sugiere la combinación con menos cajas y, a igual cantidad, la más barata (4 botellas = 3+1, 5 = 3+2, 3 espumantes = 2+1). Las latas cuentan como botellas; los vasos o copas ocupan un lugar; chocolates y snacks no suman lugar. Precio y stock se leen de la página de cada caja; si una no está a la venta, se arma con las otras.
 - Pruebas: `node test_carrito.js` y `node test_drawer.js` (jsdom).
 
-## Carga de las 28 EDB Box
-- `boxes_carga.json`: por box, nombre, componentes (id x cantidad), foto (URL fija al commit) y descripción en HTML.
+## Carga de las 30 EDB Box
+- `boxes_carga.json`: por box, nombre, componentes (id x cantidad), foto (URL fija al commit) y descripción en HTML. Desde el 18/12 son 30: se sumaron Bélgica en nueve estilos (23) y Spritz (27) con `cajas_regalo/herramientas/scripts/r15_carga.py`. Falta Frescos para el verano (11), sin foto.
 - Fotos: `cajas_regalo/carga/png/` en esta rama (`carga-cajas-regalo`).
 - `descripciones_boxes.py` arma las descripciones con la ficha de cada producto de la tienda.
