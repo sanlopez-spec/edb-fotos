@@ -1,4 +1,4 @@
-.edbr{margin:28px 0 8px;border:1px solid #E6E6E6;border-radius:8px;overflow:hidden;background:#fff;color:#111;font-variant-numeric:lining-nums;text-align:left}
+.edbr{margin:28px 0 32px;border:1px solid #E6E6E6;border-radius:8px;overflow:hidden;background:#fff;color:#111;font-variant-numeric:lining-nums;text-align:left}
 .edbr[hidden]{display:none!important}
 .edbr button,.edbr label,.edbr p,.edbr h2,.edbr h3{font-family:inherit;text-transform:none;letter-spacing:normal}
 .edbr button{box-shadow:none;line-height:1.3}
@@ -27,6 +27,7 @@
 .edbr .edbr-step button:disabled{opacity:.35;cursor:not-allowed}
 .edbr-step b{width:28px;text-align:center;font-size:14px}
 .edbr-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.edbr-opts.edbr-una{grid-template-columns:minmax(0,1fr)}
 .edbr .edbr-opt{display:flex;gap:10px;align-items:center;text-align:left;border:1.5px solid #d6d6d6;border-radius:8px;background:#fff;padding:10px;min-height:84px;cursor:pointer;color:#111;width:100%;margin:0}
 .edbr .edbr-opt[aria-pressed=true]{border-color:#6E1A2F;box-shadow:0 0 0 1px #6E1A2F inset}
 .edbr .edbr-opt:disabled{opacity:.45;cursor:not-allowed}

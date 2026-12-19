@@ -357,7 +357,6 @@
       '<button type="button" class="edbr-sw" role="switch" aria-checked="' + S.on + '" aria-label="Es para regalo" data-a="sw"' + (sincronizando ? ' disabled' : '') + '></button></div>';
     if (S.on) {
       if (S.aviso) h += '<p class="edbr-aviso" role="status">' + esc(S.aviso) + '</p>';
-      if (!disp) h += '<p class="edbr-cargando">Cargando las cajas…</p>';
       S.gifts.forEach(function (g, gi) {
         var c = cuenta(g), vacio = !c.total;
         var prods = '';
@@ -375,17 +374,19 @@
               '<button type="button" aria-label="Sumar uno a este regalo" data-a="u" data-d="1" data-g="' + gi + '" data-l="' + esc(it.linea) + '"' + (libre ? '' : ' disabled') + '>+</button></span></div>';
           }
         });
-        var cajas = vacio ? [] : sugerir(g);
-        var sinCaja = !vacio && cajas === null;
+        var cargando = !disp;
+        var cajas = vacio || cargando ? [] : sugerir(g);
+        /* Ya cargaron y no hay ninguna para este regalo: la opción no se muestra (nunca se muestra algo sin stock). */
+        var sinCaja = cajas === null || (!cargando && !ORDEN.some(function (k) { return hay(k); }));
         var precio = (cajas || []).reduce(function (a, k) { return a + precioCaja(k); }, 0);
         var fotoCaja = cajas && cajas.length && disp && disp[cajas[0]] && disp[cajas[0]].img ? '<img src="' + esc(disp[cajas[0]].img) + '" alt="">' : '<span class="edbr-ic">' + CAJA_SVG + '</span>';
         h += '<div class="edbr-card"><div class="edbr-gt"><h3>Regalo ' + (gi + 1) + '</h3>' +
           (S.gifts.length > 1 ? '<button type="button" class="edbr-link" data-a="del" data-g="' + gi + '">Quitar regalo</button>' : '') + '</div>' +
           '<div class="edbr-lbl">Qué va</div>' +
           (prods ? '<div class="edbr-pick">' + prods + '</div>' : '<p class="edbr-vacio">Todo lo del carrito ya está en otros regalos. Para sumar algo acá, destildalo en el regalo donde está.</p>') +
-          '<div class="edbr-lbl">Cómo lo envolvemos</div><div class="edbr-opts">' +
-          '<button type="button" class="edbr-opt" aria-pressed="' + (g.wrap === 'caja') + '" data-a="wrap" data-v="caja" data-g="' + gi + '"' + (vacio || sinCaja || !disp || sincronizando ? ' disabled' : '') + '>' + fotoCaja +
-          '<span><b>' + (vacio || !cajas || !cajas.length ? 'Caja EDB' : esc(textoCajas(cajas))) + '</b><span class="edbr-pr">' + (sinCaja ? 'Sin stock' : vacio || !disp ? '—' : plata(precio)) + '</span></span></button>' +
+          '<div class="edbr-lbl">Cómo lo envolvemos</div><div class="edbr-opts' + (sinCaja ? ' edbr-una' : '') + '">' +
+          (sinCaja ? '' : '<button type="button" class="edbr-opt" aria-pressed="' + (g.wrap === 'caja') + '" data-a="wrap" data-v="caja" data-g="' + gi + '"' + (vacio || cargando || sincronizando ? ' disabled' : '') + '>' + fotoCaja +
+          '<span><b>' + (cajas.length ? esc(textoCajas(cajas)) : 'Caja EDB') + '</b><span class="edbr-pr">' + (vacio ? '—' : cargando ? 'Cargando…' : plata(precio)) + '</span></span></button>') +
           '<button type="button" class="edbr-opt" aria-pressed="' + (g.wrap === 'bolsa') + '" data-a="wrap" data-v="bolsa" data-g="' + gi + '"' + (vacio || sincronizando ? ' disabled' : '') + '><span class="edbr-ic">' + BOLSA_SVG + '</span>' +
           '<span><b>Bolsa de regalo</b><span class="edbr-free">Sin costo</span></span></button></div></div>';
       });
@@ -436,6 +437,7 @@
       if (el.checked && libres(l) > 0) S.gifts[gi].units[l] = 1;
       else if (!el.checked) delete S.gifts[gi].units[l];
     }
+    normalizarCajas();
     guardar();
     pintar();
     if (cambiaCajas && (disp || !S.on)) sincronizar();

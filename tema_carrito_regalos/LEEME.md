@@ -13,3 +13,7 @@
 - `boxes_carga.json`: por box, nombre, componentes (id x cantidad), foto (URL fija al commit) y descripción en HTML. Desde el 18/12 son 30: se sumaron Bélgica en nueve estilos (23) y Spritz (27) con `cajas_regalo/herramientas/scripts/r15_carga.py`. Falta Frescos para el verano (11), sin foto.
 - Fotos: `cajas_regalo/carga/png/` en esta rama (`carga-cajas-regalo`).
 - `descripciones_boxes.py` arma las descripciones con la ficha de cada producto de la tienda.
+
+## Corrección del 18/12 (21:15 y 22:10)
+- Mientras cargan las cajas dice "Cargando…" en lugar de "Sin stock"; si ninguna sirve para ese regalo, la opción no se muestra y queda la bolsa; 32 px de margen debajo del bloque.
+- `regalos.js` y `regalos.css` ya tienen la corrección. `bloque_carrito_publicar.html` es el código exacto que está en el borrador 15148942: se aplicó sobre el compactado publicado, así que los nombres internos difieren de los que da `build.py`, pero pasa las mismas pruebas.
