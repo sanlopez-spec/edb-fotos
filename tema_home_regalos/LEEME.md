@@ -13,7 +13,7 @@ Tres secciones nuevas, después de `banners_edb`:
   - Agrega el botón "Ver qué trae", porque el tema no pone "Comprar" en las tarjetas de kits.
   - Si la categoría queda vacía, esconde la franja.
 
-Orden actual: Brindis para dos, Ocho estilos de cerveza, Para todos los gustos, Dúo Cruzat, Bélgica en nueve estilos. Suplentes: Spritz, Blanco y rosado de alta gama, Aperitivo italiano.
+Orden actual: Brindis para dos, 8 cervezas del mundo (antes, Ocho estilos de cerveza), Para todos los gustos, Dúo Cruzat, Bélgica en nueve estilos. Suplentes: Spritz, Blanco y rosado de alta gama, Aperitivo italiano.
 
 ## Cambiar las boxes de la home
 - Sumar una: asignarle la categoría "Regalos destacados". Si no está en la lista `o`, aparece primera.

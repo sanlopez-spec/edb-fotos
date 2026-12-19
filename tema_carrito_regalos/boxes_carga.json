@@ -43,7 +43,7 @@
  },
  {
   "n": "4",
-  "nombre": "Box Malbec tres terruños",
+  "nombre": "Box Malbec de Mendoza a Salta",
   "caja": "Caja EDB con 3 divisiones",
   "componentes": {
    "36786303": 1,
@@ -54,7 +54,7 @@
    "361305650": 1
   },
   "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-malbec-tres-terrunos.png",
-  "alt": "Box Malbec tres terruños, Caja EDB con 3 divisiones",
+  "alt": "Box Malbec de Mendoza a Salta, Caja EDB con 3 divisiones",
   "descripcion": "<p>El Malbec en tres terruños: Luján de Cuyo (Luigi Bosca), Valle de Uco (Numina) y Cafayate, en Salta (Piattelli), con dos chocolates La Goulue para tintos.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Luigi Bosca Malbec, 750 ml. Mendoza.<br>1 Salentein Numina Malbec, 750 ml. Valle de Uco, Mendoza.<br>1 Piattelli Reserva Malbec, 750 ml. Cafayate, Salta.<br>1 Chocolate La Goulue Tableta N°2, 55% cacao con pimienta roja. Argentina, con chocolate belga.<br>1 Chocolate La Goulue Barra rellena de Cabernet Sauvignon. Argentina, con chocolate belga.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
   "precio_csv": "$69.600"
  },
@@ -106,7 +106,7 @@
  },
  {
   "n": "8",
-  "nombre": "Box Los tres Catena",
+  "nombre": "Box Familia Catena",
   "caja": "Caja EDB con 3 divisiones",
   "componentes": {
    "197031623": 1,
@@ -115,13 +115,13 @@
    "361305650": 1
   },
   "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-los-tres-catena.png",
-  "alt": "Box Los tres Catena, Caja EDB con 3 divisiones",
+  "alt": "Box Familia Catena, Caja EDB con 3 divisiones",
   "descripcion": "<p>La familia Catena en tres vinos: Angélica Zapata, la línea dedicada a la madre de Nicolás Catena; Luca, el proyecto de su hija Laura, y Alma Negra, la bodega de su hijo Ernesto.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Angélica Zapata Malbec, 750 ml. Valle de Uco, Mendoza.<br>1 Luca Malbec, 750 ml. Valle de Uco, Mendoza.<br>1 Alma Negra Tinto, 750 ml. Rivadavia, Mendoza.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
   "precio_csv": "$115.500"
  },
  {
   "n": "9",
-  "nombre": "Box Burdeos en los Andes",
+  "nombre": "Box Colección Angélica Zapata",
   "caja": "Caja EDB Maletín",
   "componentes": {
    "36786166": 1,
@@ -133,7 +133,7 @@
    "361305653": 1
   },
   "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-burdeos-en-los-andes.png",
-  "alt": "Box Burdeos en los Andes, Caja EDB Maletín",
+  "alt": "Box Colección Angélica Zapata, Caja EDB Maletín",
   "descripcion": "<p>Las cuatro uvas de Burdeos en la línea Angélica Zapata: Cabernet Sauvignon, Cabernet Franc, Merlot y Malbec, con dos chocolates La Goulue.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Angélica Zapata Cabernet Sauvignon, 750 ml. Valle de Uco, Mendoza.<br>1 Angélica Zapata Cabernet Franc, 750 ml. Mendoza.<br>1 Angélica Zapata Merlot, 750 ml. Agrelo y Gualtallary, Mendoza.<br>1 Angélica Zapata Malbec, 750 ml. Valle de Uco, Mendoza.<br>1 Chocolate La Goulue Barra rellena de Cabernet Sauvignon. Argentina, con chocolate belga.<br>1 Chocolate La Goulue Tableta N°2, 55% cacao con pimienta roja. Argentina, con chocolate belga.</p><p><strong>LA CAJA</strong><br>Caja EDB Maletín. Medidas: 11 x 30 x 50 cm.</p>",
   "precio_csv": "$165.600"
  },
@@ -279,7 +279,7 @@
  },
  {
   "n": "20",
-  "nombre": "Box Tres trapenses",
+  "nombre": "Box La Trappe",
   "caja": "Caja EDB con 3 divisiones",
   "componentes": {
    "35689638": 1,
@@ -289,13 +289,13 @@
    "361305650": 1
   },
   "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-tres-trapenses.png",
-  "alt": "Box Tres trapenses, Caja EDB con 3 divisiones",
+  "alt": "Box La Trappe, Caja EDB con 3 divisiones",
   "descripcion": "<p>Las trapenses de la abadía de Koningshoeven, en los Países Bajos: La Trappe Blond, Dubbel y Quadrupel, con papas.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 La Trappe Blond, 330 ml. Berkel-Enschot, Países Bajos.<br>1 La Trappe Dubbel, 330 ml. Berkel-Enschot, Países Bajos.<br>1 La Trappe Quadrupel, 330 ml. Berkel-Enschot, Países Bajos.<br>1 Papas Boutique Chips Honey Mustard, 65 g.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
   "precio_csv": "$34.000"
  },
  {
   "n": "21",
-  "nombre": "Box Belgas fuertes",
+  "nombre": "Box Belga",
   "caja": "Caja EDB con 3 divisiones",
   "componentes": {
    "35689752": 1,
@@ -305,13 +305,13 @@
    "361305650": 1
   },
   "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-belgas-fuertes.png",
-  "alt": "Box Belgas fuertes, Caja EDB con 3 divisiones",
+  "alt": "Box Belga, Caja EDB con 3 divisiones",
   "descripcion": "<p>Tres belgas fuertes: Gulden Draak Blonde y Red, de Van Steenberge, y Delirium Tremens al medio, con papas.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Gulden Draak Blonde, 330 ml. Ertvelde, Bélgica.<br>1 Delirium Tremens, 330 ml. Melle, Bélgica.<br>1 Gulden Draak Red, 330 ml. Ertvelde, Bélgica.<br>1 Papas Boutique Chips Natural Sea Salt, 65 g.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
   "precio_csv": "$42.500"
  },
  {
   "n": "22",
-  "nombre": "Box Ocho estilos de cerveza",
+  "nombre": "Box 8 cervezas del mundo",
   "caja": "Caja EDB Maletín",
   "componentes": {
    "202160478": 1,
@@ -326,7 +326,7 @@
    "361305653": 1
   },
   "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-ocho-estilos-de-cerveza.png",
-  "alt": "Box Ocho estilos de cerveza, Caja EDB Maletín",
+  "alt": "Box 8 cervezas del mundo, Caja EDB Maletín",
   "descripcion": "<p>Ocho estilos para catar, de la lager más liviana a la ahumada: Asahi, Peroni, Trooper, Chimay Tripel, Kaiserdom IPA, Delirium Argentum, Delirium Tremens y Schlenkerla Märzen, con pretzels.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Asahi Super Dry, 330 ml. Japón.<br>1 Peroni Nastro Azzurro, 330 ml. Italia.<br>1 Trooper Lager (Iron Maiden), lata, 500 ml. Stockport, Inglaterra.<br>1 Chimay Tripel, 330 ml. Chimay, Bélgica.<br>1 Kaiserdom IPA, lata, 440 ml. Bamberg, Alemania.<br>1 Delirium Argentum Amber IPA, 330 ml. Melle, Bélgica.<br>1 Delirium Tremens, 330 ml. Melle, Bélgica.<br>1 Aecht Schlenkerla Rauchbier Märzen, 500 ml. Bamberg, Alemania.<br>1 Pretzel Malteado Premium, 300 g.</p><p><strong>LA CAJA</strong><br>Caja EDB Maletín. Medidas: 11 x 30 x 50 cm.</p>",
   "precio_csv": "$83.800"
  },
@@ -367,7 +367,7 @@
  },
  {
   "n": "25",
-  "nombre": "Box Whisky",
+  "nombre": "Box Scotch",
   "caja": "Caja EDB con manijas",
   "componentes": {
    "34993557": 1,
@@ -375,7 +375,7 @@
    "361305649": 1
   },
   "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/48b7fd5f748f871e8894e7f78a0cac5b061b8a64/cajas_regalo/carga/png/box-whisky.png",
-  "alt": "Box Whisky, Caja EDB con manijas",
+  "alt": "Box Scotch, Caja EDB con manijas",
   "descripcion": "<p>Johnnie Walker Black Label 12 años con dos vasos de whisky.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Johnnie Walker Black Label 12 años, 750 ml. Escocia.<br>2 Vasos de whisky Mareado.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
   "precio_csv": "$89.500"
  },
