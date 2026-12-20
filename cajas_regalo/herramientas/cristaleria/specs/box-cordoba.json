@@ -1,0 +1,25 @@
+{
+ "caja": "work/base_logo_limpia.png",
+ "caja_ancho_cm": 22,
+ "caja_top_px": 170,
+ "diseno": [
+  0.3,
+  21.7,
+  0,
+  32
+ ],
+ "items": [
+  {
+   "id": "90645807",
+   "alto": 24.0,
+   "x_cm": -4.88
+  },
+  {
+   "id": "198877842",
+   "alto": 14.5,
+   "x_cm": 27.38,
+   "vidrio": true,
+   "vidrio_min": 0.3
+  }
+ ]
+}

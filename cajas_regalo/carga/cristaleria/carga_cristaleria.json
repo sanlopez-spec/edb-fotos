@@ -1,0 +1,469 @@
+[
+ {
+  "n": 1,
+  "nombre": "Box Vino para dos",
+  "direccion": "box-vino-para-dos",
+  "caja": "Caja EDB con 3 divisiones",
+  "id_pagina": "t3-vino",
+  "componentes": [
+   {
+    "id": "197031219",
+    "codigo": "0566-V",
+    "nombre_tienda": "El Enemigo Malbec",
+    "cantidad": 1,
+    "precio": 27500,
+    "visible": true
+   },
+   {
+    "id": "211470057",
+    "codigo": "4019-O",
+    "nombre_tienda": "Copas de Vino Rona Solo 450ml",
+    "cantidad": 2,
+    "precio": 10500,
+    "visible": true
+   },
+   {
+    "id": "361305650",
+    "codigo": "2200-O",
+    "nombre_tienda": "Caja de carton EDB BOX Vinos",
+    "cantidad": 1,
+    "precio": 3000,
+    "visible": true
+   }
+  ],
+  "precio": 51500,
+  "armables": 25,
+  "categorias": [
+   42691669
+  ],
+  "foto": "box-vino-para-dos.jpg",
+  "alt": "Box Vino para dos, Caja EDB con 3 divisiones",
+  "descripcion": "<p>Un Malbec de autor con sus copas: El Enemigo, de Alejandro Vigil y Adrianna Catena, y dos copas de vino Rona Solo.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 El Enemigo Malbec, 750 ml. Gualtallary, Valle de Uco, Mendoza.<br>2 Copas de vino Rona Solo, 450 ml. Eslovaquia.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>"
+ },
+ {
+  "n": 2,
+  "nombre": "Box Brindis",
+  "direccion": "box-brindis",
+  "caja": "Caja EDB con 3 divisiones",
+  "id_pagina": "t3-brindis",
+  "componentes": [
+   {
+    "id": "37148356",
+    "codigo": "1148-V",
+    "nombre_tienda": "Alma Negra Espumante Blanc de Blancs",
+    "cantidad": 1,
+    "precio": 30000,
+    "visible": true
+   },
+   {
+    "id": "389012191",
+    "codigo": "5028-O",
+    "nombre_tienda": "Copa de Vino Rona Ballet 740ml",
+    "cantidad": 2,
+    "precio": 17000,
+    "visible": true
+   },
+   {
+    "id": "361305650",
+    "codigo": "2200-O",
+    "nombre_tienda": "Caja de carton EDB BOX Vinos",
+    "cantidad": 1,
+    "precio": 3000,
+    "visible": true
+   }
+  ],
+  "precio": 67000,
+  "armables": 11,
+  "categorias": [
+   42691668
+  ],
+  "foto": "box-brindis.jpg",
+  "alt": "Box Brindis, Caja EDB con 3 divisiones",
+  "descripcion": "<p>Un brindis en copa grande: Alma Negra Blanc de Blancs, el espumante de Ernesto Catena, con dos copas Rona Ballet para que se abra como un gran vino.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Alma Negra Blanc de Blancs, 750 ml. Mendoza.<br>2 Copas de vino Rona Ballet, 740 ml. Eslovaquia.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>"
+ },
+ {
+  "n": 3,
+  "nombre": "Box Rubias belgas",
+  "direccion": "box-rubias-belgas",
+  "caja": "Caja EDB Maletín",
+  "id_pagina": "t3-rubias",
+  "componentes": [
+   {
+    "id": "388491014",
+    "codigo": "5022-C",
+    "nombre_tienda": "Duvel 300ml",
+    "cantidad": 1,
+    "precio": 8800,
+    "visible": true
+   },
+   {
+    "id": "388491153",
+    "codigo": "5023-C",
+    "nombre_tienda": "La Chouffe 300ml",
+    "cantidad": 1,
+    "precio": 8800,
+    "visible": true
+   },
+   {
+    "id": "388490991",
+    "codigo": "5020-C",
+    "nombre_tienda": "Chimay Tripel Ale 330ml",
+    "cantidad": 1,
+    "precio": 12500,
+    "visible": true
+   },
+   {
+    "id": "389012187",
+    "codigo": "5027-O",
+    "nombre_tienda": "Copa de Cerveza Rona Craft Beer 540ml",
+    "cantidad": 2,
+    "precio": 12000,
+    "visible": true
+   },
+   {
+    "id": "198877758",
+    "codigo": "3091-O",
+    "nombre_tienda": "Pretzel Malteado Premium 150gr",
+    "cantidad": 1,
+    "precio": 5500,
+    "visible": true
+   },
+   {
+    "id": "361305653",
+    "codigo": "4498-O",
+    "nombre_tienda": "Caja de Carton EDB Box Maletin",
+    "cantidad": 1,
+    "precio": 3500,
+    "visible": true
+   }
+  ],
+  "precio": 63100,
+  "armables": 5,
+  "categorias": [
+   42691672
+  ],
+  "foto": "box-rubias-belgas.jpg",
+  "alt": "Box Rubias belgas, Caja EDB Maletín",
+  "descripcion": "<p>Tres rubias fuertes de Bélgica, Duvel, La Chouffe y Chimay Tripel, con dos copas tulipa, que les sostienen la espuma, y pretzels para picar.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Duvel, 330 ml. Breendonk, Bélgica.<br>1 La Chouffe, 330 ml. Achouffe, Bélgica.<br>1 Chimay Tripel, 330 ml. Chimay, Bélgica.<br>2 Copas de cerveza Rona Craft Beer, 540 ml. Eslovaquia.<br>1 Pretzel Malteado Premium, 150 g.</p><p><strong>LA CAJA</strong><br>Caja EDB Maletín. Medidas: 11 x 30 x 50 cm.</p>"
+ },
+ {
+  "n": 4,
+  "nombre": "Box Ginger Balls",
+  "direccion": "box-ginger-balls",
+  "caja": "Caja EDB con manijas",
+  "id_pagina": "t4-ginger",
+  "componentes": [
+   {
+    "id": "58651551",
+    "codigo": "1773-L",
+    "nombre_tienda": "Fireball 750ml",
+    "cantidad": 1,
+    "precio": 29000,
+    "visible": true
+   },
+   {
+    "id": "199428017",
+    "codigo": "3498-O",
+    "nombre_tienda": "Britvic Ginger Beer 200ml",
+    "cantidad": 2,
+    "precio": 3900,
+    "visible": false
+   },
+   {
+    "id": "361305649",
+    "codigo": "4324-O",
+    "nombre_tienda": "Caja de Carton EDB BOX x2 Botellas",
+    "cantidad": 1,
+    "precio": 2500,
+    "visible": true
+   }
+  ],
+  "precio": 39300,
+  "armables": 0,
+  "categorias": [
+   42691671,
+   42691670
+  ],
+  "foto": "box-ginger-balls.jpg",
+  "alt": "Box Ginger Balls, Caja EDB con manijas",
+  "descripcion": "<p>Fireball con ginger beer, para tomar bien frío, en vaso largo y con mucho hielo.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Fireball Cinnamon Whisky, 750 ml. Canadá.<br>2 Britvic Ginger Beer, 200 ml.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>"
+ },
+ {
+  "n": 5,
+  "nombre": "Box Cero",
+  "direccion": "box-cero",
+  "caja": "Caja EDB con 3 divisiones",
+  "id_pagina": "t3-cero",
+  "componentes": [
+   {
+    "id": "388491465",
+    "codigo": "5009-L",
+    "nombre_tienda": "Vermouth La Fuerza Zero Alcohol 750ml",
+    "cantidad": 1,
+    "precio": 16500,
+    "visible": true
+   },
+   {
+    "id": "361306244",
+    "codigo": "4325-V",
+    "nombre_tienda": "Espumante Codorniu Zero",
+    "cantidad": 1,
+    "precio": 20000,
+    "visible": true
+   },
+   {
+    "id": "388491479",
+    "codigo": "4686-L",
+    "nombre_tienda": "Beefeater 0% Sin Alcohol 700ml",
+    "cantidad": 1,
+    "precio": 31000,
+    "visible": true
+   },
+   {
+    "id": "361305650",
+    "codigo": "2200-O",
+    "nombre_tienda": "Caja de carton EDB BOX Vinos",
+    "cantidad": 1,
+    "precio": 3000,
+    "visible": true
+   }
+  ],
+  "precio": 70500,
+  "armables": 4,
+  "categorias": [
+   42691673
+  ],
+  "foto": "box-cero.jpg",
+  "alt": "Box Cero, Caja EDB con 3 divisiones",
+  "descripcion": "<p>Tres clásicos sin alcohol: el aperitivo La Fuerza, el espumante Codorníu Zero y Beefeater 0,0, para el gin tonic.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 La Fuerza Aperitivo sin alcohol, 750 ml. Mendoza.<br>1 Espumante Codorníu Zero, sin alcohol. Cataluña, España.<br>1 Beefeater 0,0, sin alcohol, 700 ml. Francia.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>"
+ },
+ {
+  "n": 6,
+  "nombre": "Box Alemana",
+  "direccion": "box-alemana",
+  "caja": "Caja EDB con manijas",
+  "id_pagina": "t4-alemana",
+  "componentes": [
+   {
+    "id": "361305921",
+    "codigo": "4600-C",
+    "nombre_tienda": "Aecht Schlenkerla Lagerbier Heller 500ml",
+    "cantidad": 1,
+    "precio": 11500,
+    "visible": true
+   },
+   {
+    "id": "389012181",
+    "codigo": "5026-O",
+    "nombre_tienda": "Vaso de Cerveza Rona Conico 420ml",
+    "cantidad": 1,
+    "precio": 12000,
+    "visible": true
+   },
+   {
+    "id": "198877758",
+    "codigo": "3091-O",
+    "nombre_tienda": "Pretzel Malteado Premium 150gr",
+    "cantidad": 1,
+    "precio": 5500,
+    "visible": true
+   },
+   {
+    "id": "97647763",
+    "codigo": "2572-O",
+    "nombre_tienda": "La Goulue Tableta N2 55% Cacao con Pimienta Roja",
+    "cantidad": 2,
+    "precio": 6300,
+    "visible": true
+   },
+   {
+    "id": "361305649",
+    "codigo": "4324-O",
+    "nombre_tienda": "Caja de Carton EDB BOX x2 Botellas",
+    "cantidad": 1,
+    "precio": 2500,
+    "visible": true
+   }
+  ],
+  "precio": 44100,
+  "armables": 2,
+  "categorias": [
+   42691672
+  ],
+  "foto": "box-alemana.jpg",
+  "alt": "Box Alemana, Caja EDB con manijas",
+  "descripcion": "<p>Una lager de Bamberg con su vaso, pretzels para picar y chocolate con pimienta roja para el final.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Aecht Schlenkerla Helles Lagerbier, 500 ml. Bamberg, Alemania.<br>1 Vaso de cerveza Rona Cónico, 420 ml. Eslovaquia.<br>1 Pretzel Malteado Premium, 150 g.<br>2 Chocolates La Goulue Tableta N°2, 55% cacao con pimienta roja. Argentina, con chocolate belga.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>"
+ },
+ {
+  "n": 7,
+  "nombre": "Box Asado para 4",
+  "direccion": "box-asado-para-4",
+  "caja": "Caja EDB Maletín",
+  "id_pagina": "t3-asado",
+  "componentes": [
+   {
+    "id": "361305595",
+    "codigo": "0925-V",
+    "nombre_tienda": "El Gran Enemigo Red Blend",
+    "cantidad": 1,
+    "precio": 69500,
+    "visible": true
+   },
+   {
+    "id": "361306251",
+    "codigo": "3019-V",
+    "nombre_tienda": "Yacochuya Malbec",
+    "cantidad": 1,
+    "precio": 97500,
+    "visible": true
+   },
+   {
+    "id": "211470057",
+    "codigo": "4019-O",
+    "nombre_tienda": "Copas de Vino Rona Solo 450ml",
+    "cantidad": 4,
+    "precio": 10500,
+    "visible": true
+   },
+   {
+    "id": "361305653",
+    "codigo": "4498-O",
+    "nombre_tienda": "Caja de Carton EDB Box Maletin",
+    "cantidad": 1,
+    "precio": 3500,
+    "visible": true
+   }
+  ],
+  "precio": 212500,
+  "armables": 4,
+  "categorias": [
+   42691669
+  ],
+  "foto": "box-asado-para-4.jpg",
+  "alt": "Box Asado para 4, Caja EDB Maletín",
+  "descripcion": "<p>Dos grandes tintos para la mesa: El Gran Enemigo, de Gualtallary, y Yacochuya Malbec, de Cafayate, con cuatro copas.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 El Gran Enemigo Red Blend, 750 ml. Gualtallary, Valle de Uco, Mendoza.<br>1 Yacochuya Malbec, 750 ml. Cafayate, Salta.<br>4 Copas de vino Rona Solo, 450 ml. Eslovaquia.</p><p><strong>LA CAJA</strong><br>Caja EDB Maletín. Medidas: 11 x 30 x 50 cm.</p>"
+ },
+ {
+  "n": 8,
+  "nombre": "Box Córdoba",
+  "direccion": "box-cordoba",
+  "caja": "Caja EDB con manijas",
+  "id_pagina": "t2-cordoba",
+  "componentes": [
+   {
+    "id": "90645807",
+    "codigo": "2481-L",
+    "nombre_tienda": "Fernet Buhero 700ml",
+    "cantidad": 1,
+    "precio": 10000,
+    "visible": true
+   },
+   {
+    "id": "198877842",
+    "codigo": "3946-O",
+    "nombre_tienda": "Vaso Ferchetto",
+    "cantidad": 1,
+    "precio": 18000,
+    "visible": true
+   },
+   {
+    "id": "361305649",
+    "codigo": "4324-O",
+    "nombre_tienda": "Caja de Carton EDB BOX x2 Botellas",
+    "cantidad": 1,
+    "precio": 2500,
+    "visible": true
+   }
+  ],
+  "precio": 30500,
+  "armables": 15,
+  "categorias": [
+   42691670
+  ],
+  "foto": "box-cordoba.jpg",
+  "alt": "Box Córdoba, Caja EDB con manijas",
+  "descripcion": "<p>Fernet como en Córdoba: Buhero Negro y el Ferchetto, el vaso fernetero con forma de botella cortada.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Fernet Buhero Negro, 700 ml. Argentina.<br>1 Vaso fernetero Ferchetto, 800 ml.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>"
+ },
+ {
+  "n": 9,
+  "nombre": "Box Vermut para dos",
+  "direccion": "box-vermut-para-dos",
+  "caja": "Caja EDB con manijas",
+  "id_pagina": "t2-vermut",
+  "componentes": [
+   {
+    "id": "197073515",
+    "codigo": "3222-L",
+    "nombre_tienda": "Vermouth La Fuerza 750ml",
+    "cantidad": 1,
+    "precio": 24500,
+    "visible": true
+   },
+   {
+    "id": "388491451",
+    "codigo": "4591-O",
+    "nombre_tienda": "Vaso de Vermouth La Fuerza",
+    "cantidad": 2,
+    "precio": 7500,
+    "visible": false
+   },
+   {
+    "id": "361305649",
+    "codigo": "4324-O",
+    "nombre_tienda": "Caja de Carton EDB BOX x2 Botellas",
+    "cantidad": 1,
+    "precio": 2500,
+    "visible": true
+   }
+  ],
+  "precio": 42000,
+  "armables": 8,
+  "categorias": [
+   42691670
+  ],
+  "foto": "box-vermut-para-dos.jpg",
+  "alt": "Box Vermut para dos, Caja EDB con manijas",
+  "descripcion": "<p>Vermut La Fuerza con sus dos vasos, para servirlo con hielo, soda y una rodaja de naranja.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Vermouth La Fuerza Rojo, 750 ml. Mendoza.<br>2 Vasos de vermut La Fuerza.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>"
+ },
+ {
+  "n": 10,
+  "nombre": "Box Tennessee",
+  "direccion": "box-tennessee",
+  "caja": "Caja EDB con manijas",
+  "id_pagina": "t1-tennessee",
+  "componentes": [
+   {
+    "id": "36887759",
+    "codigo": "0706-L",
+    "nombre_tienda": "Jack Daniels 750ml",
+    "cantidad": 1,
+    "precio": 57000,
+    "visible": true
+   },
+   {
+    "id": "197073424",
+    "codigo": "2440-O",
+    "nombre_tienda": "Vaso Whisky Jack Daniels",
+    "cantidad": 2,
+    "precio": 9500,
+    "visible": true
+   },
+   {
+    "id": "361305649",
+    "codigo": "4324-O",
+    "nombre_tienda": "Caja de Carton EDB BOX x2 Botellas",
+    "cantidad": 1,
+    "precio": 2500,
+    "visible": true
+   }
+  ],
+  "precio": 78500,
+  "armables": 5,
+  "categorias": [
+   42691671
+  ],
+  "foto": "box-tennessee.jpg",
+  "alt": "Box Tennessee, Caja EDB con manijas",
+  "descripcion": "<p>Jack Daniel's Old No. 7, el whiskey de Tennessee, con dos vasos de la marca.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Jack Daniel's Old No. 7, 750 ml. Lynchburg, Tennessee, Estados Unidos.<br>2 Vasos de whisky Jack Daniel's.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>"
+ }
+]

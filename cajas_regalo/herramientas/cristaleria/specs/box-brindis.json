@@ -1,0 +1,33 @@
+{
+ "caja": "work/base_ilustrada_limpia.png",
+ "caja_ancho_cm": 30,
+ "diseno": [
+  0.3,
+  29.7,
+  0,
+  34
+ ],
+ "items": [
+  {
+   "id": "37148356",
+   "alto": 31.0,
+   "x_cm": -5.44
+  },
+  {
+   "id": "389012191",
+   "alto": 28.0,
+   "x_cm": 35.58,
+   "vidrio": true,
+   "vidrio_min": 0.3
+  },
+  {
+   "id": "389012191",
+   "alto": 28.0,
+   "x_cm": 42.96,
+   "vidrio": true,
+   "vidrio_min": 0.3,
+   "dy_cm": 1.6,
+   "k": 1.02
+  }
+ ]
+}
