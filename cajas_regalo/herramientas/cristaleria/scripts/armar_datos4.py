@@ -129,7 +129,7 @@ APROBADAS = [
   C_ASADO, "armada", {"361306251"}, "el Yacochuya", None,
   f"Del Yacochuya hay {T['361306251']['stock']}, menos que tu mínimo de 5.", []),
  (8, "t2-cordoba", "Box Córdoba",
-  "El fernet cordobés con su vaso: Buhero Negro y el Ferchetto, que tiene forma de botella cortada.",
+  "Fernet como en Córdoba: Buhero Negro y el Ferchetto, el vaso fernetero con forma de botella cortada.",
   C_CORDOBA, "armada", {"90645807"}, "el fernet", None, None, []),
  (9, "t2-vermut", "Box Vermut para dos",
   "Vermut La Fuerza con sus vasos, para servir con hielo y soda.",
