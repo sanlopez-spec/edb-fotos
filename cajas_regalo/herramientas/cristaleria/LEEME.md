@@ -37,9 +37,17 @@ precio contra lo aprobado; el paso 2 lo deja en "Oculto", le pone la dirección 
 archivo está explicado cómo se usa. `carga_cristaleria.json` trae, por box, el ID del kit ya creado (`kit_id`) y la
 dirección fija de su foto (`foto_url`).
 
-## Estado al 21/12, 16:40
+## Estado al 21/12, 16:45
 
-- **Las diez están cargadas en la tienda, ocultas, cada una con su foto,** descripción y categoría, y controladas en
+- **Las diez están publicadas desde las 16:43**, con el OK de Santiago ("hace visible todo"), junto con el Vaso de
+  Vermouth La Fuerza (388491451), que aparece con su link en la página de Vermut para dos. Se controlaron en la tienda,
+  como cliente: nombre, precio, foto y "Agregar al carrito" en las diez y en el vaso.
+- **Falta ordenar Regalos y EDB Box** (Productos > Organizar > Ordenar), con el orden que pidió Santiago el 18/12.
+- En la tienda, Duvel y La Chouffe se llaman "300ml"; en la descripción de Rubias belgas dice 330 ml. Preguntarle a
+  Santiago antes de renombrar.
+
+
+- **Las diez quedaron cargadas, cada una con su foto,** descripción y categoría, y controladas en
   `/admin/kits/<ID>` (Oculto, dirección, foto y categorías). Kits: Vino para dos 389739686, Brindis 389728025,
   Rubias belgas 389736856, Ginger Balls 389738220, Cero 389737653, Alemana 389738660, Asado para 4 389739187,
   Córdoba 389530212, Vermut para dos 389740136 y Tennessee 389530102. Se cargaron con `scripts/kit_lib.js`.
@@ -64,6 +72,6 @@ dirección fija de su foto (`foto_url`).
   "no apareció <código>". `scripts/kit_lib.js` fuerza cuadros con capturas chicas entre paso y paso.
 - **Vino para dos va con la dirección `box-vino-para-dos-con-copas`:** `box-vino-para-dos` es de una box vieja oculta de
   2023 que no se toca.
-- **Para publicar hace falta el OK de Santiago.** A tener en cuenta: Vermut para dos lleva el vaso La Fuerza (4591-O),
+- A tener en cuenta: Vermut para dos lleva el vaso La Fuerza (4591-O),
   que ya tiene foto pero sigue oculto; del Beefeater 0% hay 4, menos que el mínimo de 5; la Tableta N°2 está en 2, así
   que Asado para 4 se arma una sola vez.
