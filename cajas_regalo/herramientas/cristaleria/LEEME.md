@@ -36,16 +36,24 @@ precio contra lo aprobado; el paso 2 lo deja en "Oculto", le pone la dirección 
 archivo está explicado cómo se usa. `carga_cristaleria.json` trae, por box, el ID del kit ya creado (`kit_id`) y la
 dirección fija de su foto (`foto_url`).
 
-## Estado al 20/12, 11:30
+## Estado al 21/12, 15:20
 
-- **Cambio del 20/12:** Santiago aclaró que los 2 chocolates (La Goulue Tableta N°2) eran para Asado para 4, no para
-  Alemana. Alemana vuelve a $31.500, con la cerveza, el vaso y los pretzels juntos a la derecha de la caja. Asado para 4
-  pasa a $225.100, con una tableta en cada punta. Las dos fotos y los datos de carga ya están corregidos acá
-  (`specs_t5.py`, `armar_datos5.py`).
-- **Cargadas, ocultas (2 de 10):** Box Tennessee (kit 389530102) y Box Córdoba (kit 389530212), con descripción,
-  foto y categoría.
-- **Faltan 8.** La compu de Santiago se desconecta cada diez minutos. Ninguna de las dos que cambiaron estaba cargada.
+- **Sexta vuelta (21/12):** Santiago marcó las diez como Va, con cuatro cambios que volvieron a la página sin marcar:
+  Vino para dos (las copas parecían flotar: van sueltas, paradas en el piso), Asado para 4 (cada tableta al lado de su
+  vino; las copas, sueltas como en Vino para dos), Vermut para dos (uno de los vasos tenía la base cortada) y Alemana
+  (la Schlenkerla Rauchbier Märzen, 361305922, en lugar de la Helles; mismo precio). Recortes y armados: `recortes_t6.py`,
+  `specs_t6.py`; datos de la página: `armar_datos6.py`. Las fotos de `../../carga/cristaleria/` ya son las nuevas.
+- **Copas Rona Solo sueltas:** `recortes/211470057f.png` (la vacía) y `211470057b.png` (la de vino) salen de la foto de
+  las dos juntas; cada una se completó con el espejo de su lado sano. Alto: 21,3 cm.
+- **Cargadas, ocultas (3 de 10):** Box Tennessee (kit 389530102), Box Córdoba (kit 389530212) y Box Brindis
+  (kit 389728025, el 21/12), con descripción, foto y categoría. Las tres controladas en `/admin/kits/<ID>`.
+- **Faltan 7:** Rubias belgas, Cero y Ginger Balls (aprobadas) y las cuatro de la sexta vuelta. La compu de Santiago se
+  suspende a los diez minutos.
+- **Panel del navegador escondido:** la lista del buscador de productos no se dibuja y `kit_paso1.js` falla con
+  "no apareció <código>". Se usa `scripts/kit_lib.js`, que fuerza cuadros con capturas chicas entre paso y paso.
+- **Vino para dos va con la dirección `box-vino-para-dos-con-copas`:** `box-vino-para-dos` es de una box vieja oculta de
+  2023 que no se toca.
 - Ginger Balls no se puede vender hasta que entre la Britvic Ginger Beer (3498-O), que está en 0 y oculta.
 - Vermut para dos lleva el vaso La Fuerza (4591-O), que está oculto y sin foto en la tienda: en el buscador del
-  kit aparece, pero sin foto, y hay que tildarlo por nombre.
-- Ginger Balls, Alemana y Asado para 4 están en la página de revisión, sin marcar.
+  kit aparece sin foto, y se tilda por nombre.
+- La Goulue Tableta N°2 bajó a 2 el 21/12: Asado para 4 se arma una sola vez.

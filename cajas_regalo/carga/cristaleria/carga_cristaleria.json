@@ -2,9 +2,9 @@
  {
   "n": 1,
   "nombre": "Box Vino para dos",
-  "direccion": "box-vino-para-dos",
+  "direccion": "box-vino-para-dos-con-copas",
   "caja": "Caja EDB con 3 divisiones",
-  "id_pagina": "t3-vino",
+  "id_pagina": "t6-vino",
   "componentes": [
    {
     "id": "197031219",
@@ -40,8 +40,9 @@
   "alt": "Box Vino para dos, Caja EDB con 3 divisiones",
   "descripcion": "<p>Un Malbec de autor con sus copas: El Enemigo, de Alejandro Vigil y Adrianna Catena, y dos copas de vino Rona Solo.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 El Enemigo Malbec, 750 ml. Gualtallary, Valle de Uco, Mendoza.<br>2 Copas de vino Rona Solo, 450 ml. Eslovaquia.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
   "kit_id": null,
-  "estado": "sin cargar",
-  "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/66187b9c549e36a7af289743928feaca41c64cac/cajas_regalo/carga/cristaleria/box-vino-para-dos.jpg"
+  "estado": "sin cargar; foto nueva de la sexta vuelta, falta que Santiago la apruebe",
+  "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/1f2dc67916b73dacc36c82e45b18441db433ab61/cajas_regalo/carga/cristaleria/box-vino-para-dos.jpg",
+  "nota_direccion": "box-vino-para-dos la usa una box vieja oculta de 2023 (Box Vino para Dos, 195359616), que no se toca"
  },
  {
   "n": 2,
@@ -83,8 +84,8 @@
   "foto": "box-brindis.jpg",
   "alt": "Box Brindis, Caja EDB con 3 divisiones",
   "descripcion": "<p>Un brindis en copa grande: Alma Negra Blanc de Blancs, el espumante de Ernesto Catena, con dos copas Rona Ballet para que se abra como un gran vino.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Alma Negra Blanc de Blancs, 750 ml. Mendoza.<br>2 Copas de vino Rona Ballet, 740 ml. Eslovaquia.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
-  "kit_id": null,
-  "estado": "sin cargar",
+  "kit_id": "389728025",
+  "estado": "cargada oculta el 21/12 (kit, descripción, foto y categoría)",
   "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/66187b9c549e36a7af289743928feaca41c64cac/cajas_regalo/carga/cristaleria/box-brindis.jpg"
  },
  {
@@ -152,7 +153,7 @@
   "alt": "Box Rubias belgas, Caja EDB Maletín",
   "descripcion": "<p>Tres rubias fuertes de Bélgica: Duvel, La Chouffe y Chimay Tripel, con dos copas de cerveza para servirlas con su espuma, y pretzels para picar.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Duvel, 330 ml. Breendonk, Bélgica.<br>1 La Chouffe, 330 ml. Achouffe, Bélgica.<br>1 Chimay Tripel, 330 ml. Chimay, Bélgica.<br>2 Copas de cerveza Rona Craft Beer, 540 ml. Eslovaquia.<br>1 Pretzel Malteado Premium, 150 g.</p><p><strong>LA CAJA</strong><br>Caja EDB Maletín. Medidas: 11 x 30 x 50 cm.</p>",
   "kit_id": null,
-  "estado": "sin cargar",
+  "estado": "sin cargar; aprobada",
   "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/66187b9c549e36a7af289743928feaca41c64cac/cajas_regalo/carga/cristaleria/box-rubias-belgas.jpg"
  },
  {
@@ -197,7 +198,7 @@
   "alt": "Box Ginger Balls, Caja EDB con manijas",
   "descripcion": "<p>Fireball con ginger beer, para tomar bien frío, en vaso largo y con mucho hielo.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Fireball Cinnamon Whisky, 750 ml. Canadá.<br>2 Britvic Ginger Beer, 200 ml.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
   "kit_id": null,
-  "estado": "sin cargar",
+  "estado": "sin cargar; aprobada el 21/12",
   "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/66187b9c549e36a7af289743928feaca41c64cac/cajas_regalo/carga/cristaleria/box-ginger-balls.jpg"
  },
  {
@@ -249,7 +250,7 @@
   "alt": "Box Cero, Caja EDB con 3 divisiones",
   "descripcion": "<p>Las versiones sin alcohol de tres clásicos: el aperitivo La Fuerza, el espumante Codorníu y el gin Beefeater.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 La Fuerza Aperitivo sin alcohol, 750 ml. Mendoza.<br>1 Espumante Codorníu Zero, sin alcohol. Cataluña, España.<br>1 Beefeater 0,0, sin alcohol, 700 ml. Francia.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
   "kit_id": null,
-  "estado": "sin cargar",
+  "estado": "sin cargar; aprobada",
   "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/66187b9c549e36a7af289743928feaca41c64cac/cajas_regalo/carga/cristaleria/box-cero.jpg"
  },
  {
@@ -257,12 +258,12 @@
   "nombre": "Box Alemana",
   "direccion": "box-alemana",
   "caja": "Caja EDB con manijas",
-  "id_pagina": "t5-alemana",
+  "id_pagina": "t6-alemana",
   "componentes": [
    {
-    "id": "361305921",
-    "codigo": "4600-C",
-    "nombre_tienda": "Aecht Schlenkerla Lagerbier Heller 500ml",
+    "id": "361305922",
+    "codigo": "1373-C",
+    "nombre_tienda": "Aecht Schlenkerla Rauchbier Marzen 500ml",
     "cantidad": 1,
     "precio": 11500,
     "visible": true
@@ -293,23 +294,23 @@
    }
   ],
   "precio": 31500,
-  "armables": 3,
+  "armables": 6,
   "categorias": [
    42691672
   ],
   "foto": "box-alemana.jpg",
   "alt": "Box Alemana, Caja EDB con manijas",
-  "descripcion": "<p>Una lager de Bamberg con su vaso y pretzels para picar.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Aecht Schlenkerla Helles Lagerbier, 500 ml. Bamberg, Alemania.<br>1 Vaso de cerveza Rona Cónico, 420 ml. Eslovaquia.<br>1 Pretzel Malteado Premium, 150 g.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "descripcion": "<p>La cerveza ahumada de Bamberg, con su vaso y pretzels para picar.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Aecht Schlenkerla Rauchbier Märzen, 500 ml. Bamberg, Alemania.<br>1 Vaso de cerveza Rona Cónico, 420 ml. Eslovaquia.<br>1 Pretzel Malteado Premium, 150 g.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
   "kit_id": null,
-  "estado": "sin cargar",
-  "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/66187b9c549e36a7af289743928feaca41c64cac/cajas_regalo/carga/cristaleria/box-alemana.jpg"
+  "estado": "sin cargar; con la Märzen desde la sexta vuelta, falta que Santiago la apruebe",
+  "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/1f2dc67916b73dacc36c82e45b18441db433ab61/cajas_regalo/carga/cristaleria/box-alemana.jpg"
  },
  {
   "n": 7,
   "nombre": "Box Asado para 4",
   "direccion": "box-asado-para-4",
   "caja": "Caja EDB Maletín",
-  "id_pagina": "t5-asado",
+  "id_pagina": "t6-asado",
   "componentes": [
    {
     "id": "361305595",
@@ -353,7 +354,7 @@
    }
   ],
   "precio": 225100,
-  "armables": 2,
+  "armables": 1,
   "categorias": [
    42691669
   ],
@@ -361,8 +362,8 @@
   "alt": "Box Asado para 4, Caja EDB Maletín",
   "descripcion": "<p>Dos grandes tintos para la mesa: El Gran Enemigo, de Gualtallary, y Yacochuya Malbec, de Cafayate, con cuatro copas y chocolate con pimienta roja para el final.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 El Gran Enemigo Red Blend, 750 ml. Gualtallary, Valle de Uco, Mendoza.<br>1 Yacochuya Malbec, 750 ml. Cafayate, Salta.<br>4 Copas de vino Rona Solo, 450 ml. Eslovaquia.<br>2 Chocolates La Goulue Tableta N°2, 55% cacao con pimienta roja. Argentina, con chocolate belga.</p><p><strong>LA CAJA</strong><br>Caja EDB Maletín. Medidas: 11 x 30 x 50 cm.</p>",
   "kit_id": null,
-  "estado": "sin cargar",
-  "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/66187b9c549e36a7af289743928feaca41c64cac/cajas_regalo/carga/cristaleria/box-asado-para-4.jpg"
+  "estado": "sin cargar; foto nueva de la sexta vuelta, falta que Santiago la apruebe",
+  "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/1f2dc67916b73dacc36c82e45b18441db433ab61/cajas_regalo/carga/cristaleria/box-asado-para-4.jpg"
  },
  {
   "n": 8,
@@ -413,7 +414,7 @@
   "nombre": "Box Vermut para dos",
   "direccion": "box-vermut-para-dos",
   "caja": "Caja EDB con manijas",
-  "id_pagina": "t2-vermut",
+  "id_pagina": "t6-vermut",
   "componentes": [
    {
     "id": "197073515",
@@ -450,8 +451,8 @@
   "alt": "Box Vermut para dos, Caja EDB con manijas",
   "descripcion": "<p>Vermut La Fuerza con sus dos vasos, para servirlo con hielo, soda y una rodaja de naranja.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Vermouth La Fuerza Rojo, 750 ml. Mendoza.<br>2 Vasos de vermut La Fuerza.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
   "kit_id": null,
-  "estado": "sin cargar",
-  "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/66187b9c549e36a7af289743928feaca41c64cac/cajas_regalo/carga/cristaleria/box-vermut-para-dos.jpg"
+  "estado": "sin cargar; foto nueva de la sexta vuelta, falta que Santiago la apruebe",
+  "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/1f2dc67916b73dacc36c82e45b18441db433ab61/cajas_regalo/carga/cristaleria/box-vermut-para-dos.jpg"
  },
  {
   "n": 10,
