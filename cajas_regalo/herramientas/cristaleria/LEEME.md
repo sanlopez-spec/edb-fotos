@@ -16,15 +16,16 @@ claude.ai, en `claude/TRASPASO_boxes_cristaleria.md`.
 - `medidas_cristaleria.json`: alto y ancho en cm de cada recorte. Varios altos son estimados (ver el traspaso).
 - `fuentes/`: las tres fotos que mandó Santiago por chat y que no están en ninguna otra carpeta:
   la botella y el vaso de La Fuerza, el paquete de pretzels de 150 g y la Britvic Ginger Beer.
-- `scripts/`: lo que se usó en el chat. `recortes_t1.py` a `recortes_t4.py` hacen los recortes de cada
-  vuelta; `specs_t1.py` a `specs_t5.py`, los armados; `armar_datos5.py` arma los datos de la página de
-  revisión (la quinta vuelta); `hoja_numerada.py`, la hoja para el chat; `probar_pagina6.js`, la prueba de la página.
+- `scripts/`: lo que se usó en el chat. `recortes_t1.py` a `recortes_t7.py` hacen los recortes de cada
+  vuelta; `specs_t1.py` a `specs_t7.py`, los armados; `armar_datos7.py` arma los datos de la página de
+  revisión (la séptima vuelta); `hoja_numerada.py`, la hoja para el chat; `probar_pagina6.js`, la prueba de la
+  página; `kit_lib.js`, la carga de kits.
 
 ## Para rehacer una foto
 
 Desde una carpeta de trabajo con `work/` (las cajas limpias de `../bases/`, `medidas.json` y `work/prod/<ID>.png`):
 
-    python3 -I scripts/specs_t5.py <ruta a ../scripts> t5-alemana
+    python3 -I scripts/specs_t7.py <ruta a ../scripts> t7-vino
 
 Los scripts tienen rutas de la sesión del chat (`/home/claude/...`): hay que cambiarlas por las propias.
 
@@ -36,24 +37,29 @@ precio contra lo aprobado; el paso 2 lo deja en "Oculto", le pone la dirección 
 archivo está explicado cómo se usa. `carga_cristaleria.json` trae, por box, el ID del kit ya creado (`kit_id`) y la
 dirección fija de su foto (`foto_url`).
 
-## Estado al 21/12, 15:20
+## Estado al 21/12, 16:15
 
-- **Sexta vuelta (21/12):** Santiago marcó las diez como Va, con cuatro cambios que volvieron a la página sin marcar:
-  Vino para dos (las copas parecían flotar: van sueltas, paradas en el piso), Asado para 4 (cada tableta al lado de su
-  vino; las copas, sueltas como en Vino para dos), Vermut para dos (uno de los vasos tenía la base cortada) y Alemana
-  (la Schlenkerla Rauchbier Märzen, 361305922, en lugar de la Helles; mismo precio). Recortes y armados: `recortes_t6.py`,
-  `specs_t6.py`; datos de la página: `armar_datos6.py`. Las fotos de `../../carga/cristaleria/` ya son las nuevas.
-- **Copas Rona Solo sueltas:** `recortes/211470057f.png` (la vacía) y `211470057b.png` (la de vino) salen de la foto de
-  las dos juntas; cada una se completó con el espejo de su lado sano. Alto: 21,3 cm.
-- **Cargadas, ocultas (3 de 10):** Box Tennessee (kit 389530102), Box Córdoba (kit 389530212) y Box Brindis
-  (kit 389728025, el 21/12), con descripción, foto y categoría. Tennessee y Córdoba, controladas el 21/12 en `/admin/kits/<ID>`; en Brindis falta mirar ahí que la foto haya quedado (la compu se suspendió).
-- **Faltan 7:** Rubias belgas, Cero y Ginger Balls (aprobadas) y las cuatro de la sexta vuelta. La compu de Santiago se
-  suspende a los diez minutos.
+- **Las diez están cargadas en la tienda, ocultas**, como kits nativos con descripción y categoría, y controladas en
+  `/admin/kits/<ID>` (Oculto, dirección, foto y categorías). Kits: Vino para dos 389739686, Brindis 389728025,
+  Rubias belgas 389736856, Ginger Balls 389738220, Cero 389737653, Alemana 389738660, Asado para 4 389739187,
+  Córdoba 389530212, Vermut para dos 389740136 y Tennessee 389530102. Se cargaron con `scripts/kit_lib.js`.
+- **Sin foto todavía: Vino para dos y Vermut para dos.** En la sexta vuelta Santiago las marcó Va pero pidió arreglar las
+  fotos: "CORREJI LA COPA, QUEDO COMO MOVIDA EL CUERPO" y "CORREJI LA BASE DE LA BOTELLA ESTA COMO COMIDA". Las fotos
+  de la séptima vuelta (`recortes_t7.py`, `specs_t7.py`; datos de la página, `armar_datos7.py`) ya están en
+  `../../carga/cristaleria/` y en la página, sin marcar. Cuando las marque Va, se sube cada una a su kit con la
+  dirección de `carga_cristaleria.json` (`foto_url`) y el texto alternativo de siempre.
+- **Copa de vino entera:** `recortes/211470057b2.png`. La mitad izquierda es, de arriba abajo, el espejo de la derecha;
+  solo el logo queda como estaba. Reemplaza a `211470057b.png`, que tenía un escalón arriba a la izquierda y una marca
+  en el vino.
+- **Botella de La Fuerza con el talón rehecho:** `recortes/197073515b.png`. Abajo a la derecha, el contorno es el espejo
+  del de la izquierda y el color es ese espejo corregido, columna por columna, con la diferencia que había entre los dos
+  lados justo arriba: sigue el reflejo oscuro del costado derecho y se van los puntitos blancos.
 - **Panel del navegador escondido:** la lista del buscador de productos no se dibuja y `kit_paso1.js` falla con
-  "no apareció <código>". Se usa `scripts/kit_lib.js`, que fuerza cuadros con capturas chicas entre paso y paso.
+  "no apareció <código>". `scripts/kit_lib.js` fuerza cuadros con capturas chicas entre paso y paso.
 - **Vino para dos va con la dirección `box-vino-para-dos-con-copas`:** `box-vino-para-dos` es de una box vieja oculta de
   2023 que no se toca.
-- Ginger Balls no se puede vender hasta que entre la Britvic Ginger Beer (3498-O), que está en 0 y oculta.
-- Vermut para dos lleva el vaso La Fuerza (4591-O), que está oculto y sin foto en la tienda: en el buscador del
-  kit aparece sin foto, y se tilda por nombre.
-- La Goulue Tableta N°2 bajó a 2 el 21/12: Asado para 4 se arma una sola vez.
+- **Antes de publicar (solo con el OK de Santiago):** siguen sin respuesta las preguntas de Brindis y Rubias belgas sobre
+  si entra todo en la caja; Ginger Balls no se puede vender hasta que entre la Britvic Ginger Beer (3498-O), que está en 0
+  y oculta; Vermut para dos lleva el vaso La Fuerza (4591-O), oculto y sin foto en la tienda (en el buscador del kit se
+  tilda por nombre); del Beefeater 0% hay 4, menos que el mínimo de 5; la Tableta N°2 está en 2, así que Asado para 4
+  se arma una sola vez.
