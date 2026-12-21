@@ -46,7 +46,7 @@ dirección fija de su foto (`foto_url`).
 - **Copas Rona Solo sueltas:** `recortes/211470057f.png` (la vacía) y `211470057b.png` (la de vino) salen de la foto de
   las dos juntas; cada una se completó con el espejo de su lado sano. Alto: 21,3 cm.
 - **Cargadas, ocultas (3 de 10):** Box Tennessee (kit 389530102), Box Córdoba (kit 389530212) y Box Brindis
-  (kit 389728025, el 21/12), con descripción, foto y categoría. Las tres controladas en `/admin/kits/<ID>`.
+  (kit 389728025, el 21/12), con descripción, foto y categoría. Tennessee y Córdoba, controladas el 21/12 en `/admin/kits/<ID>`; en Brindis falta mirar ahí que la foto haya quedado (la compu se suspendió).
 - **Faltan 7:** Rubias belgas, Cero y Ginger Balls (aprobadas) y las cuatro de la sexta vuelta. La compu de Santiago se
   suspende a los diez minutos.
 - **Panel del navegador escondido:** la lista del buscador de productos no se dibuja y `kit_paso1.js` falla con
