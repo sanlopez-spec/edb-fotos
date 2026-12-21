@@ -3,3 +3,4 @@ salida,producto,origen,proceso,escala,blancos_ok,nota
 5035-V.jpg,DV Catena Cabernet-Malbec Estuche x2,fuentes/5035-V.png (1080x1080 fondo blanco),procesar_local.py modo blanco tol 12,1.10,True,"etiqueta legible; la segunda foto de Santiago (texto de etiqueta deformado, IA) se descartó"
 5038-V.jpg,Zuccardi Tito Blend,fuentes/5038-V.png (PNG con transparencia),encuadrar_alfa.py,0.492,True,"sin añada visible; el producto queda oculto (pedido de Santiago)"
 5036-V.jpg,Nicasia Malbec Estuche x2,fuentes/5036-V.png (foto nueva de Santiago 21/12; 1080x1080 fondo blanco),encuadrar_alfa.py (alfa = lo no blanco),1.026,True,"texto chico de la etiqueta deformado (posible IA); se sube porque Santiago lo pidió"
+5037-V.jpg,Julia Dulce Natural Blanco,fuentes/5037-V.png (1080x1080 fondo blanco),"texto BRUT NATURE borrado del óvalo (sinanada/5037-V-sin-brut.png) + encuadrar_alfa.py",1.02,True,"Santiago confirmó el 21/12 que la etiqueta real dice DULCE NATURAL"
