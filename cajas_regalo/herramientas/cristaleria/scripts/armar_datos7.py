@@ -21,15 +21,15 @@ corregidas = [
     box("t7-vino", 1, "Box Vino para dos", "Un Malbec de autor, El Enemigo, con dos copas que sirven para todo.", "Vinos (3 divisiones)",
         [p("197031219", "0566-V", "El Enemigo Malbec", 1, 27500, 37), ROLA, CAJA['vinos']], 25, "las copas",
         cambio="La copa con vino quedó entera: ya no tiene el corte arriba a la izquierda ni la marca en el vino.",
-        dato="Ya está cargada en la tienda, oculta y todavía sin foto: le pongo esta cuando marques Va."),
+        dato="Ya está cargada en la tienda, oculta, con esta foto (la aprobaste en el chat el 21/12 a las 16:36)."),
     box("t7-ginger", 4, "Box Ginger Balls", "Fireball con ginger ale: el trago se arma con mucho hielo.", "x2 Botellas",
         [p("58651551", "1773-L", "Fireball 750 ml", 1, 29000, 10), p("113602519", "2938-O", "Britvic Ginger Ale 200 ml", 2, 3900, 17), CAJA['x2']], 8, "la Ginger Ale",
         cambio="Cambié la Ginger Beer por la Britvic Ginger Ale, como pediste. Cuesta lo mismo, así que la box sigue en $39.300, y con 17 en stock se arman 8.",
-        dato="Ya está cargada en la tienda, oculta, con la Ginger Ale y la descripción nueva. La foto de la tienda todavía es la de la Ginger Beer: le pongo esta cuando marques Va."),
+        dato="Ya está cargada en la tienda, oculta, con la Ginger Ale, la descripción nueva y esta foto (la aprobaste en el chat el 21/12 a las 16:36). La foto de la Ginger Beer ya no está."),
     box("t7-vermut", 9, "Box Vermut para dos", "Vermut La Fuerza con sus vasos, para servir con hielo y soda.", "x2 Botellas",
         [p("197073515", "3222-L", "Vermouth La Fuerza 750 ml", 1, 24500, 10), p("388491451", "4591-O", "Vaso de vermut La Fuerza", 2, 7500, 17), CAJA['x2']], 8, "los vasos",
         cambio="La base de la botella quedó redonda y pareja de los dos lados, sin la parte comida ni los puntitos blancos.",
-        dato="Ya está cargada en la tienda, oculta y todavía sin foto: le pongo esta cuando marques Va. El vaso La Fuerza ya tiene su foto en la tienda, con un solo vaso; el producto sigue oculto."),
+        dato="Ya está cargada en la tienda, oculta, con esta foto (la aprobaste en el chat el 21/12 a las 16:36). El vaso La Fuerza ya tiene su foto en la tienda, con un solo vaso; el producto sigue oculto."),
 ]
 aprobadas = [
     box("t3-brindis", 2, "Box Brindis", "Alma Negra Blanc de Blancs, el espumante de Ernesto Catena, en copa grande para que se abra como un gran vino.", "Vinos (3 divisiones)",
@@ -69,9 +69,9 @@ for b in corregidas + aprobadas:
     assert b['total'] == esperado[b['id']], (b['id'], b['total'])
 datos = {"rondas": [{
     "id": "t7", "titulo": "Séptima vuelta", "fecha": "21/12/2026",
-    "nota": "Las 10 ya están cargadas en la tienda, ocultas. Precios y stock de la tienda al 21/12, 14:30. El total incluye la caja. Cada box conserva su número.",
+    "nota": "Las 10 ya están cargadas en la tienda, ocultas, cada una con su foto. Precios y stock de la tienda al 21/12, 14:30 (la Ginger Ale, a las 16:15). El total incluye la caja. Cada box conserva su número.",
     "grupos": [
-        {"titulo": "Corregidas", "nota": "Las tres en las que pediste cambios, ya corregidas: las dos fotos y la Ginger Ale en Ginger Balls. Marcá Va o No va en cada una; si todavía le falta algo, escribilo en Sugerencia.", "boxes": corregidas},
+        {"titulo": "Corregidas", "nota": "Las tres en las que pediste cambios: las dos fotos y la Ginger Ale en Ginger Balls. Las aprobaste en el chat y ya están en la tienda con esta foto.", "boxes": corregidas},
         {"titulo": "Aprobadas", "nota": "Las siete que ya diste por buenas, cargadas con su foto. Quedan como están.", "boxes": aprobadas},
     ]}]}
 json.dump(datos, open('boxes.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

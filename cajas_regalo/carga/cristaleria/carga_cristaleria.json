@@ -40,7 +40,7 @@
   "alt": "Box Vino para dos, Caja EDB con 3 divisiones",
   "descripcion": "<p>Un Malbec de autor con sus copas: El Enemigo, de Alejandro Vigil y Adrianna Catena, y dos copas de vino Rona Solo.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 El Enemigo Malbec, 750 ml. Gualtallary, Valle de Uco, Mendoza.<br>2 Copas de vino Rona Solo, 450 ml. Eslovaquia.</p><p><strong>LA CAJA</strong><br>Caja EDB con 3 divisiones. Medidas: 10 x 30 x 34 cm.</p>",
   "kit_id": "389739686",
-  "estado": "cargada oculta el 21/12 (kit, descripción y categoría); sin foto: la de la séptima vuelta falta que Santiago la apruebe",
+  "estado": "cargada oculta el 21/12 (kit, descripción, foto y categoría); foto de la séptima vuelta, aprobada en el chat a las 16:36",
   "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/34189a485af75ce5f269ab94526fb21909ef1ce1/cajas_regalo/carga/cristaleria/box-vino-para-dos.jpg",
   "nota_direccion": "box-vino-para-dos la usa una box vieja oculta de 2023 (Box Vino para Dos, 195359616), que no se toca"
  },
@@ -198,7 +198,7 @@
   "alt": "Box Ginger Balls, Caja EDB con manijas",
   "descripcion": "<p>Fireball con ginger ale, para tomar bien frío, en vaso largo y con mucho hielo.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Fireball Cinnamon Whisky, 750 ml. Canadá.<br>2 Britvic Ginger Ale, 200 ml.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
   "kit_id": "389738220",
-  "estado": "cargada oculta el 21/12; a las 16:20 la Ginger Beer se cambió por la Ginger Ale (pedido de Santiago), con descripción nueva. En la tienda sigue la foto con la Ginger Beer hasta que Santiago apruebe la nueva",
+  "estado": "cargada oculta el 21/12 (kit, descripción, foto y categoría); con la Ginger Ale desde las 16:20 y su foto, aprobada en el chat a las 16:36 (la foto de la Ginger Beer se sacó)",
   "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/b6a10c3bdb4f7d9bd04260809b5347a4df2fe1c3/cajas_regalo/carga/cristaleria/box-ginger-balls.jpg"
  },
  {
@@ -452,7 +452,7 @@
   "alt": "Box Vermut para dos, Caja EDB con manijas",
   "descripcion": "<p>Vermut La Fuerza con sus dos vasos, para servirlo con hielo, soda y una rodaja de naranja.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Vermouth La Fuerza Rojo, 750 ml. Mendoza.<br>2 Vasos de vermut La Fuerza.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
   "kit_id": "389740136",
-  "estado": "cargada oculta el 21/12 (kit, descripción y categoría); sin foto: la de la séptima vuelta falta que Santiago la apruebe",
+  "estado": "cargada oculta el 21/12 (kit, descripción, foto y categoría); foto de la séptima vuelta, aprobada en el chat a las 16:36",
   "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/34189a485af75ce5f269ab94526fb21909ef1ce1/cajas_regalo/carga/cristaleria/box-vermut-para-dos.jpg"
  },
  {
