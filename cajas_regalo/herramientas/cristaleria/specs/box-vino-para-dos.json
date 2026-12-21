@@ -14,12 +14,20 @@
    "x_cm": -4.22
   },
   {
-   "id": "211470057",
-   "alto": 23.0,
-   "x_cm": 37.26,
+   "id": "211470057f",
+   "alto": 21.3,
+   "x_cm": 34.73,
    "vidrio": true,
-   "vidrio_min": 0.3,
-   "unidades": 2
+   "vidrio_min": 0.3
+  },
+  {
+   "id": "211470057b",
+   "alto": 21.3,
+   "x_cm": 41.01,
+   "dy_cm": 1.6,
+   "k": 1.02,
+   "vidrio": true,
+   "vidrio_min": 0.3
   }
  ]
 }
