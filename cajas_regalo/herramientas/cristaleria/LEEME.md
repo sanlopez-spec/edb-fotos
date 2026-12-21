@@ -37,14 +37,18 @@ precio contra lo aprobado; el paso 2 lo deja en "Oculto", le pone la dirección 
 archivo está explicado cómo se usa. `carga_cristaleria.json` trae, por box, el ID del kit ya creado (`kit_id`) y la
 dirección fija de su foto (`foto_url`).
 
-## Estado al 21/12, 16:45
+## Estado al 21/12, 16:55
 
 - **Las diez están publicadas desde las 16:43**, con el OK de Santiago ("hace visible todo"), junto con el Vaso de
   Vermouth La Fuerza (388491451), que aparece con su link en la página de Vermut para dos. Se controlaron en la tienda,
   como cliente: nombre, precio, foto y "Agregar al carrito" en las diez y en el vaso.
-- **Falta ordenar Regalos y EDB Box** (Productos > Organizar > Ordenar), con el orden que pidió Santiago el 18/12.
-- En la tienda, Duvel y La Chouffe se llaman "300ml"; en la descripción de Rubias belgas dice 330 ml. Preguntarle a
-  Santiago antes de renombrar.
+- **Regalos y EDB Box ordenados (21/12, 16:55):** "Orden manual", con Gift Card (solo en Regalos), espumantes, vinos,
+  Spritz, whisky, cervezas y sin alcohol, de menor a mayor precio dentro de cada grupo; los seis tipos en "Menor
+  precio". Se hizo con `scripts/orden_regalos.js` (arriba del archivo está cómo). Una box nueva entra al final de la
+  lista manual: hay que ubicarla en su grupo.
+- **Duvel y La Chouffe se llaman "330ml" desde el 21/12** (Santiago contestó "excelente" a la propuesta). El 18/12 él
+  había pedido dejar esos nombres como estaban; se le avisó. Vedett White, Saison Dupont Dry Hop, Brouwerij Wit y
+  Brouwerij IPA siguen en 300 ml.
 
 
 - **Las diez quedaron cargadas, cada una con su foto,** descripción y categoría, y controladas en
