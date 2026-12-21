@@ -1,4 +1,4 @@
-"""Datos de la página de revisión, séptima vuelta (21/12/2026, tarde). Escribe boxes.json.
+"""Datos de la página de revisión, séptima vuelta (21/12/2026, tarde; Ginger Balls con Ginger Ale desde las 16:20). Escribe boxes.json.
 Stock y precios de la tienda al 21/12, 14:30 (conector de Tiendanube)."""
 import json
 
@@ -22,21 +22,25 @@ corregidas = [
         [p("197031219", "0566-V", "El Enemigo Malbec", 1, 27500, 37), ROLA, CAJA['vinos']], 25, "las copas",
         cambio="La copa con vino quedó entera: ya no tiene el corte arriba a la izquierda ni la marca en el vino.",
         dato="Ya está cargada en la tienda, oculta y todavía sin foto: le pongo esta cuando marques Va."),
+    box("t7-ginger", 4, "Box Ginger Balls", "Fireball con ginger ale: el trago se arma con mucho hielo.", "x2 Botellas",
+        [p("58651551", "1773-L", "Fireball 750 ml", 1, 29000, 10), p("113602519", "2938-O", "Britvic Ginger Ale 200 ml", 2, 3900, 17), CAJA['x2']], 8, "la Ginger Ale",
+        cambio="Cambié la Ginger Beer por la Britvic Ginger Ale, como pediste. Cuesta lo mismo, así que la box sigue en $39.300, y con 17 en stock se arman 8.",
+        dato="Ya está cargada en la tienda, oculta, con la Ginger Ale y la descripción nueva. La foto de la tienda todavía es la de la Ginger Beer: le pongo esta cuando marques Va."),
     box("t7-vermut", 9, "Box Vermut para dos", "Vermut La Fuerza con sus vasos, para servir con hielo y soda.", "x2 Botellas",
         [p("197073515", "3222-L", "Vermouth La Fuerza 750 ml", 1, 24500, 10), p("388491451", "4591-O", "Vaso de vermut La Fuerza", 2, 7500, 17), CAJA['x2']], 8, "los vasos",
         cambio="La base de la botella quedó redonda y pareja de los dos lados, sin la parte comida ni los puntitos blancos.",
-        dato="Ya está cargada en la tienda, oculta y todavía sin foto: le pongo esta cuando marques Va. El vaso La Fuerza sigue oculto y sin foto en la tienda: antes de publicar esta box hay que subirle una foto."),
+        dato="Ya está cargada en la tienda, oculta y todavía sin foto: le pongo esta cuando marques Va. El vaso La Fuerza ya tiene su foto en la tienda, con un solo vaso; el producto sigue oculto."),
 ]
 aprobadas = [
     box("t3-brindis", 2, "Box Brindis", "Alma Negra Blanc de Blancs, el espumante de Ernesto Catena, en copa grande para que se abra como un gran vino.", "Vinos (3 divisiones)",
         [p("37148356", "1148-V", "Alma Negra Blanc de Blancs", 1, 30000, 48), p("389012191", "5028-O", "Copa Rona Ballet 740 ml", 2, 17000, 22), CAJA['vinos']], 11, "las copas",
-        dato="Ya está cargada en la tienda, oculta.",
+        dato="Ya está cargada en la tienda, oculta. Me confirmaste en el chat que entra todo en la caja.",
         preguntas=[{"id": "entra", "tipo": "opcion", "texto": "¿Entran el Alma Negra y las 2 Ballet en la caja Vinos?", "opciones": ["Sí", "No"],
                     "nota": "Hay que saberlo antes de publicarla. La Ballet mide 28 cm de alto y 10 de diámetro."}]),
     box("t3-rubias", 3, "Box Rubias belgas", "Tres rubias fuertes de Bélgica en la copa tulipa, que les sostiene la espuma, y pretzels para picar.", "Maletín",
         [p("388491014", "5022-C", "Duvel", 1, 8800, 15), p("388491153", "5023-C", "La Chouffe", 1, 8800, 20), p("388490991", "5020-C", "Chimay Tripel", 1, 12500, 17),
          p("389012187", "5027-O", "Copa Rona Craft Beer 540 ml", 2, 12000, 11), p("198877758", "3091-O", "Pretzel Malteado 150 g", 1, 5500, 28), CAJA['maletin']], 5, "las copas",
-        dato="Ya está cargada en la tienda, oculta.",
+        dato="Ya está cargada en la tienda, oculta. Me confirmaste en el chat que entra todo en la caja.",
         preguntas=[{"id": "entra", "tipo": "opcion", "texto": "¿Entran las 3 cervezas, las 2 copas y los pretzels en el Maletín?", "opciones": ["Sí", "No"],
                     "nota": "Hay que saberlo antes de publicarla."}]),
     box("t6-alemana", 6, "Box Alemana", "La cerveza ahumada de Bamberg, con su vaso y pretzels para picar.", "x2 Botellas",
@@ -47,9 +51,6 @@ aprobadas = [
         [p("361305595", "0925-V", "El Gran Enemigo Red Blend", 1, 69500, 12), p("361306251", "3019-V", "Yacochuya Malbec", 1, 97500, 4),
          dict(ROLA, cant=4), p("97647763", "2572-O", "La Goulue Tableta N°2, 55% cacao con pimienta roja", 2, 6300, 2), CAJA['maletin']], 1, "los chocolates",
         dato="Ya está cargada en la tienda, oculta. La Tableta N°2 está en 2: hoy se arma una sola."),
-    box("t4-ginger", 4, "Box Ginger Balls", "Fireball con ginger beer: el trago se arma con mucho hielo.", "x2 Botellas",
-        [p("58651551", "1773-L", "Fireball 750 ml", 1, 29000, 10), p("199428017", "3498-O", "Britvic Ginger Beer 200 ml", 2, 3900, 0), CAJA['x2']], 0, "la Ginger Beer, que hoy no tiene stock",
-        dato="Ya está cargada en la tienda, oculta. La Britvic Ginger Beer está en 0 y oculta: la box se puede vender recién cuando entre."),
     box("t3-cero", 5, "Box Cero", "El aperitivo, el gin tonic y el brindis, los tres sin alcohol.", "Vinos (3 divisiones)",
         [p("388491465", "5009-L", "La Fuerza Aperitivo Sin Alcohol 750 ml", 1, 16500, 9), p("361306244", "4325-V", "Codorníu Zero", 1, 20000, 14),
          p("388491479", "4686-L", "Beefeater 0% 700 ml", 1, 31000, 4), CAJA['vinos']], 4, "el Beefeater 0%",
@@ -62,7 +63,7 @@ aprobadas = [
         dato="Ya está cargada en la tienda, oculta."),
 ]
 esperado = {"t7-vino": 51500, "t6-alemana": 31500, "t6-asado": 225100, "t7-vermut": 42000, "t3-brindis": 67000, "t3-rubias": 63100,
-            "t4-ginger": 39300, "t3-cero": 70500, "t2-cordoba": 30500, "t1-tennessee": 78500}
+            "t7-ginger": 39300, "t3-cero": 70500, "t2-cordoba": 30500, "t1-tennessee": 78500}
 aprobadas.sort(key=lambda b: b['n'])
 for b in corregidas + aprobadas:
     assert b['total'] == esperado[b['id']], (b['id'], b['total'])
@@ -70,8 +71,8 @@ datos = {"rondas": [{
     "id": "t7", "titulo": "Séptima vuelta", "fecha": "21/12/2026",
     "nota": "Las 10 ya están cargadas en la tienda, ocultas. Precios y stock de la tienda al 21/12, 14:30. El total incluye la caja. Cada box conserva su número.",
     "grupos": [
-        {"titulo": "Corregidas", "nota": "Las dos fotos en las que pediste arreglos, ya corregidas. Marcá Va o No va en cada una; si todavía le falta algo, escribilo en Sugerencia.", "boxes": corregidas},
-        {"titulo": "Aprobadas", "nota": "Las ocho que ya diste por buenas, cargadas con su foto. Quedan como están.", "boxes": aprobadas},
+        {"titulo": "Corregidas", "nota": "Las tres en las que pediste cambios, ya corregidas: las dos fotos y la Ginger Ale en Ginger Balls. Marcá Va o No va en cada una; si todavía le falta algo, escribilo en Sugerencia.", "boxes": corregidas},
+        {"titulo": "Aprobadas", "nota": "Las siete que ya diste por buenas, cargadas con su foto. Quedan como están.", "boxes": aprobadas},
     ]}]}
 json.dump(datos, open('boxes.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('ok', sum(len(g['boxes']) for g in datos['rondas'][0]['grupos']), 'boxes')

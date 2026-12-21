@@ -161,7 +161,7 @@
   "nombre": "Box Ginger Balls",
   "direccion": "box-ginger-balls",
   "caja": "Caja EDB con manijas",
-  "id_pagina": "t4-ginger",
+  "id_pagina": "t7-ginger",
   "componentes": [
    {
     "id": "58651551",
@@ -172,12 +172,12 @@
     "visible": true
    },
    {
-    "id": "199428017",
-    "codigo": "3498-O",
-    "nombre_tienda": "Britvic Ginger Beer 200ml",
+    "id": "113602519",
+    "codigo": "2938-O",
+    "nombre_tienda": "Britvic Ginger Ale 200ml",
     "cantidad": 2,
     "precio": 3900,
-    "visible": false
+    "visible": true
    },
    {
     "id": "361305649",
@@ -189,17 +189,17 @@
    }
   ],
   "precio": 39300,
-  "armables": 0,
+  "armables": 8,
   "categorias": [
    42691671,
    42691670
   ],
   "foto": "box-ginger-balls.jpg",
   "alt": "Box Ginger Balls, Caja EDB con manijas",
-  "descripcion": "<p>Fireball con ginger beer, para tomar bien frío, en vaso largo y con mucho hielo.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Fireball Cinnamon Whisky, 750 ml. Canadá.<br>2 Britvic Ginger Beer, 200 ml.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
+  "descripcion": "<p>Fireball con ginger ale, para tomar bien frío, en vaso largo y con mucho hielo.</p><p><strong>PRODUCTOS INCLUIDOS</strong><br>1 Fireball Cinnamon Whisky, 750 ml. Canadá.<br>2 Britvic Ginger Ale, 200 ml.</p><p><strong>LA CAJA</strong><br>Caja EDB con manijas. Medidas: 12 x 22 x 32 cm.</p>",
   "kit_id": "389738220",
-  "estado": "cargada oculta el 21/12 (kit, descripción, foto y categoría)",
-  "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/66187b9c549e36a7af289743928feaca41c64cac/cajas_regalo/carga/cristaleria/box-ginger-balls.jpg"
+  "estado": "cargada oculta el 21/12; a las 16:20 la Ginger Beer se cambió por la Ginger Ale (pedido de Santiago), con descripción nueva. En la tienda sigue la foto con la Ginger Beer hasta que Santiago apruebe la nueva",
+  "foto_url": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/b6a10c3bdb4f7d9bd04260809b5347a4df2fe1c3/cajas_regalo/carga/cristaleria/box-ginger-balls.jpg"
  },
  {
   "n": 5,
@@ -431,7 +431,8 @@
     "cantidad": 2,
     "precio": 7500,
     "visible": false,
-    "sin_foto_en_la_tienda": true
+    "sin_foto_en_la_tienda": true,
+    "foto": "https://raw.githubusercontent.com/sanlopez-spec/edb-fotos/b6a10c3bdb4f7d9bd04260809b5347a4df2fe1c3/cajas_regalo/carga/cristaleria/productos/vaso-de-vermouth-la-fuerza.jpg (subida a la tienda el 21/12)"
    },
    {
     "id": "361305649",

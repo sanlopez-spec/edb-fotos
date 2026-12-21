@@ -37,12 +37,20 @@ precio contra lo aprobado; el paso 2 lo deja en "Oculto", le pone la dirección 
 archivo está explicado cómo se usa. `carga_cristaleria.json` trae, por box, el ID del kit ya creado (`kit_id`) y la
 dirección fija de su foto (`foto_url`).
 
-## Estado al 21/12, 16:15
+## Estado al 21/12, 16:25
 
 - **Las diez están cargadas en la tienda, ocultas**, como kits nativos con descripción y categoría, y controladas en
   `/admin/kits/<ID>` (Oculto, dirección, foto y categorías). Kits: Vino para dos 389739686, Brindis 389728025,
   Rubias belgas 389736856, Ginger Balls 389738220, Cero 389737653, Alemana 389738660, Asado para 4 389739187,
   Córdoba 389530212, Vermut para dos 389740136 y Tennessee 389530102. Se cargaron con `scripts/kit_lib.js`.
+- **Ginger Balls lleva Britvic Ginger Ale (2938-O, ID 113602519) desde las 16:20,** en lugar de la Ginger Beer, que está en
+  0: lo pidió Santiago ("REEMPLAZALA POR LA GINGER ALE"). Mismo precio, $39.300; se arman 8. El kit se editó en
+  `/admin/kits/389738220` (el botón "Acciones" de cada fila borra el producto del kit, sin preguntar) y la descripción,
+  con el conector. La foto nueva (`recortes/113602519.png`, de `zipvi/113602519_v1.jpg` de la rama main) está en
+  `../../carga/cristaleria/` y en la página, sin marcar; en la tienda sigue la de la Ginger Beer hasta que la apruebe.
+- **Vaso La Fuerza con foto en la tienda:** un solo vaso, 1280 x 1280, sacado del recorte de la box
+  (`scripts/foto_vaso_la_fuerza.py`, `../../carga/cristaleria/productos/`). El producto sigue oculto.
+- **Brindis y Rubias belgas:** Santiago confirmó el 21/12 que entra todo en la caja.
 - **Sin foto todavía: Vino para dos y Vermut para dos.** En la sexta vuelta Santiago las marcó Va pero pidió arreglar las
   fotos: "CORREJI LA COPA, QUEDO COMO MOVIDA EL CUERPO" y "CORREJI LA BASE DE LA BOTELLA ESTA COMO COMIDA". Las fotos
   de la séptima vuelta (`recortes_t7.py`, `specs_t7.py`; datos de la página, `armar_datos7.py`) ya están en
@@ -58,8 +66,6 @@ dirección fija de su foto (`foto_url`).
   "no apareció <código>". `scripts/kit_lib.js` fuerza cuadros con capturas chicas entre paso y paso.
 - **Vino para dos va con la dirección `box-vino-para-dos-con-copas`:** `box-vino-para-dos` es de una box vieja oculta de
   2023 que no se toca.
-- **Antes de publicar (solo con el OK de Santiago):** siguen sin respuesta las preguntas de Brindis y Rubias belgas sobre
-  si entra todo en la caja; Ginger Balls no se puede vender hasta que entre la Britvic Ginger Beer (3498-O), que está en 0
-  y oculta; Vermut para dos lleva el vaso La Fuerza (4591-O), oculto y sin foto en la tienda (en el buscador del kit se
-  tilda por nombre); del Beefeater 0% hay 4, menos que el mínimo de 5; la Tableta N°2 está en 2, así que Asado para 4
-  se arma una sola vez.
+- **Antes de publicar (solo con el OK de Santiago):** que apruebe las fotos de Vino para dos, Ginger Balls y Vermut
+  para dos; Vermut para dos lleva el vaso La Fuerza (4591-O), que ya tiene foto pero sigue oculto; del Beefeater 0% hay
+  4, menos que el mínimo de 5; la Tableta N°2 está en 2, así que Asado para 4 se arma una sola vez.
