@@ -1,0 +1,4 @@
+salida,producto,origen,proceso,escala,blancos_ok,nota
+5034-V.jpg,Inconsciente Malbec,fuentes/5034-V.png (PNG con transparencia),"sin añada (sinanada/5034-V.jpg, borrar_anio.py umbral 18, caja 1025,2974,1044,3122) + encuadrar_alfa.py",0.272,True,"añada 2025 borrada del texto vertical del borde derecho; queda ALTURA 1.250"
+5035-V.jpg,DV Catena Cabernet-Malbec Estuche x2,fuentes/5035-V.png (1080x1080 fondo blanco),procesar_local.py modo blanco tol 12,1.10,True,"etiqueta legible; la segunda foto de Santiago (texto de etiqueta deformado, IA) se descartó"
+5038-V.jpg,Zuccardi Tito Blend,fuentes/5038-V.png (PNG con transparencia),encuadrar_alfa.py,0.492,True,"sin añada visible; el producto queda oculto (pedido de Santiago)"
