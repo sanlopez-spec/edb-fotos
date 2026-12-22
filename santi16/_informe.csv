@@ -1,0 +1,2 @@
+salida,estado,escala,producto_px,blancos_ok,base_vs_cuerpo,nitidez,bbox,nota
+1094-C.jpg,ok,1.38,324x791,True,0.38,74.6,"(417, 96, 862, 1183)",recorte 0:0:1000:828
