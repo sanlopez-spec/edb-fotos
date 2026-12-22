@@ -1,0 +1,10 @@
+salida,estado,escala,producto_px,blancos_ok,base_vs_cuerpo,nitidez,bbox,nota
+5064-O.jpg,ok,1.38,835x727,True,0.052,82.2,"(64, 138, 1215, 1140)",fondo normalizado; 1 manchas/logos sueltos borrados
+5064-O-2.jpg,ok,1.33,672x816,True,0.712,430.7,"(192, 96, 1087, 1183)",fondo normalizado; 3 manchas/logos sueltos borrados
+5065-O.jpg,ok,0.89,396x1223,True,0.299,1232.2,"(464, 96, 815, 1183)",
+5066-O.jpg,ok,1.01,381x1076,True,0.216,344.9,"(447, 96, 831, 1183)",
+5067-O.jpg,ok,1.36,303x801,True,0.211,77.5,"(434, 96, 845, 1183)",
+5068-O.jpg,ok,1.35,310x808,True,0.092,146.9,"(431, 96, 847, 1183)",
+5070-O.jpg,ok,1.19,582x915,True,0.534,967.9,"(294, 96, 985, 1183)",
+5071-O.jpg,ok,1.55,467x703,True,0.569,660.6,"(279, 96, 1000, 1183)",fondo normalizado
+5072-V.jpg,ok,1.13,248x959,True,0.14,602.9,"(499, 96, 779, 1183)",
