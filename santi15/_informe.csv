@@ -1,0 +1,7 @@
+salida,estado,escala,producto_px,blancos_ok,base_vs_cuerpo,nitidez,bbox,nota
+5054-L.jpg,ok,1.24,509x876,True,0.037,419.7,"(324, 96, 955, 1183)",fotos de Santiago 22/12
+5059-V.jpg,ok,1.45,181x749,True,,276.9,"(508, 96, 770, 1183)",fotos de Santiago 22/12; añada 2010 y marca de agua solyvino borradas (sinanada/5059-V-sin-anio.png) + encuadrar_alfa.py
+5060-V.jpg,ok,1.23,216x885,True,0.412,272.4,"(507, 96, 772, 1183)",fotos de Santiago 22/12
+5063-V.jpg,ok,1.23,279x888,True,0.394,360.3,"(469, 96, 810, 1183)",fotos de Santiago 22/12
+5061-V.jpg,ok,1.05,223x1037,True,,367.1,"(523, 96, 756, 1183)",fotos de Santiago 22/12; añada 2019 borrada (sinanada/5061-V-sin-anio.png) + encuadrar_alfa.py
+5062-V.jpg,ok,1.05,223x1037,True,,367.1,"(523, 96, 756, 1183)",fotos de Santiago 22/12; copia de 5061-V.jpg: Santiago pidió la misma botella sin añada para 2020 y 2021
